@@ -1290,8 +1290,7 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -2375,10 +2374,6 @@
 					<string>Master</string>
 					<key>Points</key>
 					<real>65</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>not Ravenwing</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3461,10 +3456,6 @@
 					<string>Grand Master</string>
 					<key>Points</key>
 					<real>80</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>not Ravenwing</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -5538,7 +5529,7 @@
 					<key>Prerequisite</key>
 					<array>
 						<string>not Deathwing</string>
-						<string>required in a Ravenwing army</string>
+						<string>required in Ravenwing</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -6729,8 +6720,7 @@
 					<real>213</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -9311,8 +9301,7 @@
 					<real>45</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>2</integer>
@@ -9424,8 +9413,7 @@
 					<real>75</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Singular Name</key>
 					<string>Attack Bike</string>
@@ -9596,8 +9584,7 @@
 					<real>25</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>4</integer>
@@ -9767,8 +9754,7 @@
 					<real>30</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>2</integer>
@@ -10332,8 +10318,7 @@
 					<real>15</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>4</integer>
@@ -10440,8 +10425,7 @@
 					<real>75</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -10570,8 +10554,7 @@
 					<real>120</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -10700,8 +10683,7 @@
 					<real>100</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -10947,8 +10929,7 @@
 					<real>120</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>not Deathwing</string>
-						<string>not Ravenwing</string>
+						<string>Dark Angels</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -11193,9 +11174,17 @@
 	<array>
 		<dict>
 			<key>Name</key>
-			<string>Sub-faction</string>
+			<string>Chapter</string>
 			<key>Variants</key>
 			<array>
+				<dict>
+					<key>Base</key>
+					<string>#1E4A2A</string>
+					<key>Name</key>
+					<string>Dark Angels</string>
+					<key>Trim</key>
+					<string>#E8DDB5</string>
+				</dict>
 				<dict>
 					<key>Base</key>
 					<string>#E6DCC0</string>
@@ -11216,6 +11205,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261125</integer>
+	<integer>20261130</integer>
 </dict>
 </plist>
