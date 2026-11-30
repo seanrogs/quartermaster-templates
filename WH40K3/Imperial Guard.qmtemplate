@@ -339,6 +339,7 @@
 													<key>Prerequisite</key>
 													<array>
 														<string>2 Guardsmen</string>
+														<string>no Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 												<dict>
@@ -398,7 +399,7 @@
 													<real>15</real>
 													<key>Prerequisite</key>
 													<array>
-														<string>Jungle Fighters</string>
+														<string>Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 											</array>
@@ -531,9 +532,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>-2</real>
 													<key>Name</key>
@@ -1024,6 +1023,7 @@
 													<key>Prerequisite</key>
 													<array>
 														<string>2 Guardsmen</string>
+														<string>no Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 												<dict>
@@ -1083,7 +1083,7 @@
 													<real>15</real>
 													<key>Prerequisite</key>
 													<array>
-														<string>Jungle Fighters</string>
+														<string>Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 											</array>
@@ -1216,9 +1216,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>-2</real>
 													<key>Name</key>
@@ -1709,6 +1707,7 @@
 													<key>Prerequisite</key>
 													<array>
 														<string>2 Guardsmen</string>
+														<string>no Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 												<dict>
@@ -1757,6 +1756,16 @@
 													<key>Prerequisite</key>
 													<array>
 														<string>2 Guardsmen</string>
+													</array>
+												</dict>
+												<dict>
+													<key>Name</key>
+													<string>heavy flamer</string>
+													<key>Points</key>
+													<real>15</real>
+													<key>Prerequisite</key>
+													<array>
+														<string>Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 											</array>
@@ -1889,9 +1898,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>-2</real>
 													<key>Name</key>
@@ -2726,7 +2733,7 @@
 										<real>25</real>
 										<key>Prerequisite</key>
 										<array>
-											<string>not Jungle Fighters</string>
+											<string>no Jungle Fighters upgrade</string>
 										</array>
 									</dict>
 									<dict>
@@ -9292,7 +9299,7 @@
 													<real>15</real>
 													<key>Prerequisite</key>
 													<array>
-														<string>Jungle Fighters</string>
+														<string>Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 												<dict>
@@ -9304,7 +9311,7 @@
 													<real>5</real>
 													<key>Prerequisite</key>
 													<array>
-														<string>Light Infantry</string>
+														<string>Light Infantry upgrade</string>
 													</array>
 												</dict>
 											</array>
@@ -9427,9 +9434,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>-2</real>
 													<key>Name</key>
@@ -10338,6 +10343,10 @@
 										<string>heavy weapon crew with lascannon</string>
 										<key>Points</key>
 										<real>25</real>
+										<key>Prerequisite</key>
+										<array>
+											<string>no Jungle Fighters upgrade</string>
+										</array>
 									</dict>
 									<dict>
 										<key>Count</key>
@@ -10346,10 +10355,6 @@
 										<string>heavy weapon crew with autocannon</string>
 										<key>Points</key>
 										<real>15</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Cadian pattern</string>
-										</array>
 									</dict>
 									<dict>
 										<key>Count</key>
@@ -10376,7 +10381,7 @@
 										<real>15</real>
 										<key>Prerequisite</key>
 										<array>
-											<string>Jungle Fighters</string>
+											<string>Jungle Fighters upgrade</string>
 										</array>
 									</dict>
 									<dict>
@@ -10388,7 +10393,7 @@
 										<real>5</real>
 										<key>Prerequisite</key>
 										<array>
-											<string>Light Infantry</string>
+											<string>Light Infantry upgrade</string>
 										</array>
 									</dict>
 								</array>
@@ -14804,7 +14809,7 @@
 													<real>15</real>
 													<key>Prerequisite</key>
 													<array>
-														<string>Jungle Fighters</string>
+														<string>Jungle Fighters upgrade</string>
 													</array>
 												</dict>
 											</array>
@@ -14927,9 +14932,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>-2</real>
 													<key>Name</key>
@@ -15762,6 +15765,10 @@
 										<string>lascannon</string>
 										<key>Points</key>
 										<real>25</real>
+										<key>Prerequisite</key>
+										<array>
+											<string>no Jungle Fighters upgrade</string>
+										</array>
 									</dict>
 									<dict>
 										<key>Count</key>
@@ -18354,6 +18361,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20250313</integer>
+	<integer>20261127</integer>
 </dict>
 </plist>
