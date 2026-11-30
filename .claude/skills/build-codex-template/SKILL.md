@@ -52,6 +52,8 @@ Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorte
 | Vehicle | stats `FA10•SA10•RA10•BS4`; walkers/vehicle-like characters mix in `WS•BS•S•…•I•A` |
 | Restrictions the app can't enforce ("one per army", "Haemonculi only", "10 models or fewer") | `prereq='…'` free-text note; separate conditions go in a list, `prereq=['Army led by an Archon', 'not Wych Cult']` |
 
+Prerequisites: the app honours both `not X` and `no X`, so pick whichever reads better — `not X` for a Trait variant (`not Cursed Founding`), `no X` for an upgrade or unit name (`no Terminator armour`, `no Veteran Sergeants`). Each condition is its own list entry: `['Iron Hands', 'Terminator armour']`, never `'Iron Hands, Terminator armour'` or `'0-1; Imperial Fists'`.
+
 Stat strings use `•` between characteristics; keep codex oddities as written (`A2(4)`, `T3(4)`, `AD6`, `Sv-` for no save). Equipment and armoury item names are lowercase common nouns (`plasma grenades`, `shadow field`); named artefacts and special rules keep their capitals (`Crucible of Malediction`, `Animus Vitae`). Army-wide special rules (e.g. Fleet of Foot) are not repeated on every unit.
 
 ## Supplement codexes
