@@ -9,7 +9,7 @@ Faction templates are generated, not hand-edited: each one has a data script in 
 
 - `qmtemplate.py` — builders (`opt`, `unit`, `fixed`, `standard`, `toggle`, `armoury`, `items`, `standard_foc`, `unit_limit`, `trait`, `template`, `write`) and an outline viewer.
 - `factions/wh40k3_dark_eldar.py`, `factions/wh40k3_tau.py` — worked examples of stand-alone codexes. Copy the closer one as the starting point for the next codex.
-- `factions/wh40k3_dark_angels.py`, `factions/wh40k3_blood_angels.py` — worked examples of supplement codexes built on a parent template (see below).
+- `WH40K3/Dark Angels.qmtemplate` and `WH40K3/Blood Angels.qmtemplate` were built as supplements of Space Marines (see below); their scripts were retired once the templates moved to in-app editing.
 
 Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorted keys, whole-number reals bare (`<real>20</real>`, `<real>0</real>`), fractions as-is (`<real>-0.34</real>`), Prerequisite as an array even with one condition. The Dark Eldar script rebuilds the app-saved `WH40K3/Dark Eldar.qmtemplate` byte-for-byte; keep it that way, so after the user re-saves a template in the app, regenerating shows only real differences. When the user has edited a generated template in the app, diff it against the script's output and fold their changes back into the script.
 
@@ -64,7 +64,7 @@ Some codexes only list what differs from a parent army ("Tactical Squad — see 
 - Edit the copy in place: `find_option(unit, 'Veteran Sergeant')` to change an option, `remove_options(unit, [...])` to drop options (it removes the parent's special-character options too, e.g. Lysander), or replace a whole `Equipment` group.
 - Units the supplement rewrites (different points, squad sizes or weapons) can still start from the closest parent unit; units new to the supplement are built with `unit()` as usual.
 - Keep the parent's armoury and drop or replace the items the codex removes; sort the new items into the existing list.
-- Because the script reads the parent, re-run supplements after the parent template changes.
+- Because the script reads the parent, re-run supplements after the parent template changes — but only while the supplement is still generated. Once the user maintains a supplement in the app, its script is retired: re-running it would overwrite their edits and pull in parent-only content (other chapters' units, traits and upgrades).
 
 ## 3. Build, check, publish
 
