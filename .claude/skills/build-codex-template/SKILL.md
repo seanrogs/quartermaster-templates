@@ -9,7 +9,7 @@ Faction templates are generated, not hand-edited: each one has a data script in 
 
 - `qmtemplate.py` — builders (`opt`, `unit`, `fixed`, `standard`, `toggle`, `armoury`, `items`, `standard_foc`, `unit_limit`, `trait`, `template`, `write`) and an outline viewer.
 - `factions/wh40k3_dark_eldar.py`, `factions/wh40k3_tau.py` — worked examples of stand-alone codexes. Copy the closer one as the starting point for the next codex.
-- `factions/wh40k3_daemonhunters.py` — copies allied units from Space Marines and Imperial Guard and reduces them to their basic versions with `basic()` (drops anything needing a parent Trait variant), and builds Inquisitor retinues as one attached unit per henchman type.
+- `WH40K3/Daemonhunters.qmtemplate` was generated with allied units copied from Space Marines and Imperial Guard, reduced to their basic versions (anything needing a parent Trait variant dropped), then moved to in-app editing. It shows an Inquisitor retinue and an Allies trait (see the table below).
 - `WH40K3/Dark Angels.qmtemplate`, `WH40K3/Blood Angels.qmtemplate` and `WH40K3/Space Wolves.qmtemplate` were built as supplements of Space Marines (see below); their scripts were retired once the templates moved to in-app editing. Space Wolves shows an armoury with two price columns (Wolf Guard and Other) as two Items categories.
 
 Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorted keys, whole-number reals bare (`<real>20</real>`, `<real>0</real>`), fractions as-is (`<real>-0.34</real>`), Prerequisite as an array even with one condition. The Dark Eldar script rebuilds the app-saved `WH40K3/Dark Eldar.qmtemplate` byte-for-byte; keep it that way, so after the user re-saves a template in the app, regenerating shows only real differences. When the user has edited a generated template in the app, diff it against the script's output and fold their changes back into the script.
@@ -51,13 +51,16 @@ Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorte
 | Dedicated transport | attach it: `attached=[raider()]`; compulsory transport adds `lower=1` |
 | Special character | `upper=1`, all wargear as `fixed(...)` at 0 pts, army restrictions in `prereq` |
 | Vehicle | stats `FA10•SA10•RA10•BS4`; walkers/vehicle-like characters mix in `WS•BS•S•…•I•A` |
+| Retinue of mixed character models (Inquisitor's henchmen: 3-12, up to 3 of each type) | one attached Size-0-based unit with the retinue's Minimum/Maximum Size, `Per Unit: True`; one Command group whose first option is a generic `Henchman` at 0 pts, `count=<min>, maximum=-1, default=True` filling the unit, then each type with `maximum=3` and its profile. Variants of one type (Veteran, Combat-Servitor, Gun-Servitor) are a nested subgroup under that type (`Warrior`), not separate options |
+| A leader gains a bonus from models in its retinue (+1 I with a Familiar) | on the leader, a 0-pt Magic group option (`Henchman benefits`, `prereq='Henchmen Retinue'`) with one sub-option per benefit, `prereq` naming the retinue option and `stats='I+1'` |
+| Allies or inducted forces from another army | a Trait (`Allies`: `no Allies` / `Inducted Imperial Guard` / `Allied Space Marines`); the copied units carry the variant as their `prereq`; a variant itself can carry a Prerequisite (`no Grey Knights`) |
 | Restrictions the app can't enforce ("one per army", "Haemonculi only", "10 models or fewer") | `prereq='…'` free-text note; separate conditions go in a list, `prereq=['Army led by an Archon', 'not Wych Cult']` |
 
 Prerequisites: the app honours both `not X` and `no X`, so pick whichever reads better — `not X` for a Trait variant (`not Cursed Founding`), `no X` for an upgrade or unit name (`no Terminator armour`, `no Veteran Sergeants`). Each condition is its own list entry: `['Iron Hands', 'Terminator armour']`, never `'Iron Hands, Terminator armour'` or `'0-1; Imperial Fists'`. Alternatives within one condition use `/`: `'Standard / Priests / Tanith First & Only'`; single words may skip the spaces (`'Officers/Enginseers'`). A condition naming an option matches without being exact (`Sorcerer` matches `Aspiring Champion Sorcerer`).
 
 Armoury allowances: the Magic Items name lists the Items categories it opens (`'Wargear, Daemonic Gifts'`); a name that matches no category (`'Armoury'`) opens all of them.
 
-Stat strings use `•` between characteristics; keep codex oddities as written (`A2(4)`, `T3(4)`, `AD6`, `Sv-` for no save). Equipment and armoury item names are lowercase common nouns (`plasma grenades`, `shadow field`); named artefacts and special rules keep their capitals (`Crucible of Malediction`, `Animus Vitae`). Army-wide special rules (e.g. Fleet of Foot) are not repeated on every unit.
+Stat strings use `•` between characteristics; keep codex oddities as written (`A2(4)`, `T3(4)`, `AD6`, `Sv-` for no save). Equipment and armoury item names are lowercase common nouns (`plasma grenades`, `shadow field`); named artefacts and special rules keep their capitals (`Crucible of Malediction`, `Animus Vitae`). Army-wide special rules (e.g. Fleet of Foot) are not repeated on every unit. Special Rules holds only named rules (usually bold in the codex) — never a summary of rules text; put restrictions in `prereq` notes instead.
 
 ## Supplement codexes
 
