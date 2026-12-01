@@ -7142,6 +7142,8 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>S=10</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -7260,7 +7262,7 @@
 					<key>Special Rules</key>
 					<string>Walker; Old &amp; Wise; Hard to Kill; Leader</string>
 					<key>Stats</key>
-					<string>WS5•BS5•S6(10)•FA12•SA12•RA10•I4•A3</string>
+					<string>WS5•BS5•S6•FA12•SA12•RA10•I4•A3</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -9678,10 +9680,12 @@
 					<array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Equipped</key>
-								<true/>
+								<key>Maximum</key>
+								<real>1</real>
 								<key>Name</key>
 								<string>Space Marine bikes</string>
 								<key>Options</key>
@@ -9701,8 +9705,12 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>T+1</string>
 							</dict>
 							<dict>
+								<key>Count</key>
+								<integer>0</integer>
 								<key>Name</key>
 								<string>jump packs</string>
 								<key>Points</key>
