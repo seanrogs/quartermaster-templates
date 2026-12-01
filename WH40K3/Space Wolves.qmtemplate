@@ -448,10 +448,10 @@
 			<key>Unit Limits</key>
 			<array>
 				<dict>
-					<key>Lower Limit</key>
-					<integer>1</integer>
 					<key>Name</key>
-					<string>One HQ per 750 points</string>
+					<string>HQ</string>
+					<key>Per Points</key>
+					<real>750</real>
 					<key>Units</key>
 					<array>
 						<string>Wolf Lord</string>
@@ -1185,8 +1185,6 @@
 					<array>
 						<array>
 							<dict>
-								<key>Additional</key>
-								<true/>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
@@ -2153,8 +2151,6 @@
 					<array>
 						<array>
 							<dict>
-								<key>Additional</key>
-								<true/>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
@@ -4076,8 +4072,6 @@
 					<array>
 						<array>
 							<dict>
-								<key>Additional</key>
-								<true/>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
@@ -4404,6 +4398,8 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>S=10</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4522,7 +4518,7 @@
 					<key>Special Rules</key>
 					<string>Walker; Old &amp; Wise; Hard to Kill; Leader</string>
 					<key>Stats</key>
-					<string>WS5•BS5•S6(10)•FA12•SA12•RA10•I4•A3</string>
+					<string>WS5•BS5•S6•FA12•SA12•RA10•I4•A3</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -7146,164 +7142,6 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
-								<key>Stats</key>
-								<string>S=10</string>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>missile launcher</string>
-								<key>Points</key>
-								<real>10</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>assault cannon</string>
-								<key>Points</key>
-								<real>30</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>twin-linked lascannon</string>
-								<key>Points</key>
-								<real>50</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>twin-linked heavy bolters</string>
-								<key>Points</key>
-								<real>20</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>multi-melta</string>
-								<key>Points</key>
-								<real>40</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>plasma cannon</string>
-								<key>Points</key>
-								<real>40</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>twin-linked autocannon</string>
-								<key>Points</key>
-								<real>35</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>extra armour</string>
-								<key>Points</key>
-								<real>5</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>searchlight</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>smoke launchers</string>
-								<key>Points</key>
-								<real>3</real>
-							</dict>
-						</array>
-					</array>
-					<key>Maximum Size</key>
-					<integer>1</integer>
-					<key>Minimum Size</key>
-					<integer>1</integer>
-					<key>Name</key>
-					<string>Dreadnought</string>
-					<key>Points</key>
-					<real>75</real>
-					<key>Size</key>
-					<integer>1</integer>
-					<key>Special Rules</key>
-					<string>Walker</string>
-					<key>Stats</key>
-					<string>WS4•BS4•S6•FA12•SA12•RA10•I4•A2</string>
-				</dict>
-				<dict>
-					<key>Equipment</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Dreadnought close combat weapon</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>built-in storm bolter</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>built-in heavy flamer</string>
-											<key>Points</key>
-											<real>10</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -7423,6 +7261,184 @@
 					<string>Walker; Old &amp; Wise; Hard to Kill; Leader</string>
 					<key>Stats</key>
 					<string>WS5•BS5•S6(10)•FA12•SA12•RA10•I4•A3</string>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Dreadnought close combat weapon</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>built-in storm bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>built-in heavy flamer</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+								<key>Stats</key>
+								<string>S=10</string>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>missile launcher</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>assault cannon</string>
+								<key>Points</key>
+								<real>30</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>twin-linked lascannon</string>
+								<key>Points</key>
+								<real>50</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>twin-linked heavy bolters</string>
+								<key>Points</key>
+								<real>20</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>40</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>plasma cannon</string>
+								<key>Points</key>
+								<real>40</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>twin-linked autocannon</string>
+								<key>Points</key>
+								<real>35</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>extra armour</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>searchlight</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>smoke launchers</string>
+								<key>Points</key>
+								<real>3</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Dreadnought</string>
+					<key>Points</key>
+					<real>75</real>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Walker</string>
+					<key>Stats</key>
+					<string>WS4•BS4•S6•FA12•SA12•RA10•I4•A2</string>
+				</dict>
+				<dict>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Wolf Guard</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Leaders and Bodyguard</string>
+					</array>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Leaders and Bodyguard</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -7891,8 +7907,6 @@
 					<array>
 						<array>
 							<dict>
-								<key>Additional</key>
-								<true/>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
@@ -9569,26 +9583,8 @@
 					<array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>twin-linked bolters</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Space Marine bikes</string>
-								</array>
-							</dict>
-						</array>
-						<array>
-							<dict>
 								<key>Count</key>
-								<integer>3</integer>
-								<key>Default</key>
-								<true/>
+								<integer>0</integer>
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
@@ -9603,6 +9599,18 @@
 								<string>close combat weapon</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>bolt pistol &amp; close combat weapon</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>jump packs</string>
+								</array>
 							</dict>
 						</array>
 						<array>
@@ -9670,20 +9678,31 @@
 					<array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Space Marine bikes</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>twin-linked bolters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
 							<dict>
-								<key>Count</key>
-								<integer>0</integer>
 								<key>Name</key>
 								<string>jump packs</string>
 								<key>Points</key>
@@ -9706,7 +9725,7 @@
 					<key>Special Rules</key>
 					<string>Headstrong; Berserk Charge</string>
 					<key>Stats</key>
-					<string>WS3•BS3•S4•T4(5)•W1•I4•A1•Ld8•Sv3+</string>
+					<string>WS3•BS3•S4•T4•W1•I4•A1•Ld8•Sv3+</string>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -11325,6 +11344,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261201</integer>
 </dict>
 </plist>
