@@ -980,8 +980,18 @@
 							<array>
 								<array>
 									<dict>
-										<key>Additional</key>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
 										<true/>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>Henchman</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -1007,16 +1017,10 @@
 										</array>
 										<key>Points</key>
 										<real>6</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 I; one more psychic power per Familiar</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -1056,16 +1060,10 @@
 										</array>
 										<key>Points</key>
 										<real>8</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 Ld (max 10); Daemons assault as through difficult ground</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Magic Items</key>
@@ -1088,9 +1086,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
@@ -1102,9 +1098,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
@@ -1113,49 +1107,243 @@
 													<real>0</real>
 												</dict>
 											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Maximum</key>
+													<real>2</real>
+													<key>Name</key>
+													<string>bolt pistol</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>close combat weapon</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>hellpistol</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>needle pistol</string>
+													<key>Points</key>
+													<real>5</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>plasma pistol</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>power weapon</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>storm shield</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>bolter</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-flamer</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-grenade launcher</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-plasma gun</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-meltagun</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-needle pistol</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>hellgun</string>
+													<key>Points</key>
+													<real>2</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>storm bolter</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+											</array>
 										</array>
 										<key>Points</key>
 										<real>8</real>
-										<key>Special Rules</key>
-										<string>Inquisitor may allocate wounds to an Acolyte; 15 pts of Wargear each</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
 										<real>3</real>
 										<key>Name</key>
-										<string>Imperial Guard Veteran</string>
+										<string>Warrior</string>
 										<key>Options</key>
 										<array>
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
-													<real>1</real>
+													<real>-1</real>
 													<key>Name</key>
-													<string>hellgun</string>
+													<string>Imperial Guard Veteran with hellgun</string>
 													<key>Points</key>
 													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with hellpistol and close combat weapon</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with shotgun</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with flamer</string>
+													<key>Points</key>
+													<real>5</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with plasma gun</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with meltagun</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with grenade launcher</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Name</key>
+													<string>Combat-Servitor with power fist and close combat weapon</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Name</key>
+													<string>Gun Servitor with heavy bolter</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Name</key>
+													<string>Gun Servitor with multi-melta</string>
+													<key>Points</key>
+													<real>25</real>
+												</dict>
+												<dict>
+													<key>Name</key>
+													<string>Gun Servitor with plasma cannon</string>
+													<key>Points</key>
+													<real>35</real>
+													<key>Prerequisite</key>
+													<array>
+														<string>0-1 per retinue</string>
+													</array>
 												</dict>
 											</array>
 											<array>
 												<dict>
-													<key>Count</key>
-													<integer>1</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
+													<key>Equipped</key>
+													<true/>
 													<key>Name</key>
 													<string>targeter</string>
 													<key>Points</key>
@@ -1164,12 +1352,10 @@
 											</array>
 											<array>
 												<dict>
-													<key>Count</key>
-													<integer>1</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
+													<key>Equipped</key>
+													<true/>
 													<key>Name</key>
 													<string>frag grenades</string>
 													<key>Points</key>
@@ -1178,12 +1364,10 @@
 											</array>
 											<array>
 												<dict>
-													<key>Count</key>
-													<integer>1</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
+													<key>Equipped</key>
+													<true/>
 													<key>Name</key>
 													<string>krak grenades</string>
 													<key>Points</key>
@@ -1193,148 +1377,10 @@
 										</array>
 										<key>Points</key>
 										<real>10</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS</string>
 										<key>Stats</key>
 										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
 									</dict>
 									<dict>
-										<key>Additional</key>
-										<true/>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>Combat-Servitor</string>
-										<key>Options</key>
-										<array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>power fist and close combat weapon</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>targeter</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>frag grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>krak grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-										</array>
-										<key>Points</key>
-										<real>25</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS</string>
-										<key>Stats</key>
-										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
-									</dict>
-									<dict>
-										<key>Additional</key>
-										<true/>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>Gun-Servitor</string>
-										<key>Options</key>
-										<array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>targeter</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>frag grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>krak grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-										</array>
-										<key>Points</key>
-										<real>10</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS; must take a heavy weapon</string>
-										<key>Stats</key>
-										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -1374,16 +1420,10 @@
 										</array>
 										<key>Points</key>
 										<real>10</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 BS; two or more: re-roll one failed roll to hit</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -1423,147 +1463,23 @@
 										</array>
 										<key>Points</key>
 										<real>6</real>
-										<key>Special Rules</key>
-										<string>Free shots at Daemons or Deep Strikers arriving within 4D6"</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
 								</array>
 							</array>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>3</real>
-										<key>Name</key>
-										<string>hellpistol and close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>0</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>flamer</string>
-										<key>Points</key>
-										<real>5</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma gun</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>meltagun</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>grenade launcher</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>3</real>
-										<key>Name</key>
-										<string>heavy bolter</string>
-										<key>Points</key>
-										<real>15</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>multi-melta</string>
-										<key>Points</key>
-										<real>25</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma cannon</string>
-										<key>Points</key>
-										<real>35</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-											<string>0-1 per retinue</string>
-										</array>
-									</dict>
-								</array>
-							</array>
 							<key>Maximum Size</key>
-							<integer>0</integer>
+							<integer>12</integer>
 							<key>Minimum Size</key>
-							<integer>0</integer>
+							<integer>3</integer>
 							<key>Name</key>
-							<string>Henchmen</string>
+							<string>Inquisitor’s Retinue</string>
 							<key>Per Unit</key>
 							<true/>
 							<key>Points</key>
 							<real>0</real>
 							<key>Size</key>
-							<integer>0</integer>
-							<key>Special Rules</key>
-							<string>Retinue of 3-12 Henchmen</string>
+							<integer>3</integer>
 						</dict>
 						<dict>
 							<key>Equipment</key>
@@ -2240,6 +2156,88 @@
 							</dict>
 						</array>
 					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Henchman benefits</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Familiar benefit</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Familiar</string>
+											</array>
+											<key>Stats</key>
+											<string>I+1</string>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Hierophant benefit</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Hierophant</string>
+											</array>
+											<key>Stats</key>
+											<string>Ld+1</string>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Warrior benefit</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Warrior</string>
+											</array>
+											<key>Stats</key>
+											<string>WS+1</string>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Sage benefit</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Sage</string>
+											</array>
+											<key>Stats</key>
+											<string>BS+1</string>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Henchmen Retinue</string>
+								</array>
+							</dict>
+						</array>
+					</array>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -2257,6 +2255,8 @@
 							<real>-1</real>
 							<key>Name</key>
 							<string>Psychic Powers</string>
+							<key>Prerequisite</key>
+							<string>one power, plus one per Familiar</string>
 						</dict>
 					</array>
 					<key>Maximum Size</key>
@@ -2270,7 +2270,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Psyker (one power, plus one per Familiar); Iron Will; Independent Character</string>
+					<string>Psyker; Iron Will; Independent Character</string>
 					<key>Stats</key>
 					<string>WS4•BS4•S3•T3•W3•I4•A3•Ld10•Sv3+</string>
 					<key>Upper Limit</key>
@@ -2347,10 +2347,6 @@
 							<string>Grey Knight Terminators</string>
 							<key>Points</key>
 							<real>46</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>not Radical</string>
-							</array>
 							<key>Singular Name</key>
 							<string>Grey Knight Terminator</string>
 							<key>Size</key>
@@ -2596,7 +2592,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<real>-1</real>
+							<real>1</real>
 							<key>Name</key>
 							<string>Psychic Powers</string>
 						</dict>
@@ -2616,7 +2612,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Grey Knights; Psyker (one power); Independent Character</string>
+					<string>Grey Knights; Psyker; Independent Character</string>
 					<key>Stats</key>
 					<string>WS5•BS5•S4•T4•W3•I5•A4•Ld10•Sv2+/5+</string>
 					<key>Upper Limit</key>
@@ -2693,10 +2689,6 @@
 							<string>Grey Knight Terminators</string>
 							<key>Points</key>
 							<real>46</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>not Radical</string>
-							</array>
 							<key>Singular Name</key>
 							<string>Grey Knight Terminator</string>
 							<key>Size</key>
@@ -2942,7 +2934,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<real>-1</real>
+							<real>1</real>
 							<key>Name</key>
 							<string>Psychic Powers</string>
 						</dict>
@@ -2962,7 +2954,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Grey Knights; Psyker (one power); Independent Character</string>
+					<string>Grey Knights; Psyker; Independent Character</string>
 					<key>Stats</key>
 					<string>WS5•BS4•S4•T4•W1•I4•A3•Ld10•Sv2+/5+</string>
 					<key>Upper Limit</key>
@@ -2976,8 +2968,18 @@
 							<array>
 								<array>
 									<dict>
-										<key>Additional</key>
+										<key>Count</key>
+										<integer>3</integer>
+										<key>Default</key>
 										<true/>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>Henchman</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -3003,16 +3005,10 @@
 										</array>
 										<key>Points</key>
 										<real>6</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 I; one more psychic power per Familiar</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -3052,16 +3048,10 @@
 										</array>
 										<key>Points</key>
 										<real>8</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 Ld (max 10); Daemons assault as through difficult ground</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Magic Items</key>
@@ -3084,9 +3074,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
@@ -3098,9 +3086,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
@@ -3109,49 +3095,251 @@
 													<real>0</real>
 												</dict>
 											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Maximum</key>
+													<real>2</real>
+													<key>Name</key>
+													<string>bolt pistol</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>close combat weapon</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>hellpistol</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>needle pistol</string>
+													<key>Points</key>
+													<real>5</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>plasma pistol</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>power weapon</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>storm shield</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>bolter</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-flamer</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-grenade launcher</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-plasma gun</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-meltagun</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-needle pistol</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>hellgun</string>
+													<key>Points</key>
+													<real>2</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>storm bolter</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+											</array>
 										</array>
 										<key>Points</key>
 										<real>8</real>
-										<key>Special Rules</key>
-										<string>Inquisitor may allocate wounds to an Acolyte; 15 pts of Wargear each</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
 										<real>4</real>
 										<key>Name</key>
-										<string>Imperial Guard Veteran</string>
+										<string>Warrior</string>
 										<key>Options</key>
 										<array>
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
-													<real>1</real>
+													<real>-1</real>
 													<key>Name</key>
-													<string>hellgun</string>
+													<string>Imperial Guard Veteran with hellgun</string>
 													<key>Points</key>
 													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with hellpistol and close combat weapon</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with shotgun</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with flamer</string>
+													<key>Points</key>
+													<real>5</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with plasma gun</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with meltagun</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with grenade launcher</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Combat-Servitor with power fist and close combat weapon</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Gun Servitor with heavy bolter</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Gun Servitor with multi-melta</string>
+													<key>Points</key>
+													<real>25</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Gun Servitor with plasma cannon</string>
+													<key>Points</key>
+													<real>35</real>
+													<key>Prerequisite</key>
+													<array>
+														<string>0-1 per retinue</string>
+													</array>
 												</dict>
 											</array>
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
+													<integer>0</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
 													<key>Name</key>
 													<string>targeter</string>
 													<key>Points</key>
@@ -3161,11 +3349,9 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
+													<integer>0</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
 													<key>Name</key>
 													<string>frag grenades</string>
 													<key>Points</key>
@@ -3175,11 +3361,9 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
+													<integer>0</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
 													<key>Name</key>
 													<string>krak grenades</string>
 													<key>Points</key>
@@ -3189,148 +3373,10 @@
 										</array>
 										<key>Points</key>
 										<real>10</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS</string>
 										<key>Stats</key>
 										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
 									</dict>
 									<dict>
-										<key>Additional</key>
-										<true/>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>Combat-Servitor</string>
-										<key>Options</key>
-										<array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>power fist and close combat weapon</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>targeter</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>frag grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>krak grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-										</array>
-										<key>Points</key>
-										<real>25</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS</string>
-										<key>Stats</key>
-										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
-									</dict>
-									<dict>
-										<key>Additional</key>
-										<true/>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>Gun-Servitor</string>
-										<key>Options</key>
-										<array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>targeter</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>frag grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>krak grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-										</array>
-										<key>Points</key>
-										<real>10</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS; must take a heavy weapon</string>
-										<key>Stats</key>
-										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -3370,16 +3416,10 @@
 										</array>
 										<key>Points</key>
 										<real>10</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 BS; two or more: re-roll one failed roll to hit</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -3419,147 +3459,23 @@
 										</array>
 										<key>Points</key>
 										<real>6</real>
-										<key>Special Rules</key>
-										<string>Free shots at Daemons or Deep Strikers arriving within 4D6"</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
 								</array>
 							</array>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>4</real>
-										<key>Name</key>
-										<string>hellpistol and close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>0</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>flamer</string>
-										<key>Points</key>
-										<real>5</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma gun</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>meltagun</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>grenade launcher</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>4</real>
-										<key>Name</key>
-										<string>heavy bolter</string>
-										<key>Points</key>
-										<real>15</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>multi-melta</string>
-										<key>Points</key>
-										<real>25</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma cannon</string>
-										<key>Points</key>
-										<real>35</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-											<string>0-1 per retinue</string>
-										</array>
-									</dict>
-								</array>
-							</array>
 							<key>Maximum Size</key>
-							<integer>0</integer>
+							<integer>15</integer>
 							<key>Minimum Size</key>
-							<integer>0</integer>
+							<integer>3</integer>
 							<key>Name</key>
-							<string>Henchmen</string>
+							<string>Inquisitor’s Retinue</string>
 							<key>Per Unit</key>
 							<true/>
 							<key>Points</key>
 							<real>0</real>
 							<key>Size</key>
-							<integer>0</integer>
-							<key>Special Rules</key>
-							<string>Retinue of up to 15 Henchmen</string>
+							<integer>3</integer>
 						</dict>
 						<dict>
 							<key>Equipment</key>
@@ -4021,6 +3937,11 @@
 								<real>0</real>
 							</dict>
 						</array>
+					</array>
+					<key>Limit From Points</key>
+					<real>1500</real>
+					<key>Magic</key>
+					<array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -4049,9 +3970,58 @@
 								<real>0</real>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Henchman benefits</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Warrior benefit</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Warrior</string>
+											</array>
+											<key>Stats</key>
+											<string>WS+1</string>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Sage benefit</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Sage</string>
+											</array>
+											<key>Stats</key>
+											<string>BS+1</string>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Henchmen Retinue</string>
+								</array>
+							</dict>
+						</array>
 					</array>
-					<key>Limit From Points</key>
-					<real>1500</real>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -4144,10 +4114,6 @@
 							<string>Grey Knight Terminators</string>
 							<key>Points</key>
 							<real>46</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>not Radical</string>
-							</array>
 							<key>Singular Name</key>
 							<string>Grey Knight Terminator</string>
 							<key>Size</key>
@@ -4216,6 +4182,11 @@
 								<real>0</real>
 							</dict>
 						</array>
+					</array>
+					<key>Limit From Points</key>
+					<real>1500</real>
+					<key>Magic</key>
+					<array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -4245,8 +4216,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Limit From Points</key>
-					<real>1500</real>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -4303,8 +4272,18 @@
 							<array>
 								<array>
 									<dict>
-										<key>Additional</key>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
 										<true/>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>Henchman</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -4330,16 +4309,10 @@
 										</array>
 										<key>Points</key>
 										<real>6</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 I; one more psychic power per Familiar</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -4379,16 +4352,10 @@
 										</array>
 										<key>Points</key>
 										<real>8</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 Ld (max 10); Daemons assault as through difficult ground</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Magic Items</key>
@@ -4411,9 +4378,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
@@ -4425,9 +4390,7 @@
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
@@ -4436,49 +4399,251 @@
 													<real>0</real>
 												</dict>
 											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Maximum</key>
+													<real>2</real>
+													<key>Name</key>
+													<string>bolt pistol</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>close combat weapon</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>hellpistol</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>needle pistol</string>
+													<key>Points</key>
+													<real>5</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>plasma pistol</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>power weapon</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>storm shield</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>bolter</string>
+													<key>Points</key>
+													<real>1</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-flamer</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-grenade launcher</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-plasma gun</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-meltagun</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>bolter-needle pistol</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>hellgun</string>
+													<key>Points</key>
+													<real>2</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>storm bolter</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+											</array>
 										</array>
 										<key>Points</key>
 										<real>8</real>
-										<key>Special Rules</key>
-										<string>Inquisitor may allocate wounds to an Acolyte; 15 pts of Wargear each</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
 										<real>3</real>
 										<key>Name</key>
-										<string>Imperial Guard Veteran</string>
+										<string>Warrior</string>
 										<key>Options</key>
 										<array>
 											<array>
 												<dict>
 													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
+													<integer>0</integer>
 													<key>Maximum</key>
-													<real>1</real>
+													<real>-1</real>
 													<key>Name</key>
-													<string>hellgun</string>
+													<string>Imperial Guard Veteran with hellgun</string>
 													<key>Points</key>
 													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with hellpistol and close combat weapon</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with shotgun</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with flamer</string>
+													<key>Points</key>
+													<real>5</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with plasma gun</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with meltagun</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Imperial Guard Veteran with grenade launcher</string>
+													<key>Points</key>
+													<real>10</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Combat-Servitor with power fist and close combat weapon</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Gun Servitor with heavy bolter</string>
+													<key>Points</key>
+													<real>15</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Gun Servitor with multi-melta</string>
+													<key>Points</key>
+													<real>25</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
+													<string>Gun Servitor with plasma cannon</string>
+													<key>Points</key>
+													<real>35</real>
+													<key>Prerequisite</key>
+													<array>
+														<string>0-1 per retinue</string>
+													</array>
 												</dict>
 											</array>
 											<array>
 												<dict>
-													<key>Count</key>
-													<integer>1</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
+													<key>Equipped</key>
+													<true/>
 													<key>Name</key>
 													<string>targeter</string>
 													<key>Points</key>
@@ -4487,12 +4652,10 @@
 											</array>
 											<array>
 												<dict>
-													<key>Count</key>
-													<integer>1</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
+													<key>Equipped</key>
+													<true/>
 													<key>Name</key>
 													<string>frag grenades</string>
 													<key>Points</key>
@@ -4501,12 +4664,10 @@
 											</array>
 											<array>
 												<dict>
-													<key>Count</key>
-													<integer>1</integer>
 													<key>Default</key>
 													<true/>
-													<key>Maximum</key>
-													<real>1</real>
+													<key>Equipped</key>
+													<true/>
 													<key>Name</key>
 													<string>krak grenades</string>
 													<key>Points</key>
@@ -4516,148 +4677,10 @@
 										</array>
 										<key>Points</key>
 										<real>10</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS</string>
 										<key>Stats</key>
 										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
 									</dict>
 									<dict>
-										<key>Additional</key>
-										<true/>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>Combat-Servitor</string>
-										<key>Options</key>
-										<array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>power fist and close combat weapon</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>targeter</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>frag grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>krak grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-										</array>
-										<key>Points</key>
-										<real>25</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS</string>
-										<key>Stats</key>
-										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
-									</dict>
-									<dict>
-										<key>Additional</key>
-										<true/>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>Gun-Servitor</string>
-										<key>Options</key>
-										<array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>targeter</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>frag grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-											<array>
-												<dict>
-													<key>Count</key>
-													<integer>1</integer>
-													<key>Default</key>
-													<true/>
-													<key>Maximum</key>
-													<real>1</real>
-													<key>Name</key>
-													<string>krak grenades</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-											</array>
-										</array>
-										<key>Points</key>
-										<real>10</real>
-										<key>Special Rules</key>
-										<string>Warrior: Inquisitor +1 WS; must take a heavy weapon</string>
-										<key>Stats</key>
-										<string>WS3•BS4•S3•T3•W1•I3•A1•Ld8•Sv4+</string>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -4697,16 +4720,10 @@
 										</array>
 										<key>Points</key>
 										<real>10</real>
-										<key>Special Rules</key>
-										<string>Inquisitor +1 BS; two or more: re-roll one failed roll to hit</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
-								</array>
-								<array>
 									<dict>
-										<key>Additional</key>
-										<true/>
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
@@ -4746,147 +4763,23 @@
 										</array>
 										<key>Points</key>
 										<real>6</real>
-										<key>Special Rules</key>
-										<string>Free shots at Daemons or Deep Strikers arriving within 4D6"</string>
 										<key>Stats</key>
 										<string>WS3•BS3•S3•T3•W1•I3•A1•Ld8•Sv6+</string>
 									</dict>
 								</array>
 							</array>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>3</real>
-										<key>Name</key>
-										<string>hellpistol and close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>0</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>flamer</string>
-										<key>Points</key>
-										<real>5</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma gun</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>meltagun</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>grenade launcher</string>
-										<key>Points</key>
-										<real>10</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Imperial Guard Veteran</string>
-										</array>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>3</real>
-										<key>Name</key>
-										<string>heavy bolter</string>
-										<key>Points</key>
-										<real>15</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>multi-melta</string>
-										<key>Points</key>
-										<real>25</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-										</array>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma cannon</string>
-										<key>Points</key>
-										<real>35</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Gun-Servitor</string>
-											<string>0-1 per retinue</string>
-										</array>
-									</dict>
-								</array>
-							</array>
 							<key>Maximum Size</key>
-							<integer>0</integer>
+							<integer>6</integer>
 							<key>Minimum Size</key>
-							<integer>0</integer>
+							<integer>1</integer>
 							<key>Name</key>
-							<string>Henchmen</string>
+							<string>Inquisitor’s Retinue</string>
 							<key>Per Unit</key>
 							<true/>
 							<key>Points</key>
 							<real>0</real>
 							<key>Size</key>
-							<integer>0</integer>
-							<key>Special Rules</key>
-							<string>Retinue of 0-6 Henchmen</string>
+							<integer>1</integer>
 						</dict>
 						<dict>
 							<key>Equipment</key>
@@ -5580,6 +5473,8 @@
 							<real>-1</real>
 							<key>Name</key>
 							<string>Psychic Powers</string>
+							<key>Prerequisite</key>
+							<string>one power, plus one per Familiar</string>
 						</dict>
 					</array>
 					<key>Maximum Size</key>
@@ -5593,7 +5488,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Psyker (one power, plus one per Familiar); Independent Character</string>
+					<string>Psyker; Independent Character</string>
 					<key>Stats</key>
 					<string>WS4•BS4•S3•T3•W2•I4•A2•Ld8•Sv4+</string>
 				</dict>
@@ -5604,7 +5499,6 @@
 						<array>
 							<string>Ordo Malleus Inquisitor Lord</string>
 							<string>Ordo Malleus Inquisitor</string>
-							<string>Inquisitor Lord Torquemada Coteaz</string>
 						</array>
 					</dict>
 					<key>Maximum Size</key>
@@ -7605,7 +7499,7 @@
 					<real>15</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 					</array>
 					<key>Size</key>
 					<integer>4</integer>
@@ -7949,7 +7843,7 @@
 					<real>13</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 					</array>
 					<key>Size</key>
 					<integer>4</integer>
@@ -9087,384 +8981,6 @@
 							<key>Upper Limit</key>
 							<integer>1</integer>
 						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>laspistol</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>force weapon</string>
-										<key>Points</key>
-										<real>25</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Imperial Guard Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Sanctioned Psyker</string>
-							<key>Points</key>
-							<real>12</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Sanctioned Psykers</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; It’s For Your Own Good!; Psychic Powers</string>
-							<key>Stats</key>
-							<string>WS2•BS2•S3•T3•W1•I3•A1•Ld8•Sv5+</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>laspistol</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>power fist</string>
-										<key>Points</key>
-										<real>20</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>power weapon</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Imperial Guard Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Commissar</string>
-							<key>Points</key>
-							<real>40</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Commissars</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; It’s For Your Own Good!; Summary Execution</string>
-							<key>Stats</key>
-							<string>WS4•BS4•S3•T3•W2•I4•A2•Ld10•Sv5+</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>eviscerator</string>
-										<key>Points</key>
-										<real>25</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Imperial Guard Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Priest</string>
-							<key>Points</key>
-							<real>40</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Priests</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; Fanatical; Righteous Fury</string>
-							<key>Stats</key>
-							<string>WS3•BS3•S3•T3•W2•I4•A2•Ld8•Sv-</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
 					</array>
 					<key>Maximum Size</key>
 					<integer>0</integer>
@@ -9478,7 +8994,7 @@
 					<real>0</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Inducted Imperial Guard: no Allied Space Marines</string>
+						<string>Inducted Imperial Guard</string>
 					</array>
 					<key>Size</key>
 					<integer>0</integer>
@@ -9700,384 +9216,6 @@
 							<string>Tank; Amphibious</string>
 							<key>Stats</key>
 							<string>FA12•SA10•RA10•BS3</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>laspistol</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>force weapon</string>
-										<key>Points</key>
-										<real>25</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Imperial Guard Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Sanctioned Psyker</string>
-							<key>Points</key>
-							<real>12</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Sanctioned Psykers</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; It’s For Your Own Good!; Psychic Powers</string>
-							<key>Stats</key>
-							<string>WS2•BS2•S3•T3•W1•I3•A1•Ld8•Sv5+</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>laspistol</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>power fist</string>
-										<key>Points</key>
-										<real>20</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>power weapon</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Imperial Guard Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Commissar</string>
-							<key>Points</key>
-							<real>40</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Commissars</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; It’s For Your Own Good!; Summary Execution</string>
-							<key>Stats</key>
-							<string>WS4•BS4•S3•T3•W2•I4•A2•Ld10•Sv5+</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>eviscerator</string>
-										<key>Points</key>
-										<real>25</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Imperial Guard Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Priest</string>
-							<key>Points</key>
-							<real>40</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Priests</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; Fanatical; Righteous Fury</string>
-							<key>Stats</key>
-							<string>WS3•BS3•S3•T3•W2•I4•A2•Ld8•Sv-</string>
 							<key>Upper Limit</key>
 							<integer>1</integer>
 						</dict>
@@ -10389,7 +9527,7 @@
 					<real>60</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Inducted Imperial Guard: no Allied Space Marines</string>
+						<string>Inducted Imperial Guard</string>
 					</array>
 					<key>Size</key>
 					<integer>9</integer>
@@ -10831,7 +9969,7 @@
 					<real>25</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -10899,7 +10037,7 @@
 					<real>75</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -10949,7 +10087,7 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Singular Name</key>
@@ -11336,7 +10474,7 @@
 					<real>35</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -11558,7 +10696,7 @@
 					<real>35</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Inducted Imperial Guard: no Allied Space Marines</string>
+						<string>Inducted Imperial Guard</string>
 						<string>2+ Inducted Imperial Guard Troops choices</string>
 					</array>
 					<key>Singular Name</key>
@@ -11918,7 +11056,7 @@
 					<real>8</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Inducted Imperial Guard: no Allied Space Marines</string>
+						<string>Inducted Imperial Guard</string>
 						<string>2+ Inducted Imperial Guard Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -12064,15 +11202,15 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
+								<integer>0</integer>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
 								<string>Lance Strike</string>
 								<key>Points</key>
 								<real>70</real>
+								<key>Special Rules</key>
+								<string>Ordnance Blast</string>
 								<key>Stats</key>
 								<string>S10•AP1</string>
 							</dict>
@@ -12083,6 +11221,8 @@
 								<string>Melta torpedo</string>
 								<key>Points</key>
 								<real>80</real>
+								<key>Special Rules</key>
+								<string>Ordnance Blast, 2D6 armour penetration</string>
 								<key>Stats</key>
 								<string>S8•AP3</string>
 							</dict>
@@ -12093,6 +11233,8 @@
 								<string>Barrage bomb</string>
 								<key>Points</key>
 								<real>60</real>
+								<key>Special Rules</key>
+								<string>Ordnance Blast</string>
 								<key>Stats</key>
 								<string>S6•AP4</string>
 							</dict>
@@ -12270,6 +11412,10 @@
 					<string>Grey Knights Land Raider</string>
 					<key>Points</key>
 					<real>250</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Radical</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -12450,6 +11596,10 @@
 					<string>Grey Knights Land Raider Crusader</string>
 					<key>Points</key>
 					<real>255</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Radical</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -12673,6 +11823,10 @@
 					<string>Grey Knights Dreadnought</string>
 					<key>Points</key>
 					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Radical</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -13222,7 +12376,7 @@
 					<real>15</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -13346,7 +12500,7 @@
 					<real>250</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -13478,7 +12632,7 @@
 					<real>120</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -13610,7 +12764,7 @@
 					<real>100</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -13775,7 +12929,7 @@
 					<real>75</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Allied Space Marines: no Grey Knights or Inducted Imperial Guard</string>
+						<string>Allied Space Marines</string>
 						<string>2+ Allied Space Marine Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -14001,7 +13155,7 @@
 					<real>140</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Inducted Imperial Guard: no Allied Space Marines</string>
+						<string>Inducted Imperial Guard</string>
 						<string>2+ Inducted Imperial Guard Troops choices</string>
 					</array>
 					<key>Size</key>
@@ -14037,8 +13191,31 @@
 				</dict>
 			</array>
 		</dict>
+		<dict>
+			<key>Name</key>
+			<string>Allies</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>no Allies</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Inducted Imperial Guard</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Allied Space Marines</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>no Grey Knights</string>
+					</array>
+				</dict>
+			</array>
+		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261201</integer>
+	<integer>20261202</integer>
 </dict>
 </plist>
