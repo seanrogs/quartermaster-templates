@@ -9,6 +9,7 @@ Faction templates are generated, not hand-edited: each one has a data script in 
 
 - `qmtemplate.py` — builders (`opt`, `unit`, `fixed`, `standard`, `toggle`, `armoury`, `items`, `standard_foc`, `unit_limit`, `trait`, `template`, `write`) and an outline viewer.
 - `factions/wh40k3_dark_eldar.py`, `factions/wh40k3_tau.py` — worked examples of stand-alone codexes. Copy the closer one as the starting point for the next codex.
+- `factions/wh40k3_space_wolves.py` — a supplement still generated from its script: it copies the shared Space Marine entries from `WH40K3/Space Marines.qmtemplate`, and shows an armoury with two price columns (Wolf Guard and Other) as two Items categories.
 - `WH40K3/Dark Angels.qmtemplate` and `WH40K3/Blood Angels.qmtemplate` were built as supplements of Space Marines (see below); their scripts were retired once the templates moved to in-app editing.
 
 Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorted keys, whole-number reals bare (`<real>20</real>`, `<real>0</real>`), fractions as-is (`<real>-0.34</real>`), Prerequisite as an array even with one condition. The Dark Eldar script rebuilds the app-saved `WH40K3/Dark Eldar.qmtemplate` byte-for-byte; keep it that way, so after the user re-saves a template in the app, regenerating shows only real differences. When the user has edited a generated template in the app, diff it against the script's output and fold their changes back into the script.
