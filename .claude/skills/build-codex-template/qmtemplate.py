@@ -35,7 +35,7 @@ def _prereq(value):
 
 
 def opt(name, pts=0, count=0, maximum=None, default=False, equipped=False, stats=None,
-        prereq=None, options=None, rules=None, additional=False, magic_items=None):
+        prereq=None, options=None, rules=None, additional=False, magic_items=None, tallies=None):
     """One choice inside a group (equipment, command model, mount, ...)."""
     d = {'Name': name, 'Points': float(pts)}
     if equipped:
@@ -60,7 +60,14 @@ def opt(name, pts=0, count=0, maximum=None, default=False, equipped=False, stats
         d['Options'] = options
     if magic_items:
         d['Magic Items'] = magic_items
+    if tallies:
+        d['Tallies'] = _tallies(tallies)
     return d
+
+
+def _tallies(tallies):
+    """{'Faith Points': 1} -> Tallies array; the app totals each name across the army."""
+    return [{'Count': float(n), 'Name': name} for name, n in tallies.items()]
 
 
 def fixed(name):
@@ -85,11 +92,13 @@ def armoury(categories, limit=100):
 
 def unit(name, pts, stats, size=1, minimum=None, maximum=None, rules=None, upper=None, lower=None,
          plural=None, singular=None, equipment=None, command=None, mount=None, magic=None,
-         magic_items=None, attached=None, prereq=None, from_points=None, requires=None):
+         magic_items=None, attached=None, prereq=None, from_points=None, requires=None,
+         tallies=None):
     """A unit (or an attached unit). Points are per model.
 
     from_points: only allowed in armies of at least this many points (Limit From Points).
     requires: list of unit names, one of which must be in the army (Link Requirement).
+    tallies: {'Faith Points': 1} — per-unit counts the app totals across the army.
     """
     minimum = size if minimum is None else minimum
     maximum = size if maximum is None else maximum
@@ -110,6 +119,8 @@ def unit(name, pts, stats, size=1, minimum=None, maximum=None, rules=None, upper
         u['Limit From Points'] = float(from_points)
     if requires:
         u['Link Requirement'] = {'Names': list(requires)}
+    if tallies:
+        u['Tallies'] = _tallies(tallies)
     return u
 
 
