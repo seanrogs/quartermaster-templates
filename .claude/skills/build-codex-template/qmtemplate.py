@@ -216,6 +216,68 @@ def base_unit(parent, name, **changes):
     raise KeyError(name)
 
 
+def variant_names(parent):
+    """Every Trait variant name in the parent template (chapters, Cursed Founding chapters...)."""
+    return {v['Name'] for t in parent.get('Traits', []) for v in t['Variants']}
+
+
+def for_variant(node, keep, variants):
+    """Deep copy of node resolved for one parent Trait variant (e.g. a Space Marine chapter).
+
+    Prerequisite entries naming `keep` (or 'not <other variant>') are dropped as satisfied;
+    anything gated on another variant, or on 'not <keep>', is removed with its children.
+    Groups left empty disappear, and a group's Maximum moves to its new first option.
+    Returns None when node itself is removed.
+    """
+    def verdict(entry):
+        parts = [p.strip() for p in entry.split(' / ')]
+        if keep in parts:
+            return 'met'
+        if entry == 'not ' + keep:
+            return 'drop'
+        if entry.startswith('not ') and entry[4:] in variants:
+            return 'met'
+        if all(p in variants for p in parts):
+            return 'drop'
+        return 'keep'
+
+    def walk(x):
+        if isinstance(x, dict):
+            x = dict(x)
+            pre = x.get('Prerequisite')
+            if isinstance(pre, list):
+                verdicts = [verdict(e) for e in pre]
+                if 'drop' in verdicts:
+                    return None
+                pre = [e for e, v in zip(pre, verdicts) if v == 'keep']
+                if pre:
+                    x['Prerequisite'] = pre
+                else:
+                    del x['Prerequisite']
+            for k, v in list(x.items()):
+                if isinstance(v, (list, dict)):
+                    r = walk(v)
+                    if r in (None, []) and v:
+                        del x[k]
+                    else:
+                        x[k] = r
+            return x
+        if isinstance(x, list):
+            out = []
+            for el in x:
+                r = walk(el)
+                if r is None or (isinstance(el, list) and el and r == []):
+                    continue
+                out.append(r)
+            if x and isinstance(x[0], dict) and 'Maximum' in x[0] and out and 'Maximum' not in out[0]:
+                out[0]['Maximum'] = x[0]['Maximum']
+                out[0].setdefault('Count', 0)
+            return out
+        return x
+
+    return walk(copy.deepcopy(node))
+
+
 def base_items(parent, category):
     """A deep copy of one of the parent template's Items categories."""
     for cat in parent.get('Items', []):
