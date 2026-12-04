@@ -1710,10 +1710,6 @@
 						</array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
 								<key>Name</key>
 								<string>shoota</string>
 								<key>Points</key>
@@ -1920,7 +1916,7 @@
 					<key>Name</key>
 					<string>Arch-Overlord</string>
 					<key>Points</key>
-					<real>115</real>
+					<real>120</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3155,7 +3151,7 @@
 					<key>Name</key>
 					<string>Mega Arch-Overlord</string>
 					<key>Points</key>
-					<real>150</real>
+					<real>155</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -4894,10 +4890,6 @@
 						</array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
 								<key>Name</key>
 								<string>shoota</string>
 								<key>Points</key>
@@ -6339,7 +6331,7 @@
 					<key>Name</key>
 					<string>Mega Warboss</string>
 					<key>Points</key>
-					<real>150</real>
+					<real>115</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -7977,7 +7969,7 @@
 											<key>Name</key>
 											<string>‘eavy armour</string>
 											<key>Points</key>
-											<real>2</real>
+											<real>5</real>
 										</dict>
 									</array>
 									<array>
@@ -8067,38 +8059,25 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>sluggas</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>10</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>-1</real>
-											<key>Name</key>
-											<string>choppa</string>
-											<key>Points</key>
-											<real>0.0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>chainsword</string>
-											<key>Points</key>
-											<real>0.0</real>
-										</dict>
-									</array>
-								</array>
+								<string>sluggas and choppas</string>
 								<key>Points</key>
 								<real>0.0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>shootas</string>
+								<key>Points</key>
+								<real>0.0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-0.20000000000000001</real>
+								<key>Name</key>
+								<string>chainsword</string>
 								<key>Points</key>
 								<real>0.0</real>
 							</dict>
@@ -8120,7 +8099,7 @@
 								<key>Name</key>
 								<string>'eavy armour</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>3</real>
 								<key>Stats</key>
 								<string>Sv=4</string>
 							</dict>
@@ -9658,7 +9637,7 @@
 								<key>Name</key>
 								<string>'eavy armour</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>3</real>
 								<key>Stats</key>
 								<string>Sv=4</string>
 							</dict>
@@ -10296,7 +10275,7 @@
 											<key>Name</key>
 											<string>‘eavy armour</string>
 											<key>Points</key>
-											<real>2</real>
+											<real>5</real>
 										</dict>
 									</array>
 									<array>
@@ -10430,7 +10409,7 @@
 								<key>Name</key>
 								<string>'eavy armour</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>3</real>
 								<key>Stats</key>
 								<string>Sv=4</string>
 							</dict>
@@ -11045,14 +11024,16 @@
 						</array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Equipped</key>
-								<true/>
+								<key>Maximum</key>
+								<real>1</real>
 								<key>Name</key>
 								<string>mega armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>15</real>
 							</dict>
 						</array>
 						<array>
@@ -11127,7 +11108,7 @@
 					<key>Plural Name</key>
 					<string>Meganobz</string>
 					<key>Points</key>
-					<real>40</real>
+					<real>45</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Tellyporta Assault</string>
@@ -12848,14 +12829,16 @@
 						</array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Equipped</key>
-								<true/>
+								<key>Maximum</key>
+								<real>1</real>
 								<key>Name</key>
 								<string>mega armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>15</real>
 							</dict>
 						</array>
 						<array>
@@ -12935,7 +12918,7 @@
 					<key>Plural Name</key>
 					<string>Meganobz</string>
 					<key>Points</key>
-					<real>40</real>
+					<real>45</real>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -13161,7 +13144,7 @@
 								<key>Name</key>
 								<string>paired choppas</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>1</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -14651,7 +14634,7 @@
 								<key>Name</key>
 								<string>'eavy armour</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>3</real>
 								<key>Stats</key>
 								<string>Sv=4</string>
 							</dict>
@@ -17485,7 +17468,7 @@
 								<key>Name</key>
 								<string>'eavy armour</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>3</real>
 								<key>Stats</key>
 								<string>Sv=4</string>
 							</dict>
@@ -19199,5 +19182,7 @@
 	</array>
 	<key>System</key>
 	<string>HH2</string>
+	<key>Version</key>
+	<integer>20240711</integer>
 </dict>
 </plist>
