@@ -441,7 +441,49 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Perdition weapon</string>
+					<string>Blade of Perdition</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Officer Wargear</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Axe of Perdition</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Officer Wargear</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Maul of Perdition</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Officer Wargear</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Spear of Perdition</string>
 					<key>Points</key>
 					<real>15</real>
 					<key>Prerequisite</key>
@@ -960,7 +1002,49 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Perdition weapon</string>
+					<string>Blade of Perdition</string>
+					<key>Points</key>
+					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Terminator Melee Weapons</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Axe of Perdition</string>
+					<key>Points</key>
+					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Terminator Melee Weapons</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Maul of Perdition</string>
+					<key>Points</key>
+					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Terminator Melee Weapons</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Spear of Perdition</string>
 					<key>Points</key>
 					<real>5</real>
 					<key>Prerequisite</key>
@@ -1415,7 +1499,49 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Perdition weapons</string>
+					<string>Blade of Perdition</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Sergeant Melee Weapons</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Axe of Perdition</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Sergeant Melee Weapons</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Maul of Perdition</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Blood Angels, Command/Champion/Sergeant</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Legion Sergeant Melee Weapons</string>
+					<key>Multiple</key>
+					<true/>
+					<key>Name</key>
+					<string>Spear of Perdition</string>
 					<key>Points</key>
 					<real>15</real>
 					<key>Prerequisite</key>
@@ -2411,6 +2537,7 @@
 					<key>Prerequisite</key>
 					<array>
 						<string>Traitor</string>
+						<string>no Vehicle</string>
 					</array>
 					<key>Special Rules</key>
 					<string>Malefic</string>
@@ -24210,18 +24337,24 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic Items</key>
+					<key>Magic</key>
 					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>1</real>
-							<key>Name</key>
-							<string>Prime Advantage</string>
-							<key>Prerequisite</key>
-							<string>Prime Slot</string>
-						</dict>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Prime Advantage: Logistical Benefit</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Slot</string>
+								</array>
+							</dict>
+						</array>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -24313,18 +24446,24 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic Items</key>
+					<key>Magic</key>
 					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>1</real>
-							<key>Name</key>
-							<string>Prime Advantage</string>
-							<key>Prerequisite</key>
-							<string>Prime Slot</string>
-						</dict>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Prime Advantage: Logistical Benefit</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Slot</string>
+								</array>
+							</dict>
+						</array>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -24430,18 +24569,24 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic Items</key>
+					<key>Magic</key>
 					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>1</real>
-							<key>Name</key>
-							<string>Prime Advantage</string>
-							<key>Prerequisite</key>
-							<string>Prime Slot</string>
-						</dict>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Prime Advantage: Logistical Benefit</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Slot</string>
+								</array>
+							</dict>
+						</array>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -31221,7 +31366,31 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Perdition weapon</string>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
 											<key>Points</key>
 											<real>15</real>
 										</dict>
@@ -31525,7 +31694,31 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Perdition weapon</string>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
 											<key>Points</key>
 											<real>15</real>
 										</dict>
@@ -33923,7 +34116,31 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Perdition weapon</string>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
 											<key>Points</key>
 											<real>5</real>
 										</dict>
@@ -41397,7 +41614,31 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Perdition weapon</string>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
 											<key>Points</key>
 											<real>15</real>
 										</dict>
@@ -45796,6 +46037,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261122</integer>
+	<integer>20261204</integer>
 </dict>
 </plist>
