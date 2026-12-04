@@ -227,13 +227,14 @@ def for_variant(node, keep, variants):
     Prerequisite entries naming `keep` (or 'not <other variant>') are dropped as satisfied;
     anything gated on another variant, or on 'not <keep>', is removed with its children.
     Groups left empty disappear, and a group's Maximum moves to its new first option.
-    Returns None when node itself is removed.
+    Returns None when node itself is removed. keep=None gives the plain parent: every
+    variant-gated option dropped (e.g. Chaos Space Marines with no Legion).
     """
     def verdict(entry):
         parts = [p.strip() for p in entry.split(' / ')]
         if keep in parts:
             return 'met'
-        if entry == 'not ' + keep:
+        if keep is not None and entry == 'not ' + keep:
             return 'drop'
         if entry.startswith('not ') and entry[4:] in variants:
             return 'met'

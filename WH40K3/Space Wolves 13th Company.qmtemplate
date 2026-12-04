@@ -1948,6 +1948,10 @@
 					<string>Wulfen</string>
 					<key>Points</key>
 					<real>24</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>no Wulfen Lord</string>
+					</array>
 					<key>Singular Name</key>
 					<string>Wulfen</string>
 					<key>Size</key>
@@ -2652,7 +2656,7 @@
 					<real>21</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>no Wolf Lord with the Mark of the Wulfen</string>
+						<string>no Wulfen Lord</string>
 					</array>
 					<key>Singular Name</key>
 					<string>Grey Slayer</string>
@@ -2676,7 +2680,7 @@
 					<real>24</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Wolf Lord with the Mark of the Wulfen</string>
+						<string>Wulfen Lord</string>
 					</array>
 					<key>Singular Name</key>
 					<string>Wulfen</string>
@@ -3236,11 +3240,26 @@
 			<array>
 				<dict>
 					<key>Base</key>
-					<string>#768AA6</string>
+					<string>#7F95C3</string>
 					<key>Name</key>
 					<string>13th Company</string>
 					<key>Trim</key>
 					<string>#111111</string>
+				</dict>
+			</array>
+		</dict>
+		<dict>
+			<key>Name</key>
+			<string>Wolf Lord</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Wolf Lord</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Wulfen Lord</string>
 				</dict>
 			</array>
 		</dict>
