@@ -851,6 +851,8 @@
 													</array>
 												</dict>
 												<dict>
+													<key>Count</key>
+													<integer>0</integer>
 													<key>Name</key>
 													<string>Attack Bike</string>
 													<key>Points</key>
@@ -11528,6 +11530,608 @@
 					<integer>5</integer>
 					<key>Stats</key>
 					<string>WS4•BS4•S4•T4•W1•I4•A2•Ld9•Sv3+</string>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Attached Units</key>
+					<array>
+						<dict>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>storm bolter</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>dozer blade</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>extra armour</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>hunter-killer missile</string>
+										<key>Points</key>
+										<real>15</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>pintle-mounted storm bolter</string>
+										<key>Points</key>
+										<real>10</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>searchlight</string>
+										<key>Points</key>
+										<real>1</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>smoke launchers</string>
+										<key>Points</key>
+										<real>3</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>1</integer>
+							<key>Minimum Size</key>
+							<integer>1</integer>
+							<key>Name</key>
+							<string>Rhino</string>
+							<key>Points</key>
+							<real>50</real>
+							<key>Size</key>
+							<integer>1</integer>
+							<key>Special Rules</key>
+							<string>Tank</string>
+							<key>Stats</key>
+							<string>FA11•SA11•RA10•BS4</string>
+						</dict>
+					</array>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>100</real>
+										<key>Name</key>
+										<string>Armoury</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Captain</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Librarian</string>
+											<key>Options</key>
+											<array>
+												<array>
+													<dict>
+														<key>Count</key>
+														<integer>1</integer>
+														<key>Default</key>
+														<true/>
+														<key>Maximum</key>
+														<real>1</real>
+														<key>Name</key>
+														<string>Smite</string>
+														<key>Points</key>
+														<real>0</real>
+													</dict>
+												</array>
+											</array>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>1</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>chainfist</string>
+											<key>Points</key>
+											<real>30</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Terminators</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>close combat weapon</string>
+											<key>Points</key>
+											<real>1</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>force weapon</string>
+											<key>Points</key>
+											<real>40</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Librarian</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lightning claw</string>
+											<key>Options</key>
+											<array>
+												<array>
+													<dict>
+														<key>Count</key>
+														<integer>1</integer>
+														<key>Default</key>
+														<true/>
+														<key>Maximum</key>
+														<real>1</real>
+														<key>Name</key>
+														<string>single</string>
+														<key>Points</key>
+														<real>0</real>
+													</dict>
+													<dict>
+														<key>Count</key>
+														<integer>0</integer>
+														<key>Name</key>
+														<string>pair</string>
+														<key>Points</key>
+														<real>5</real>
+													</dict>
+												</array>
+											</array>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma pistol</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power fist</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>storm shield</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>thunder hammer</string>
+											<key>Points</key>
+											<real>30</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-weapon</string>
+											<key>Options</key>
+											<array>
+												<array>
+													<dict>
+														<key>Count</key>
+														<integer>1</integer>
+														<key>Default</key>
+														<true/>
+														<key>Maximum</key>
+														<real>1</real>
+														<key>Name</key>
+														<string>bolter-flamer</string>
+														<key>Points</key>
+														<real>10</real>
+													</dict>
+													<dict>
+														<key>Count</key>
+														<integer>0</integer>
+														<key>Name</key>
+														<string>bolter-grenade launcher</string>
+														<key>Points</key>
+														<real>10</real>
+													</dict>
+													<dict>
+														<key>Count</key>
+														<integer>0</integer>
+														<key>Name</key>
+														<string>bolter-plasma gun</string>
+														<key>Points</key>
+														<real>15</real>
+													</dict>
+													<dict>
+														<key>Count</key>
+														<integer>0</integer>
+														<key>Name</key>
+														<string>bolter-meltagun</string>
+														<key>Points</key>
+														<real>15</real>
+													</dict>
+												</array>
+											</array>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>storm bolter</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>50</real>
+								<key>Stats</key>
+								<string>WS5•BS5•S4•T4•W2•I5•A3•Ld9•Sv3+</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>Space Marine</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Stats</key>
+								<string>WS4•BS4•S4•T4•W1•I4•A1•Ld9•Sv3+</string>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>Veteran</string>
+								<key>Points</key>
+								<real>10</real>
+								<key>Stats</key>
+								<string>WS4•BS4•S4•T4•W1•I4•A2•Ld9•Sv3+</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>close combat weapon and bolter</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>metal storm ammunition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>inferno bolts</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kraken bolts</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>bolter and veteran weapon</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>power fist</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lightning claw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Veteran</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Name</key>
+								<string>pair of lightning claws</string>
+								<key>Points</key>
+								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Veteran</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>2</real>
+								<key>Name</key>
+								<string>close combat weapon and special weapon</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>heavy bolter with Hellfire ammo and suspensors</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>M.40 targeter</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma gun</string>
+											<key>Points</key>
+											<real>6</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>meltagun</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>flamer</string>
+											<key>Points</key>
+											<real>3</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>frag grenades</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>melta bombs</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>9</integer>
+					<key>Minimum Size</key>
+					<integer>4</integer>
+					<key>Name</key>
+					<string>Deathwatch Kill Team</string>
+					<key>Plural Name</key>
+					<string>Deathwatch Space Marines</string>
+					<key>Points</key>
+					<real>20</real>
+					<key>Size</key>
+					<integer>4</integer>
+					<key>Special Rules</key>
+					<string>True Grit; Deep Strike</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
