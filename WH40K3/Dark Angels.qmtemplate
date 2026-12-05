@@ -326,7 +326,7 @@
 					<key>Name</key>
 					<string>Terminator armour</string>
 					<key>Points</key>
-					<real>25</real>
+					<real>10</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Independent Characters</string>
@@ -414,6 +414,18 @@
 					<key>Category</key>
 					<string>Terminator Wargear</string>
 					<key>Name</key>
+					<string>Narthecium</string>
+					<key>Points</key>
+					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Apothecaries</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
 					<string>psychic hood</string>
 					<key>Points</key>
 					<real>25</real>
@@ -429,6 +441,78 @@
 					<string>purity seals</string>
 					<key>Points</key>
 					<real>5</real>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
+					<string>Reductor</string>
+					<key>Points</key>
+					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Apothecaries</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
+					<string>servo-arm</string>
+					<key>Points</key>
+					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Techmarines</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
+					<string>signum</string>
+					<key>Points</key>
+					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Techmarines</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
+					<string>Standard of Devastation</string>
+					<key>Points</key>
+					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1; Standard Bearer</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
+					<string>Standard of Fortitude</string>
+					<key>Points</key>
+					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1; Standard Bearer</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Terminator Wargear</string>
+					<key>Name</key>
+					<string>Standard of Retribution</string>
+					<key>Points</key>
+					<real>40</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1; Standard Bearer</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -460,6 +544,20 @@
 			<string>HQ</string>
 			<key>Lower Limit</key>
 			<real>1</real>
+			<key>Unit Limits</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Master of the Ravenwing</string>
+					<key>Units</key>
+					<array>
+						<string>Master of the Ravenwing</string>
+						<string>Master of the Ravenwing on Bike</string>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+			</array>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -709,6 +807,237 @@
 							<integer>4</integer>
 							<key>Stats</key>
 							<string>WS4•BS4•S4•T4•W1•I4•A1•Ld8•Sv3+</string>
+						</dict>
+						<dict>
+							<key>Command</key>
+							<array>
+								<array>
+									<dict>
+										<key>Additional</key>
+										<true/>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Deathwing Terminator Sergeant</string>
+										<key>Options</key>
+										<array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>1</integer>
+													<key>Default</key>
+													<true/>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>power sword</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>1</integer>
+													<key>Default</key>
+													<true/>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>storm bolter</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+											</array>
+										</array>
+										<key>Points</key>
+										<real>47</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Apothecary</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Techmarine</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Standard Bearer</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+							</array>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>power fist</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>chainfist</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>pair of lightning claws</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>thunder hammer and storm shield</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
+										<key>Name</key>
+										<string>storm bolters</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>assault cannon</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>heavy flamer</string>
+										<key>Points</key>
+										<real>10</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>Cyclone missile launcher</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>9</integer>
+							<key>Minimum Size</key>
+							<integer>4</integer>
+							<key>Name</key>
+							<string>Deathwing Command Squad</string>
+							<key>Plural Name</key>
+							<string>Deathwing Terminators</string>
+							<key>Points</key>
+							<real>47</real>
+							<key>Prerequisite</key>
+							<array>
+								<string>Deathwing</string>
+							</array>
+							<key>Size</key>
+							<integer>4</integer>
+							<key>Special Rules</key>
+							<string>Deep Strike; Stubborn</string>
+							<key>Stats</key>
+							<string>WS4•BS4•S4•T4•W1•I4•A2•Ld9•Sv2+</string>
 						</dict>
 						<dict>
 							<key>Equipment</key>
@@ -1605,7 +1934,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>52</real>
+										<real>47</real>
 									</dict>
 								</array>
 								<array>
@@ -1766,10 +2095,10 @@
 							<key>Plural Name</key>
 							<string>Deathwing Terminators</string>
 							<key>Points</key>
-							<real>52</real>
+							<real>47</real>
 							<key>Prerequisite</key>
 							<array>
-								<string>Master of the Deathwing</string>
+								<string>Deathwing</string>
 							</array>
 							<key>Size</key>
 							<integer>4</integer>
@@ -2334,24 +2663,6 @@
 								<string>storm bolter</string>
 								<key>Points</key>
 								<real>5</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Master of the Deathwing</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1</string>
-									<string>Terminator armour</string>
-									<string>required in a Deathwing army</string>
-								</array>
 							</dict>
 						</array>
 					</array>
@@ -2691,7 +3002,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>52</real>
+										<real>47</real>
 									</dict>
 								</array>
 								<array>
@@ -2852,10 +3163,10 @@
 							<key>Plural Name</key>
 							<string>Deathwing Terminators</string>
 							<key>Points</key>
-							<real>52</real>
+							<real>47</real>
 							<key>Prerequisite</key>
 							<array>
-								<string>Master of the Deathwing</string>
+								<string>Deathwing</string>
 							</array>
 							<key>Size</key>
 							<integer>4</integer>
@@ -3422,24 +3733,6 @@
 								<real>5</real>
 							</dict>
 						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Master of the Deathwing</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1</string>
-									<string>Terminator armour</string>
-									<string>required in a Deathwing army</string>
-								</array>
-							</dict>
-						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -3718,6 +4011,237 @@
 							<integer>4</integer>
 							<key>Stats</key>
 							<string>WS4•BS4•S4•T4•W1•I4•A1•Ld8•Sv3+</string>
+						</dict>
+						<dict>
+							<key>Command</key>
+							<array>
+								<array>
+									<dict>
+										<key>Additional</key>
+										<true/>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Deathwing Terminator Sergeant</string>
+										<key>Options</key>
+										<array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>1</integer>
+													<key>Default</key>
+													<true/>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>power sword</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>1</integer>
+													<key>Default</key>
+													<true/>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>storm bolter</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+											</array>
+										</array>
+										<key>Points</key>
+										<real>47</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Apothecary</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Techmarine</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Standard Bearer</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+							</array>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>power fist</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>chainfist</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>pair of lightning claws</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>thunder hammer and storm shield</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
+										<key>Name</key>
+										<string>storm bolters</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>assault cannon</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>heavy flamer</string>
+										<key>Points</key>
+										<real>10</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>Cyclone missile launcher</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>9</integer>
+							<key>Minimum Size</key>
+							<integer>4</integer>
+							<key>Name</key>
+							<string>Deathwing Command Squad</string>
+							<key>Plural Name</key>
+							<string>Deathwing Terminators</string>
+							<key>Points</key>
+							<real>47</real>
+							<key>Prerequisite</key>
+							<array>
+								<string>Deathwing</string>
+							</array>
+							<key>Size</key>
+							<integer>4</integer>
+							<key>Special Rules</key>
+							<string>Deep Strike; Stubborn</string>
+							<key>Stats</key>
+							<string>WS4•BS4•S4•T4•W1•I4•A2•Ld9•Sv2+</string>
 						</dict>
 						<dict>
 							<key>Equipment</key>
@@ -4301,6 +4825,14 @@
 								<key>Points</key>
 								<real>0</real>
 							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Smite</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
 						</array>
 					</array>
 					<key>Magic Items</key>
@@ -4321,7 +4853,7 @@
 					<key>Name</key>
 					<string>Librarian</string>
 					<key>Points</key>
-					<real>85</real>
+					<real>80</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -4576,6 +5108,237 @@
 							<integer>4</integer>
 							<key>Stats</key>
 							<string>WS4•BS4•S4•T4•W1•I4•A1•Ld8•Sv3+</string>
+						</dict>
+						<dict>
+							<key>Command</key>
+							<array>
+								<array>
+									<dict>
+										<key>Additional</key>
+										<true/>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Deathwing Terminator Sergeant</string>
+										<key>Options</key>
+										<array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>1</integer>
+													<key>Default</key>
+													<true/>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>power sword</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+											</array>
+											<array>
+												<dict>
+													<key>Count</key>
+													<integer>1</integer>
+													<key>Default</key>
+													<true/>
+													<key>Maximum</key>
+													<real>1</real>
+													<key>Name</key>
+													<string>storm bolter</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+											</array>
+										</array>
+										<key>Points</key>
+										<real>47</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Apothecary</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Techmarine</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>100</real>
+												<key>Name</key>
+												<string>Terminator Wargear</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Standard Bearer</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+							</array>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>power fist</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>chainfist</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>pair of lightning claws</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>thunder hammer and storm shield</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
+										<key>Name</key>
+										<string>storm bolters</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>assault cannon</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>heavy flamer</string>
+										<key>Points</key>
+										<real>10</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>Cyclone missile launcher</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>9</integer>
+							<key>Minimum Size</key>
+							<integer>4</integer>
+							<key>Name</key>
+							<string>Deathwing Command Squad</string>
+							<key>Plural Name</key>
+							<string>Deathwing Terminators</string>
+							<key>Points</key>
+							<real>47</real>
+							<key>Prerequisite</key>
+							<array>
+								<string>Deathwing</string>
+							</array>
+							<key>Size</key>
+							<integer>4</integer>
+							<key>Special Rules</key>
+							<string>Deep Strike; Stubborn</string>
+							<key>Stats</key>
+							<string>WS4•BS4•S4•T4•W1•I4•A2•Ld9•Sv2+</string>
 						</dict>
 						<dict>
 							<key>Equipment</key>
@@ -5194,6 +5957,120 @@
 					<key>Attached Units</key>
 					<array>
 						<dict>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>heavy bolter</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>multi-melta</string>
+										<key>Points</key>
+										<real>15</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>assault cannon</string>
+										<key>Points</key>
+										<real>25</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>3</integer>
+							<key>Minimum Size</key>
+							<integer>1</integer>
+							<key>Name</key>
+							<string>Ravenwing Land Speeder Squadron</string>
+							<key>Plural Name</key>
+							<string>Land Speeders</string>
+							<key>Points</key>
+							<real>55</real>
+							<key>Singular Name</key>
+							<string>Land Speeder</string>
+							<key>Size</key>
+							<integer>1</integer>
+							<key>Special Rules</key>
+							<string>Fast, Skimmer; Ravenwing</string>
+							<key>Stats</key>
+							<string>FA10•SA10•RA10•BS4</string>
+						</dict>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>twin-linked heavy bolter</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>twin-linked assault cannon</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Master of the Ravenwing</string>
+					<key>Points</key>
+					<real>255</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Deathwing</string>
+						<string>required in a Ravenwing army</string>
+					</array>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Fast, Skimmer; Ravenwing; Shield of Night; All-Seeing Eye; The Raven Sword</string>
+					<key>Stats</key>
+					<string>FA10•SA10•RA10•BS5</string>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Attached Units</key>
+					<array>
+						<dict>
 							<key>Command</key>
 							<array>
 								<array>
@@ -5224,7 +6101,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>45</real>
+										<real>40</real>
 									</dict>
 									<dict>
 										<key>Additional</key>
@@ -5272,7 +6149,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>60</real>
+										<real>55</real>
 										<key>Stats</key>
 										<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld9•Sv3+</string>
 									</dict>
@@ -5439,7 +6316,7 @@
 							<key>Plural Name</key>
 							<string>Ravenwing Bikers</string>
 							<key>Points</key>
-							<real>45</real>
+							<real>40</real>
 							<key>Size</key>
 							<integer>2</integer>
 							<key>Special Rules</key>
@@ -5447,104 +6324,257 @@
 							<key>Stats</key>
 							<string>WS4•BS4•S4•T4(5)•W1•I4•A1•Ld8•Sv3+</string>
 						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Default</key>
-										<true/>
-										<key>Equipped</key>
-										<true/>
-										<key>Name</key>
-										<string>heavy bolters</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>-1</real>
-										<key>Name</key>
-										<string>assault cannon</string>
-										<key>Points</key>
-										<real>25</real>
-									</dict>
-								</array>
-							</array>
-							<key>Maximum Size</key>
-							<integer>3</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Ravenwing Land Speeder Squadron</string>
-							<key>Plural Name</key>
-							<string>Land Speeders</string>
-							<key>Points</key>
-							<real>60</real>
-							<key>Singular Name</key>
-							<string>Land Speeder</string>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Fast, Skimmer; Ravenwing</string>
-							<key>Stats</key>
-							<string>FA10•SA10•RA10•BS4</string>
-						</dict>
 					</array>
 					<key>Equipment</key>
 					<array>
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
+								<integer>0</integer>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>twin-linked heavy bolter</string>
+								<string>Grand Master</string>
 								<key>Points</key>
-								<real>0</real>
+								<real>15</real>
+								<key>Stats</key>
+								<string>W+1•Ld+1</string>
 							</dict>
 						</array>
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>2</real>
+								<key>Name</key>
+								<string>bolt pistol</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>close combat weapon</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>lightning claw</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>single</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>25</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>plasma pistol</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>power fist</string>
+								<key>Points</key>
+								<real>25</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>power weapon</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>storm shield</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>thunder hammer</string>
+								<key>Points</key>
+								<real>30</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>twin-linked assault cannon</string>
+								<string>bolter</string>
+								<key>Points</key>
+								<real>2</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>combi-weapon</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter-flamer</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter-grenade launcher</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter-plasma gun</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter-meltagun</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>storm bolter</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Raven Sword</string>
+								<key>Points</key>
+								<real>30</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>65</real>
+							<key>Name</key>
+							<string>Armoury</string>
+						</dict>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
+					<key>Mount</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>Space Marine bike</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>twin-linked bolters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Name</key>
-					<string>Master of the Ravenwing</string>
+					<string>Master of the Ravenwing on Bike</string>
 					<key>Points</key>
-					<real>255</real>
+					<real>125</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>not Deathwing</string>
-						<string>required in a Ravenwing army</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Fast, Skimmer; Ravenwing; Shield of Night; All-Seeing Eye; The Raven Sword</string>
+					<string>Independent Character; Ravenwing</string>
 					<key>Stats</key>
-					<string>FA10•SA10•RA10•BS5</string>
+					<string>WS5•BS5•S4•T4(5)•W2•I5•A4•Ld9•Sv3+</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -5854,7 +6884,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>52</real>
+										<real>47</real>
 									</dict>
 								</array>
 								<array>
@@ -6015,7 +7045,11 @@
 							<key>Plural Name</key>
 							<string>Deathwing Terminators</string>
 							<key>Points</key>
-							<real>52</real>
+							<real>47</real>
+							<key>Prerequisite</key>
+							<array>
+								<string>Deathwing</string>
+							</array>
 							<key>Size</key>
 							<integer>4</integer>
 							<key>Special Rules</key>
@@ -6054,7 +7088,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>45</real>
+										<real>40</real>
 									</dict>
 									<dict>
 										<key>Additional</key>
@@ -6102,7 +7136,7 @@
 											</array>
 										</array>
 										<key>Points</key>
-										<real>60</real>
+										<real>55</real>
 										<key>Stats</key>
 										<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld9•Sv3+</string>
 									</dict>
@@ -6269,7 +7303,7 @@
 							<key>Plural Name</key>
 							<string>Ravenwing Bikers</string>
 							<key>Points</key>
-							<real>45</real>
+							<real>40</real>
 							<key>Size</key>
 							<integer>2</integer>
 							<key>Special Rules</key>
@@ -7620,7 +8654,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>52</real>
+								<real>47</real>
 							</dict>
 						</array>
 					</array>
@@ -7712,7 +8746,7 @@
 					<key>Plural Name</key>
 					<string>Deathwing Terminators</string>
 					<key>Points</key>
-					<real>52</real>
+					<real>47</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>not Ravenwing</string>
@@ -8249,6 +9283,14 @@
 								<key>Points</key>
 								<real>15</real>
 							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>plasma cannon</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
 						</array>
 						<array>
 							<dict>
@@ -8711,7 +9753,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>52</real>
+								<real>47</real>
 							</dict>
 						</array>
 					</array>
@@ -8803,7 +9845,7 @@
 					<key>Plural Name</key>
 					<string>Deathwing Terminators</string>
 					<key>Points</key>
-					<real>52</real>
+					<real>47</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Deathwing</string>
@@ -8835,14 +9877,24 @@
 								</array>
 								<array>
 									<dict>
+										<key>Count</key>
+										<integer>1</integer>
 										<key>Default</key>
 										<true/>
-										<key>Equipped</key>
-										<true/>
+										<key>Maximum</key>
+										<real>-1</real>
 										<key>Name</key>
-										<string>pintle-mounted multi-melta</string>
+										<string>heavy bolter</string>
 										<key>Points</key>
 										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>multi-melta</string>
+										<key>Points</key>
+										<real>15</real>
 									</dict>
 								</array>
 								<array>
@@ -8873,7 +9925,7 @@
 							<key>Name</key>
 							<string>Attack Bike</string>
 							<key>Points</key>
-							<real>75</real>
+							<real>55</real>
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
@@ -8914,7 +9966,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>45</real>
+								<real>40</real>
 							</dict>
 							<dict>
 								<key>Additional</key>
@@ -8962,7 +10014,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>60</real>
+								<real>55</real>
 								<key>Stats</key>
 								<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld9•Sv3+</string>
 							</dict>
@@ -9068,7 +10120,7 @@
 					<key>Plural Name</key>
 					<string>Ravenwing Bikers</string>
 					<key>Points</key>
-					<real>45</real>
+					<real>40</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Ravenwing</string>
@@ -9111,14 +10163,24 @@
 								</array>
 								<array>
 									<dict>
+										<key>Count</key>
+										<integer>1</integer>
 										<key>Default</key>
 										<true/>
-										<key>Equipped</key>
-										<true/>
+										<key>Maximum</key>
+										<real>-1</real>
 										<key>Name</key>
-										<string>pintle-mounted multi-melta</string>
+										<string>heavy bolter</string>
 										<key>Points</key>
 										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>multi-melta</string>
+										<key>Points</key>
+										<real>15</real>
 									</dict>
 								</array>
 								<array>
@@ -9149,7 +10211,7 @@
 							<key>Name</key>
 							<string>Attack Bike</string>
 							<key>Points</key>
-							<real>75</real>
+							<real>55</real>
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
@@ -9190,7 +10252,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>45</real>
+								<real>40</real>
 							</dict>
 							<dict>
 								<key>Additional</key>
@@ -9238,7 +10300,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>60</real>
+								<real>55</real>
 								<key>Stats</key>
 								<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld9•Sv3+</string>
 							</dict>
@@ -9344,7 +10406,7 @@
 					<key>Plural Name</key>
 					<string>Ravenwing Bikers</string>
 					<key>Points</key>
-					<real>45</real>
+					<real>40</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Dark Angels</string>
@@ -9361,14 +10423,24 @@
 					<array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Equipped</key>
-								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
 								<key>Name</key>
-								<string>heavy bolters</string>
+								<string>heavy bolter</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
 							</dict>
 						</array>
 						<array>
@@ -9393,7 +10465,7 @@
 					<key>Plural Name</key>
 					<string>Land Speeders</string>
 					<key>Points</key>
-					<real>60</real>
+					<real>55</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>not Deathwing</string>
@@ -9424,14 +10496,24 @@
 						</array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Equipped</key>
-								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
 								<key>Name</key>
-								<string>pintle-mounted multi-meltas</string>
+								<string>heavy bolter</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
 							</dict>
 						</array>
 						<array>
@@ -9464,7 +10546,7 @@
 					<key>Plural Name</key>
 					<string>Attack Bikes</string>
 					<key>Points</key>
-					<real>75</real>
+					<real>55</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Dark Angels</string>
@@ -9891,7 +10973,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>52</real>
+								<real>47</real>
 							</dict>
 						</array>
 					</array>
@@ -9983,7 +11065,7 @@
 					<key>Plural Name</key>
 					<string>Deathwing Terminators</string>
 					<key>Points</key>
-					<real>52</real>
+					<real>47</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Deathwing</string>
@@ -9994,6 +11076,644 @@
 					<string>Deep Strike; Stubborn</string>
 					<key>Stats</key>
 					<string>WS4•BS4•S4•T4•W1•I4•A2•Ld9•Sv2+</string>
+				</dict>
+				<dict>
+					<key>Attached Units</key>
+					<array>
+						<dict>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>heavy bolter</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>multi-melta</string>
+										<key>Points</key>
+										<real>15</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
+										<key>Name</key>
+										<string>bolt pistol</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>blind/smoke grenades</string>
+										<key>Points</key>
+										<real>2</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>1</integer>
+							<key>Minimum Size</key>
+							<integer>1</integer>
+							<key>Name</key>
+							<string>Attack Bike</string>
+							<key>Points</key>
+							<real>50</real>
+							<key>Size</key>
+							<integer>1</integer>
+							<key>Stats</key>
+							<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld8•Sv2+</string>
+						</dict>
+					</array>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>close combat weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>100</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Veteran Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol and close combat weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>1</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>close combat weapon</string>
+											<key>Points</key>
+											<real>1</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lightning claw</string>
+											<key>Options</key>
+											<array>
+												<array>
+													<dict>
+														<key>Count</key>
+														<integer>1</integer>
+														<key>Default</key>
+														<true/>
+														<key>Maximum</key>
+														<real>1</real>
+														<key>Name</key>
+														<string>single</string>
+														<key>Points</key>
+														<real>0</real>
+													</dict>
+													<dict>
+														<key>Count</key>
+														<integer>0</integer>
+														<key>Name</key>
+														<string>pair</string>
+														<key>Points</key>
+														<real>5</real>
+													</dict>
+												</array>
+											</array>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma pistol</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power fist</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>storm shield</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>thunder hammer</string>
+											<key>Points</key>
+											<real>30</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>no Terminator armour</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-flamer</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-grenade launcher</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-plasma gun</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-meltagun</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>storm bolter</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>50</real>
+								<key>Stats</key>
+								<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld9•Sv3+</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>bolt pistols</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>2</real>
+								<key>Name</key>
+								<string>flamer</string>
+								<key>Points</key>
+								<real>6</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>meltagun</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>plasma gun</string>
+								<key>Points</key>
+								<real>6</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>blind/smoke grenades</string>
+								<key>Points</key>
+								<real>2</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>4</integer>
+					<key>Minimum Size</key>
+					<integer>2</integer>
+					<key>Mount</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>Space Marine bikes</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>twin-linked bolters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Name</key>
+					<string>Bike Squadron</string>
+					<key>Plural Name</key>
+					<string>Space Marine Bikers</string>
+					<key>Points</key>
+					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Dark Angels</string>
+					</array>
+					<key>Size</key>
+					<integer>2</integer>
+					<key>Stats</key>
+					<string>WS4•BS4•S4•T4(5)•W1•I4•A1•Ld8•Sv3+</string>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>heavy bolter</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>bolt pistols</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>blind/smoke grenades</string>
+								<key>Points</key>
+								<real>2</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>3</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Attack Bike Squadron</string>
+					<key>Plural Name</key>
+					<string>Attack Bikes</string>
+					<key>Points</key>
+					<real>50</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Dark Angels</string>
+					</array>
+					<key>Singular Name</key>
+					<string>Attack Bike</string>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Stats</key>
+					<string>WS4•BS4•S4•T4(5)•W1•I4•A2•Ld8•Sv2+</string>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>heavy bolter</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>3</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Land Speeder Squadron</string>
+					<key>Plural Name</key>
+					<string>Land Speeders</string>
+					<key>Points</key>
+					<real>50</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Dark Angels</string>
+					</array>
+					<key>Singular Name</key>
+					<string>Land Speeder</string>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Fast, Skimmer</string>
+					<key>Stats</key>
+					<string>FA10•SA10•RA10•BS4</string>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>heavy bolter</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>heavy flamer</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>assault cannon</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Land Speeder Tornado</string>
+					<key>Points</key>
+					<real>75</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Dark Angels</string>
+					</array>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Fast, Skimmer</string>
+					<key>Stats</key>
+					<string>FA10•SA10•RA10•BS4</string>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>heavy bolter</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>twin-linked Typhoon missile launcher</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Land Speeder Typhoon</string>
+					<key>Points</key>
+					<real>75</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Dark Angels</string>
+					</array>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Fast, Skimmer</string>
+					<key>Stats</key>
+					<string>FA10•SA10•RA10•BS4</string>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -11066,7 +12786,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>52</real>
+								<real>47</real>
 							</dict>
 						</array>
 					</array>
@@ -11158,7 +12878,7 @@
 					<key>Plural Name</key>
 					<string>Deathwing Terminators</string>
 					<key>Points</key>
-					<real>52</real>
+					<real>47</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Deathwing</string>
@@ -11187,14 +12907,24 @@
 						</array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Equipped</key>
-								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
 								<key>Name</key>
-								<string>pintle-mounted multi-meltas</string>
+								<string>heavy bolter</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>multi-melta</string>
+								<key>Points</key>
+								<real>15</real>
 							</dict>
 						</array>
 						<array>
@@ -11227,7 +12957,7 @@
 					<key>Plural Name</key>
 					<string>Attack Bikes</string>
 					<key>Points</key>
-					<real>75</real>
+					<real>55</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Ravenwing</string>
