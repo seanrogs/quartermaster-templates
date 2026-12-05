@@ -1,14 +1,15 @@
 ---
 name: build-codex-template
-description: Build a new Warhammer 40,000 faction .qmtemplate (e.g. in WH40K3/) from a Codex PDF or page scans — army list entries, armoury, vehicle upgrades and special characters — by writing a Python data script on top of the shared qmtemplate.py builder. Use whenever the user shares a Codex/army book and asks for a new faction template, or wants to rebuild or change one that was generated this way.
+description: Build a new Warhammer 40,000 faction .qmtemplate (e.g. in WH40K3/) from a Codex PDF or page scans — army list entries, armoury, vehicle upgrades and special characters — by writing a Python data script on top of the shared qmtemplate.py builder. Use whenever the user shares a Codex/army book and asks for a new faction template, or wants to change an existing template (edited in place with load()/write()).
 ---
 
 # Build codex template
 
-Faction templates are generated, not hand-edited: each one has a data script in `factions/` that describes the army with the builders in `qmtemplate.py` and writes the whole `.qmtemplate` in one go. To change a generated template, edit its script and re-run it.
+A new faction template is built once by a data script that describes the army with the builders in `qmtemplate.py` and writes the whole `.qmtemplate` in one go. After that the template moves to in-app editing: the user maintains it in Quartermaster, and changes from here are made in place with `load()`/`write()` (see *Editing an existing template*). The script is a one-off build tool, not a source of truth — don't keep it, and never re-run an old script over a template, which would overwrite the user's app edits.
 
 - `qmtemplate.py` — builders (`opt`, `unit`, `fixed`, `standard`, `toggle`, `armoury`, `items`, `standard_foc`, `unit_limit`, `trait`, `template`, `write`) and an outline viewer.
-- `factions/wh40k3_dark_eldar.py`, `factions/wh40k3_tau.py` — worked examples of stand-alone codexes. Copy the closer one as the starting point for the next codex.
+- `factions/wh40k3_dark_eldar.py` — the worked example of a stand-alone codex, kept for reference only. Copy it as the starting point for the next codex's script. It is not maintained alongside `WH40K3/Dark Eldar.qmtemplate`, so don't run it over that file.
+- `WH40K3/Tau.qmtemplate` was generated, then moved to in-app editing. It shows battlesuit hard points, drones unlocked by a drone controller, and armoury wargear for every model in a bodyguard team (see the table below).
 - `WH40K3/Daemonhunters.qmtemplate` was generated with allied units copied from Space Marines and Imperial Guard, reduced to their basic versions (anything needing a parent Trait variant dropped), then moved to in-app editing. It shows an Inquisitor retinue and an Allies trait (see the table below).
 - `WH40K3/Witch Hunters.qmtemplate` was generated on top of Daemonhunters (retinue, assassins, Allies trait, allied units), then moved to in-app editing. It shows wargear limited to some characters as items marked "Canoness or Palatine only" in one shared category, a squad's special/heavy choices as two discrete weapon slots, and Priests attached to every unit they may join (one level deep only: attachments on an attached unit don't show).
 - `WH40K3/Adversaries of the Daemonhunter.qmtemplate` and `Adversaries of the Witch Hunter.qmtemplate` were generated from the codexes' Adversaries sections, then moved to in-app editing. They show small add-on lists with no compulsory choices (HQ and Troops Lower Limit 0), random abilities as 0-pt options with a `roll of 4-6` note, and a unit duplicated into Fast Attack with its transports for "mounted units become Fast Attack".
@@ -18,7 +19,7 @@ Faction templates are generated, not hand-edited: each one has a data script in 
 - `WH40K3/Deathworld Veterans.qmtemplate` was generated from Codex: Catachans on top of Imperial Guard resolved for `'Standard'` (Commissars, Ogryns, officer and Veteran Sergeant weapon groups, Sentinel upgrades and armoury copied in), then moved to in-app editing. It shows a platoon as a size-0 Per Unit entry with attached commander, squads (Lower/Upper Limit 2-5) and support squad; a Sergeant as an Additional model with a Veteran Sergeant alternative; heavy weapon teams sized in teams (1-3) with two crew per team as a Command entry (`Count=2`, Maximum -2) and one weapon per team (Maximum -1); Booby Traps sized in traps (1-3), each trap one choice from a group; a special character bought as a 0-1 alternative model inside the unit whose slot he takes (Sly Marbo in Snipers); and a special character (Straken) as an officer choice inside the Command HQ.
 - `WH40K3/Kroot Mercenaries.qmtemplate` was generated from the White Dwarf Kroot Mercenaries list, then moved to in-app editing. It shows an army-wide paid choice (Signature Evolutionary Adaptation) as a trait plus, on every unit, a 0-pt `Signature Adaptation` Magic option whose sub-options are each gated on the matching trait value and set stats absolutely (`Ld=9`, `I=4`, `T=4`, worked out per profile); a compulsory character upgrade (Shaper, `count=1, default=True`) with alternative Shaper entries per stat-changing adaptation (Bold, Fast Reflexes, Ork Hybrid at +3) because unit-level stat changes don't reach Command models; per-model weapon groups for a multi-character unit (Shaper Council: Maximum -2 / -1, default Count = unit size); companion beasts (Kroot Hounds, Krootox) as attached units so kindred-wide upgrades aren't paid for them; and Punji Traps as a Per Unit entry sized in traps (1-5).
 
-Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorted keys, whole-number reals bare (`<real>20</real>`, `<real>0</real>`), fractions as-is (`<real>-0.34</real>`), Prerequisite as an array even with one condition. The Dark Eldar script rebuilds the app-saved `WH40K3/Dark Eldar.qmtemplate` byte-for-byte; keep it that way, so after the user re-saves a template in the app, regenerating shows only real differences. When the user has edited a generated template in the app, diff it against the script's output and fold their changes back into the script.
+Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorted keys, whole-number reals bare (`<real>20</real>`, `<real>0</real>`), fractions as-is (`<real>-0.34</real>`), Prerequisite as an array even with one condition (except a one-entry Prerequisite on an Items allowance, which the app saves as a plain string). So `load()` then `write()` on an app-saved template changes nothing but your edits, and `git diff` shows only real differences.
 
 ## 1. Read the source and the neighbours
 
@@ -69,6 +70,22 @@ Armoury allowances: the Magic Items name lists the Items categories it opens (`'
 
 Stat strings use `•` between characteristics; keep codex oddities as written (`A2(4)`, `T3(4)`, `AD6`, `Sv-` for no save). Equipment and armoury item names are lowercase common nouns (`plasma grenades`, `shadow field`); named artefacts and special rules keep their capitals (`Crucible of Malediction`, `Animus Vitae`). Army-wide special rules (e.g. Fleet of Foot) are not repeated on every unit. Special Rules holds only named rules (usually bold in the codex) — never a summary of rules text; put restrictions in `prereq` notes instead.
 
+## Editing an existing template
+
+Load the template, change the dict and write it back:
+
+```python
+import sys; sys.path.insert(0, '.claude/skills/build-codex-template')
+from qmtemplate import load, write
+d = load('WH40K3/Space Marines.qmtemplate')
+# d['Organisation'] is a list of {'Class', 'Units', ...}; d['Items'] is a list of {'Category', 'Icon', 'Items'}
+write(d, 'WH40K3/Space Marines.qmtemplate')
+```
+
+- The user may have the template open in Quartermaster. Check `git status`/`git diff` before editing, and after they save in the app check that your earlier edits survived — an app save can overwrite them.
+- A change that applies across chapters (Command Squad options, an upgrade for every eligible unit) usually belongs in every related template: Space Marines, Black Templars, Dark Angels, Blood Angels, Salamanders and, where it fits, Space Wolves.
+- Check with `plutil -lint` and the outline viewer, and confirm with `git diff --stat` that only the intended files changed.
+
 ## Supplement codexes
 
 Some codexes only list what differs from a parent army ("Tactical Squad — see Codex: Space Marines"). Don't retype the parent's units: load the parent template from the output folder and copy them.
@@ -77,11 +94,11 @@ Some codexes only list what differs from a parent army ("Tactical Squad — see 
 - Edit the copy in place: `find_option(unit, 'Veteran Sergeant')` to change an option, `remove_options(unit, [...])` to drop options (it removes the parent's special-character options too, e.g. Lysander), or replace a whole `Equipment` group.
 - Units the supplement rewrites (different points, squad sizes or weapons) can still start from the closest parent unit; units new to the supplement are built with `unit()` as usual.
 - Keep the parent's armoury and drop or replace the items the codex removes; sort the new items into the existing list.
-- Because the script reads the parent, re-run supplements after the parent template changes — but only while the supplement is still generated. Once the user maintains a supplement in the app, its script is retired: re-running it would overwrite their edits and pull in parent-only content (other chapters' units, traits and upgrades).
+- The script is run once, while building the supplement. Once the user maintains it in the app, changes are made in place: re-running a build script would overwrite their edits and pull in parent-only content (other chapters' units, traits and upgrades).
 
 ## 3. Build, check, publish
 
-1. Write `factions/<system>_<faction>.py` (lowercase, underscores) and run it: `python3 -B .claude/skills/build-codex-template/factions/<script>.py "WH40K3/<Faction>.qmtemplate"`. Set the `Version` to today's date as `YYYYMMDD`.
+1. Write the build script in the scratchpad, starting from a copy of `factions/wh40k3_dark_eldar.py`, and run it with the builders on the path: `PYTHONPATH=.claude/skills/build-codex-template python3 -B <script>.py "WH40K3/<Faction>.qmtemplate"`. Set the `Version` to today's date as `YYYYMMDD`.
 2. Validate: `plutil -lint` the file, outline it and read it through, and check it only uses keys the other templates in the folder use.
 3. Add a link in the system's index page (e.g. `WH40K.html`, under the `WH40K3` heading). Check whether `catalogue.json` covers that system before touching it — WH40K3 isn't in it.
-4. Commit the template, the index link and the faction script together.
+4. Commit the template and the index link together. Don't commit the build script: from now on the template is edited in place.
