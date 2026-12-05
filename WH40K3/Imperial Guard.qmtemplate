@@ -8630,8 +8630,6 @@
 					</array>
 					<key>Size</key>
 					<integer>4</integer>
-					<key>Special Rules</key>
-					<string>Infiltrators</string>
 					<key>Stats</key>
 					<string>WS3•BS4•S3•T3•W1•I3•A1•Ld7•Sv5+</string>
 					<key>Upper Limit</key>
@@ -14284,121 +14282,6 @@
 							<key>Upper Limit</key>
 							<integer>1</integer>
 						</dict>
-						<dict>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>2</real>
-										<key>Name</key>
-										<string>bolt pistol</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>plasma pistol</string>
-										<key>Points</key>
-										<real>10</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>close combat weapon</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>bolter</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>eviscerator</string>
-										<key>Points</key>
-										<real>25</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>shotgun</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-									<dict>
-										<key>Count</key>
-										<integer>0</integer>
-										<key>Name</key>
-										<string>storm bolter</string>
-										<key>Points</key>
-										<real>5</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>50</real>
-									<key>Name</key>
-									<string>Wargear</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>1</integer>
-							<key>Minimum Size</key>
-							<integer>1</integer>
-							<key>Name</key>
-							<string>Priest</string>
-							<key>Points</key>
-							<real>40</real>
-							<key>Prerequisite</key>
-							<array>
-								<string>0-5 Priests</string>
-								<string>Standard / Priests / Valhallan Ice Warriors / Tallarn Desert Raiders / Tanith First &amp; Only</string>
-							</array>
-							<key>Size</key>
-							<integer>1</integer>
-							<key>Special Rules</key>
-							<string>Advisors; Fanatical; Righteous Fury</string>
-							<key>Stats</key>
-							<string>WS3•BS3•S3•T3•W2•I4•A2•Ld8•Sv-</string>
-							<key>Upper Limit</key>
-							<integer>1</integer>
-						</dict>
 					</array>
 					<key>Command</key>
 					<array>
@@ -15587,7 +15470,7 @@
 								<key>Name</key>
 								<string>armoured crew compartment</string>
 								<key>Points</key>
-								<real>20</real>
+								<real>15</real>
 							</dict>
 						</array>
 						<array>
@@ -15645,42 +15528,6 @@
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
-								<string>mine sweeper</string>
-								<key>Points</key>
-								<real>5</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>-1</real>
-								<key>Name</key>
-								<string>pintle storm bolter</string>
-								<key>Points</key>
-								<real>10</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>-1</real>
-								<key>Name</key>
-								<string>pintle heavy stubber</string>
-								<key>Points</key>
-								<real>12</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>-1</real>
-								<key>Name</key>
 								<string>rough terrain modification</string>
 								<key>Points</key>
 								<real>5</real>
@@ -15708,18 +15555,6 @@
 								<string>smoke launchers</string>
 								<key>Points</key>
 								<real>3</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>-1</real>
-								<key>Name</key>
-								<string>track guards</string>
-								<key>Points</key>
-								<real>10</real>
 							</dict>
 						</array>
 					</array>
@@ -18905,6 +18740,21 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Earthshaker cannon</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>indirect fire</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -19096,6 +18946,21 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>heavy mortar</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>siege shells</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -19530,6 +19395,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261204</integer>
+	<integer>20261205</integer>
 </dict>
 </plist>
