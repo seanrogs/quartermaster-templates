@@ -324,6 +324,7 @@
 						<string>no Terminator armour</string>
 						<string>no jump pack</string>
 						<string>no Space Marine bike</string>
+						<string>not Wolf Guard Battle Leader</string>
 					</array>
 				</dict>
 				<dict>
@@ -357,10 +358,6 @@
 					<string>runic charm</string>
 					<key>Points</key>
 					<real>5</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>no Terminator armour</string>
-					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -381,6 +378,11 @@
 					<string>Terminator armour</string>
 					<key>Points</key>
 					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Blood Claws Pack</string>
+						<string>not Wolf Scouts</string>
+					</array>
 					<key>Stats</key>
 					<string>Sv=2+</string>
 				</dict>
@@ -3227,7 +3229,7 @@
 								<key>Name</key>
 								<string>runic staff</string>
 								<key>Points</key>
-								<real>10</real>
+								<real>25</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -9729,6 +9731,41 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>jump packs</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>frag grenades</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>krak grenades</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Name</key>
+											<string>meltabombs</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
@@ -9851,7 +9888,7 @@
 					<key>Name</key>
 					<string>Land Speeder Tornado</string>
 					<key>Points</key>
-					<real>65</real>
+					<real>75</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -10089,6 +10126,135 @@
 							<string>Rhino</string>
 							<key>Points</key>
 							<real>50</real>
+							<key>Size</key>
+							<integer>1</integer>
+							<key>Special Rules</key>
+							<string>Tank</string>
+							<key>Stats</key>
+							<string>FA11•SA11•RA10•BS4</string>
+						</dict>
+						<dict>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>twin-linked heavy bolters</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>twin-linked lascannon</string>
+										<key>Points</key>
+										<real>20</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>multi-melta</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Name</key>
+										<string>lascannon and twin-linked plasma guns</string>
+										<key>Points</key>
+										<real>15</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>dozer blade</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>extra armour</string>
+										<key>Points</key>
+										<real>5</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>hunter-killer missile</string>
+										<key>Points</key>
+										<real>15</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>pintle-mounted storm bolter</string>
+										<key>Points</key>
+										<real>10</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>searchlight</string>
+										<key>Points</key>
+										<real>1</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>smoke launchers</string>
+										<key>Points</key>
+										<real>3</real>
+									</dict>
+								</array>
+							</array>
+							<key>Maximum Size</key>
+							<integer>1</integer>
+							<key>Minimum Size</key>
+							<integer>1</integer>
+							<key>Name</key>
+							<string>Razorback</string>
+							<key>Points</key>
+							<real>70</real>
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
