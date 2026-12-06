@@ -5,14 +5,44 @@
 	<key>Code</key>
 	<string>Titanicus</string>
 	<key>Name</key>
-	<string>Adeptus Titanicus</string>
+	<string>Titanicus</string>
 	<key>Organisation</key>
 	<array>
 		<dict>
 			<key>Class</key>
 			<string>Maniples</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>0</real>
+			<key>Units</key>
+			<array/>
+			<key>Upper Limit</key>
+			<real>-1</real>
+		</dict>
+		<dict>
+			<key>Class</key>
+			<string>Warlord</string>
+			<key>Lower Limit</key>
+			<real>0</real>
+			<key>Units</key>
+			<array/>
+			<key>Upper Limit</key>
+			<real>-1</real>
+		</dict>
+		<dict>
+			<key>Class</key>
+			<string>Reaver</string>
+			<key>Lower Limit</key>
+			<real>0</real>
+			<key>Units</key>
+			<array/>
+			<key>Upper Limit</key>
+			<real>-1</real>
+		</dict>
+		<dict>
+			<key>Class</key>
+			<string>Warhound</string>
+			<key>Lower Limit</key>
+			<real>0</real>
 			<key>Units</key>
 			<array/>
 			<key>Upper Limit</key>
@@ -22,7 +52,7 @@
 			<key>Class</key>
 			<string>Titans</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>0</real>
 			<key>Units</key>
 			<array/>
 			<key>Upper Limit</key>
@@ -30,26 +60,38 @@
 		</dict>
 		<dict>
 			<key>Class</key>
-			<string>Knights</string>
+			<string>Household Support</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>-1</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Other</string>
-			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>0</real>
 			<key>Units</key>
 			<array/>
 			<key>Upper Limit</key>
 			<real>-1</real>
 		</dict>
 	</array>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Allegiance</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Loyalist</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Traitor</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Blackshield</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20250424</integer>
+	<integer>20261203</integer>
 </dict>
 </plist>
