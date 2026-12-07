@@ -4196,7 +4196,7 @@
 					<real>0</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Esoterist</string>
+						<string>Traitor, Esoterist</string>
 					</array>
 					<key>Size</key>
 					<integer>0</integer>
@@ -8789,7 +8789,7 @@
 											<key>Maximum</key>
 											<real>-1</real>
 											<key>Name</key>
-											<string>Cataphractii Command Squad</string>
+											<string>Cataphractii Terminator Command Squad</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8797,7 +8797,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Tartaros Command Squad</string>
+											<string>Tartaros Terminator Command Squad</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9105,7 +9105,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -9410,7 +9412,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Traitor, Death Guard, Master of the Legion; Sire of the Death Guard, Bulky (5), Fear (1), Shadow of the Reaper, Preternatural Resistance, Eternal Warrior (3), Death Cloud; Paragon (Unique)</string>
+					<string>Traitor, Death Guard, Master of the Legion; Sire of the Death Guard, Bulky (5), Fear (1), Shadow of the Reaper, Preternatural Resilience, Eternal Warrior (3), Death Cloud; Paragon (Unique)</string>
 					<key>Stats</key>
 					<string>M8•WS7•BS6•S7•T7•W7•I6•A6•LD12•CL10•WP10•IN10•SAV2+•INV4+</string>
 					<key>Upper Limit</key>
@@ -9520,7 +9522,7 @@
 					<key>Special Rules</key>
 					<string>Traitor, Thousand Sons, Psyker, Master of the Legion; Sire of the Thousand Sons, Bulky (5), Arch-Sorcerer, Shrouded (6+), Battle of the Wills, Eternal Warrior (2); Paragon (Unique)</string>
 					<key>Stats</key>
-					<string>M8•WS7•BS6•S7•T7•W7•I6•A6•LD12•CL10•WP11•IN10•SAV2+•INV4+</string>
+					<string>M8•WS7•BS6•S6•T6•W6•I6•A6•LD12•CL10•WP11•IN10•SAV2+•INV4+</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -9800,7 +9802,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], Alpha Legion, Smokescreen, Master of the Legion; Sire of the Alpha Legion, Bulky (4), Everywhere and Nowhere, Eternal Warrior (2); Paragon (Unique)</string>
+					<string>[Allegiance], Alpha Legion, Smokescreen, Master of the Legion; Sire of the Alpha Legion, Bulky (4), Everywhere and Nowhere, Eternal Warrior (2); Paragon (Unique, Light)</string>
 					<key>Stats</key>
 					<string>M8•WS7•BS7•S6•T6•W6•I7•A6•LD12•CL10•WP10•IN11•SAV2+•INV4+</string>
 					<key>Upper Limit</key>
@@ -10758,7 +10760,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Saturnine war axe</string>
+								<string>Saturnine war axe &amp; Saturnine disruption fist</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -10766,31 +10768,29 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Saturnine concussion hammer</string>
+								<string>Saturnine concussion hammer &amp; Saturnine disruption fist</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Saturnine war axe &amp; Saturnine concussion hammer</string>
 								<key>Points</key>
 								<real>10</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
-								<string>Saturnine disruption fist</string>
+								<string>thermal diffraction field</string>
 								<key>Points</key>
 								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Saturnine concussion hammer</string>
-								<key>Points</key>
-								<real>10</real>
 							</dict>
 						</array>
 						<array>
@@ -11812,7 +11812,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>bolt pistol</string>
+								<string>plasma pistol</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -13512,7 +13512,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], [Legiones Astartes]; Officer of the line (2); Infantry (Command)</string>
+					<string>[Allegiance], [Legiones Astartes]; Officer of the Line (2); Infantry (Command)</string>
 					<key>Stats</key>
 					<string>M7•WS5•BS5•S4•T4•W3•I5•A4•LD9•CL8•WP8•IN8•SAV2+•INV5+</string>
 					<key>Tallies</key>
@@ -13543,7 +13543,7 @@
 								<key>Special Rules</key>
 								<string>Bulky (2), Implacable Advance, Slow and Purposeful; Infantry (Command, Heavy)</string>
 								<key>Stats</key>
-								<string>M=6</string>
+								<string>M=6•INV+1</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -14733,6 +14733,18 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>command vox relay</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
@@ -15034,6 +15046,82 @@
 								<string>Telepathy</string>
 								<key>Points</key>
 								<real>10</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Biomancy</string>
+								<key>Points</key>
+								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Jump Pack / Mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Pyromancy</string>
+								<key>Points</key>
+								<real>15</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Jump Pack / Mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Telekinesis</string>
+								<key>Points</key>
+								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Jump Pack / Mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Divination</string>
+								<key>Points</key>
+								<real>25</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Jump Pack / Mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Thaumaturgy</string>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Jump Pack / Mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Telepathy</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Jump Pack / Mounted</string>
+								</array>
 							</dict>
 						</array>
 						<array>
@@ -18527,11 +18615,11 @@
 										<key>Limit</key>
 										<real>1</real>
 										<key>Name</key>
-										<string>Legion Pistols</string>
+										<string>Legion Combi-weapons</string>
 									</dict>
 								</array>
 								<key>Name</key>
-								<string>Legion Pistols</string>
+								<string>Legion Combi-weapons</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -25721,55 +25809,37 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Saturnine war axe</string>
+								<string>Saturnine war axe &amp; Saturnine disruption fist</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Special Rules</key>
-								<string>Reaping Blow (2); Power</string>
-								<key>Stats</key>
-								<string>IM:I•AM:A•SM+1•AP2•D2</string>
 							</dict>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Saturnine concussion hammer</string>
+								<string>Saturnine concussion hammer &amp; Saturnine disruption fist</string>
 								<key>Points</key>
 								<real>10</real>
-								<key>Special Rules</key>
-								<string>Critical Hit (6+); Power</string>
-								<key>Stats</key>
-								<string>IM-3•AM:A•SM:x2•AP2•D3</string>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Saturnine war axe &amp; Saturnine concussion hammer</string>
+								<key>Points</key>
+								<real>10</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
-								<string>Saturnine disruption fist</string>
+								<string>thermal diffraction field</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Special Rules</key>
-								<string>Power</string>
-								<key>Stats</key>
-								<string>IM-2•AM:A•SM+2•AP2•D3</string>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Saturnine concussion hammer</string>
-								<key>Points</key>
-								<real>10</real>
-								<key>Special Rules</key>
-								<string>Critical Hit (6+); Power</string>
-								<key>Stats</key>
-								<string>IM-3•AM:A•SM:x2•AP2•D3</string>
 							</dict>
 						</array>
 						<array>
@@ -27872,7 +27942,7 @@
 								<key>Points</key>
 								<real>60</real>
 								<key>Special Rules</key>
-								<string>Traitor, Word Bearers; Bulky (2), Feel No; Pain (5+), Explodes (6+), Fear (1); Infantry (Champion, Malefic)</string>
+								<string>Traitor, Word Bearers; Bulky (2), Feel No Pain (5+), Explodes (6+), Fear (1); Infantry (Champion, Malefic)</string>
 								<key>Stats</key>
 								<string>M8•WS5•BS4•S5•T5•W3•I5•A3•LD10•CL9•WP4•IN4•SAV3+•INV-</string>
 							</dict>
@@ -28522,7 +28592,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
@@ -28954,6 +29026,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -28961,7 +29037,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -29156,6 +29232,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -29163,7 +29243,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -29714,6 +29794,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -29721,7 +29805,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -29916,6 +30000,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -29923,7 +30011,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -31242,6 +31330,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -31249,7 +31341,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -31444,6 +31536,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -31451,7 +31547,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -32018,6 +32114,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -32025,7 +32125,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -32158,6 +32258,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -32165,7 +32269,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -32477,6 +32581,14 @@
 											<key>Points</key>
 											<real>0</real>
 										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
 									</array>
 									<array>
 										<dict>
@@ -32548,6 +32660,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -32555,7 +32671,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -32609,6 +32725,14 @@
 											<key>Points</key>
 											<real>0</real>
 										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
 									</array>
 									<array>
 										<dict>
@@ -32680,6 +32804,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -32687,7 +32815,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -32741,6 +32869,14 @@
 										</dict>
 									</array>
 								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>combi-bolter</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -32965,7 +33101,7 @@
 						</array>
 					</array>
 					<key>Maximum Size</key>
-					<integer>12</integer>
+					<integer>11</integer>
 					<key>Minimum Size</key>
 					<integer>2</integer>
 					<key>Name</key>
@@ -33300,6 +33436,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -33307,7 +33447,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -34523,7 +34663,7 @@
 											<key>Name</key>
 											<string>disintegrator pistol</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 										</dict>
 									</array>
 									<array>
@@ -34679,7 +34819,7 @@
 											<key>Name</key>
 											<string>disintegrator pistol</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 										</dict>
 									</array>
 									<array>
@@ -34740,6 +34880,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -34747,7 +34891,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -34885,11 +35029,15 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
-								<real>1</real>
+								<real>2</real>
 								<key>Name</key>
 								<string>disintegrator blaster</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -35346,6 +35494,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -35353,7 +35505,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -35453,7 +35605,7 @@
 								<key>Name</key>
 								<string>disintegrator pistol</string>
 								<key>Points</key>
-								<real>0</real>
+								<real>5</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>1 per 5</string>
@@ -35772,9 +35924,9 @@
 								<key>Points</key>
 								<real>33</real>
 								<key>Special Rules</key>
-								<string>Infantry (Sergeant)</string>
+								<string>Infantry (Sergeant, Skirmish)</string>
 								<key>Stats</key>
-								<string>M7•WS4•BS5•S4•T4•W2•I4•A2•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
+								<string>M7•WS4•BS5•S4•T4•W1•I4•A1•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
 							</dict>
 							<dict>
 								<key>Additional</key>
@@ -35924,6 +36076,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -35931,7 +36087,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -35946,9 +36102,9 @@
 									<string>Prime Advantage (Master Sergeant)</string>
 								</array>
 								<key>Special Rules</key>
-								<string>Infantry (Sergeant, Champion)</string>
+								<string>Infantry (Sergeant, Skirmish, Champion)</string>
 								<key>Stats</key>
-								<string>M7•WS4•BS5•S4•T4•W2•I4•A2•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
+								<string>M7•WS4•BS5•S4•T4•W1•I4•A2•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -36198,7 +36354,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], [Legiones Astartes]; Infiltrate (9); Infantry</string>
+					<string>[Allegiance], [Legiones Astartes]; Infiltrate (9); Infantry (Skirmish)</string>
 					<key>Stats</key>
 					<string>M7•WS4•BS5•S4•T4•W1•I4•A1•LD7•CL8•WP7•IN7•SAV3+•INV-</string>
 				</dict>
@@ -38127,6 +38283,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -38134,7 +38294,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -39318,6 +39478,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 									</array>
 								</array>
@@ -41089,7 +41253,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], Thousand Sons; Bulky (2), Implacable Advance, Slow and Purposeful, Vanguard (3); Infantry (Heavy)</string>
+					<string>[Allegiance], Thousand Sons, Psyker; Bulky (2), Implacable Advance, Slow and Purposeful, Vanguard (3); Infantry (Heavy)</string>
 					<key>Stats</key>
 					<string>M6•WS5•BS4•S4•T5•W2•I4•A3•LD8•CL8•WP8•IN7•SAV2+•INV4+</string>
 				</dict>
@@ -41118,7 +41282,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Veteran Assault Sergeant</string>
+								<string>Khenetai Blademaster</string>
 								<key>Points</key>
 								<real>49</real>
 								<key>Special Rules</key>
@@ -41132,7 +41296,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Khentai Blademaster Master Sergeant</string>
+								<string>Khenetai Blademaster Master Sergeant</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -42001,6 +42165,10 @@
 								<string>multi-melta</string>
 								<key>Points</key>
 								<real>15</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -43505,7 +43673,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -43640,6 +43808,10 @@
 								<string>conversion beam cannon</string>
 								<key>Points</key>
 								<real>15</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -43759,6 +43931,14 @@
 											<key>Points</key>
 											<real>0</real>
 										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
 									</array>
 									<array>
 										<dict>
@@ -43843,6 +44023,14 @@
 											<key>Points</key>
 											<real>0</real>
 										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
 									</array>
 									<array>
 										<dict>
@@ -43914,6 +44102,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -43921,7 +44113,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -43975,6 +44167,14 @@
 										</dict>
 									</array>
 								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>combi-bolter</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -44046,11 +44246,15 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
-								<real>1</real>
+								<real>2</real>
 								<key>Name</key>
 								<string>heavy flamer</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -44059,6 +44263,10 @@
 								<string>reaper autocannon</string>
 								<key>Points</key>
 								<real>15</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -44067,6 +44275,10 @@
 								<string>plasma blaster</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -44414,6 +44626,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -44421,7 +44637,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -44554,11 +44770,15 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
-								<real>1</real>
+								<real>2</real>
 								<key>Name</key>
 								<string>heavy flamer</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -44567,6 +44787,10 @@
 								<string>reaper autocannon</string>
 								<key>Points</key>
 								<real>15</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -44575,6 +44799,10 @@
 								<string>plasma blaster</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>1 per 5</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -45016,6 +45244,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -45023,7 +45255,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -46230,6 +46462,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -46237,7 +46473,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -46698,6 +46934,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -46705,7 +46945,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -47275,6 +47515,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -47282,7 +47526,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -48096,6 +48340,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 									</array>
 								</array>
@@ -49474,6 +49722,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -49481,7 +49733,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -49935,6 +50187,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -49942,7 +50198,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -50500,6 +50756,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -50507,7 +50767,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -50982,6 +51242,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -50989,7 +51253,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -53315,6 +53579,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 									</array>
 								</array>
@@ -53571,7 +53839,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], Night Lords; Line (2); Infantry</string>
+					<string>[Allegiance], Night Lords; Hatred (Infantry), Fear (1), Vanguard (2); Infantry</string>
 					<key>Stats</key>
 					<string>M7•WS4•BS4•S4•T4•W1•I4•A2•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
 				</dict>
@@ -53633,6 +53901,102 @@
 								<string>Infantry (Sergeant)</string>
 								<key>Stats</key>
 								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD8•CL7•WP7•IN7•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Support Master Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>8</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage (Master Sergeant)</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Champion)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T4•W1•I4•A2•LD9•CL7•WP7•IN7•SAV3+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -53930,6 +54294,90 @@
 								<string>Infantry (Sergeant)</string>
 								<key>Stats</key>
 								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD8•CL7•WP7•IN7•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Heavy Support Master Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage (Master Sergeant)</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Champion)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T4•W1•I4•A2•LD9•CL7•WP7•IN7•SAV3+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -54350,7 +54798,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Infantry</string>
+								<string>Bulky (3); Infantry</string>
 								<key>Stats</key>
 								<string>M7•WS1•BS4•S4•T6•W2•I1•A-•LD1•CL1•WP1•IN1•SAV3+•INV-</string>
 							</dict>
@@ -54509,6 +54957,8 @@
 					<string>Rapier Crew</string>
 					<key>Size</key>
 					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>[Allegiance], [Legiones Astartes]; Rapier Crew, Slow and Purposeful, Support Unit (1)</string>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -55347,7 +55797,7 @@
 					<key>Special Rules</key>
 					<string>[Allegiance], Thousand Sons; Bulky (4), Explodes (6+), Psychic Conduit, Implacable Advance, Firestorm, Firing Protocols (3); Automata</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS3•S6•T6•W4•I3•A3•LD12•CL10•WP7•IN5•SAV3+•INV6+</string>
+					<string>M6•WS3•BS3•S6•T6•W4•I3•A3•LD12•CL10•WP7•IN5•SAV3+•INV5+</string>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -56077,7 +56527,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>2 volkite calivers</string>
+								<string>2 twin volkite calivers</string>
 								<key>Points</key>
 								<real>15</real>
 							</dict>
@@ -57070,7 +57520,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
-								<real>2</real>
+								<real>1</real>
 								<key>Name</key>
 								<string>Biomancy</string>
 								<key>Points</key>
@@ -58092,7 +58542,7 @@
 					<key>Special Rules</key>
 					<string>[Allegiance], [Legiones Astartes]; Assault Vehicle; Vehicle (Transport, Flyer)</string>
 					<key>Stats</key>
-					<string>M18•BS4•AF14•AS13•AR11•HP7•TC16</string>
+					<string>M18•BS4•AF13•AS13•AR13•HP7•TC16</string>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -58831,6 +59281,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -58838,7 +59292,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -59080,7 +59534,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy bolter</string>
+								<string>Hull (Front) Mounted heavy bolter</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -59104,9 +59558,21 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy flamer</string>
+								<string>Hull (Front) Mounted heavy flamer</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>4</real>
+								<key>Name</key>
+								<string>Hull (Front) Mounted Sabre missile</string>
+								<key>Points</key>
+								<real>5</real>
 							</dict>
 						</array>
 						<array>
@@ -59514,6 +59980,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -59521,7 +59991,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -59531,6 +60001,10 @@
 								</array>
 								<key>Points</key>
 								<real>45</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage (Master Sergeant)</string>
+								</array>
 								<key>Special Rules</key>
 								<string>Cavalry (Sergeant, Champion)</string>
 								<key>Stats</key>
@@ -60513,6 +60987,10 @@
 											<string>Trophies of Judgement</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -60520,7 +60998,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -61175,7 +61653,7 @@
 											<key>Name</key>
 											<string>venom spheres</string>
 											<key>Points</key>
-											<real>10</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Alpha Legion</string>
@@ -61677,7 +62155,137 @@
 								<key>Special Rules</key>
 								<string>Cavalry (Sergeant, Antigrav)</string>
 								<key>Stats</key>
-								<string>M14•WS4•BS4•S4•T4•W2•I4•A1•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
+								<string>M16•WS4•BS4•S4•T4•W2•I4•A1•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Scimitar Master Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>heavy bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite culverin</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>multi-melta</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma cannon</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage (Master Sergeant)</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Cavalry (Sergeant, Antigrav, Champion)</string>
+								<key>Stats</key>
+								<string>M16•WS5•BS4•S4•T4•W2•I4•A2•LD9•CL8•WP7•IN7•SAV3+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -62793,7 +63401,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], Night Lords; Impact (1), Fear (1), Vanguard (4), Bulky (2), Deep Strike; Infantry (Antigrav)</string>
+					<string>[Allegiance], Word Bearers; Bulky (2), Vanguard (3), Deep Strike, Harbingers of Truth, Bitter Duty; Infantry (Antigrav)</string>
 					<key>Stats</key>
 					<string>M12•WS4•BS4•S4•T4•W1•I4•A2•LD8•CL8•WP7•IN7•SAV3+•INV-</string>
 				</dict>
@@ -63369,7 +63977,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -63655,6 +64263,18 @@
 								<real>5</real>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>dozer blade</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -63726,7 +64346,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted heavy bolter</string>
+								<string>Hull (Front) Mounted combi-bolter</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -64925,6 +65545,20 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Hull (Front) Mounted demolisher cannon</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>2 Sponson Mounted lascannon arrays</string>
 								<key>Points</key>
 								<real>0</real>
@@ -65041,29 +65675,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted neutron-wave cannon</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy bolter</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy flamer</string>
+								<string>Centreline Mounted neutron-wave cannon</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -65234,7 +65846,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], [Legiones Astartes]; Thunderhawk Transport Bay; Vehicle (Transport, Super-heavy, Flyer)</string>
+					<string>[Allegiance], [Legiones Astartes], Smokescreen; Thunderhawk Transport Bay; Vehicle (Transport, Super-heavy, Flyer)</string>
 					<key>Stats</key>
 					<string>M18•BS4•AF13•AS13•AR13•HP18•TC32</string>
 				</dict>
@@ -65377,6 +65989,29 @@
 						<array>
 							<dict>
 								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sponson Weapons</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Legion Sponson Weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
 								<real>1</real>
@@ -65421,7 +66056,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], [Legiones Astartes], Smokescreen; Vehicle (Transport, Super-heavy)</string>
+					<string>[Allegiance], [Legiones Astartes], Smokescreen; Assault Vehicle, Mastodon Transport Bay, Void Shields (2); Vehicle (Transport, Super-heavy)</string>
 					<key>Stats</key>
 					<string>M10•BS4•AF14•AS14•AR14•HP20•TC42</string>
 				</dict>
@@ -65660,6 +66295,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261207</integer>
+	<integer>20261208</integer>
 </dict>
 </plist>
