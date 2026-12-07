@@ -6345,9 +6345,9 @@
 								<key>Maximum</key>
 								<real>2</real>
 								<key>Name</key>
-								<string>Medical Orderly</string>
+								<string>Medicae Orderly</string>
 								<key>Points</key>
-								<real>0</real>
+								<real>10</real>
 								<key>Special Rules</key>
 								<string>Triage</string>
 								<key>Stats</key>
@@ -8817,7 +8817,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>storm maul and breaching shield</string>
+											<string>storm maul and boarding shield</string>
 											<key>Points</key>
 											<real>4</real>
 										</dict>
@@ -8899,7 +8899,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>storm maul and breaching shield</string>
+											<string>storm maul and boarding shield</string>
 											<key>Points</key>
 											<real>4</real>
 										</dict>
@@ -8985,7 +8985,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>storm maul and breaching shield</string>
+											<string>storm maul and boarding shield</string>
 											<key>Points</key>
 											<real>4</real>
 										</dict>
@@ -10790,6 +10790,283 @@
 					<string>M6•WS3•BS3•S3•T3•W1•I3•A1•LD6•CL6•WP6•IN7•SAV4+•INV-</string>
 				</dict>
 				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Auxilia Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Auxilia Pistols</string>
+										<key>Prerequisite</key>
+										<string>replaces blast pistol</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Auxilia Technician Prime</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>blast pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lasrifle and blast-charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>14</real>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Skirmish)</string>
+								<key>Stats</key>
+								<string>M6•WS3•BS3•S3•T3•W1•I3•A1•LD7•CL7•WP7•IN7•SAV4+•INV-</string>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Auxilia Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Auxilia Pistols</string>
+										<key>Prerequisite</key>
+										<string>replaces blast pistol</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Master Sergeant Auxilia Technician Prime</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>blast pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lasrifle and blast-charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>14</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Master Sergeant</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Skirmish, Champion)</string>
+								<key>Stats</key>
+								<string>M6•WS4•BS3•S3•T3•W1•I3•A2•LD8•CL7•WP7•IN7•SAV4+•INV-</string>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Auxilia Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Auxilia Pistols</string>
+										<key>Prerequisite</key>
+										<string>replaces blast pistol</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Combat Veteran Auxilia Technician Prime</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>blast pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lasrifle and blast-charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>14</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veteran</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Skirmish)</string>
+								<key>Stats</key>
+								<string>M6•WS3•BS3•S3•T3•W1•I3•A1•LD8•CL8•WP8•IN8•SAV4+•INV-</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>3</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>blast pistol</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>lasrifle and blast-charger</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>frag grenades</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>krak grenades</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>combat decryptor</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>9</integer>
+					<key>Minimum Size</key>
+					<integer>3</integer>
+					<key>Name</key>
+					<string>Auxilia Combat Technician Section</string>
+					<key>Plural Name</key>
+					<string>Auxilia Technicians</string>
+					<key>Points</key>
+					<real>7</real>
+					<key>Size</key>
+					<integer>3</integer>
+					<key>Special Rules</key>
+					<string>[Allegiance], Solar Auxilia; Infantry (Skirmish)</string>
+					<key>Stats</key>
+					<string>M6•WS3•BS3•S3•T3•W1•I3•A1•LD6•CL6•WP6•IN7•SAV4+•INV-</string>
+				</dict>
+				<dict>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -11306,7 +11583,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>2</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
@@ -12708,7 +12987,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted hunter-killer missile</string>
+								<string>Hull (Rear) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -12721,18 +13000,6 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>searchlights</string>
-								<key>Points</key>
-								<real>5</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>dozer blade</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13112,7 +13379,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13194,7 +13461,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13562,7 +13829,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13692,7 +13959,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13732,7 +13999,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], Solar Auxilia, Smokescreen; Vehicle (Super-heavy, Transport)</string>
+					<string>[Allegiance], Solar Auxilia, Smokescreen; Light Transport; Vehicle (Super-heavy, Transport)</string>
 					<key>Stats</key>
 					<string>M10•BS3•AF14•AS13•AR12•HP16•TC20</string>
 				</dict>
@@ -13794,7 +14061,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13896,7 +14163,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -13952,7 +14219,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Centreline Mounted  Stormsword siege cannon</string>
+								<string>Centreline Mounted Stormsword siege cannon</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -13998,7 +14265,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Turret Mounted hunter-killer missile</string>
+								<string>Hull (Front) Mounted hunter-killer missile</string>
 								<key>Points</key>
 								<real>5</real>
 							</dict>
@@ -14307,6 +14574,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261204</integer>
+	<integer>20261209</integer>
 </dict>
 </plist>
