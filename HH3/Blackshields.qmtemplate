@@ -9872,7 +9872,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>3</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>3</real>
 								<key>Name</key>
@@ -11497,36 +11499,6 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy bolter</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy flamer</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin lascannon</string>
-								<key>Points</key>
-								<real>10</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>augury scanner</string>
 								<key>Points</key>
 								<real>0</real>
@@ -13087,7 +13059,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Saturnine teleportation synchroniser</string>
+								<string>Saturnine teleport synchroniser</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -31545,36 +31517,6 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy bolter</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin heavy flamer</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin lascannon</string>
-								<key>Points</key>
-								<real>10</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>augury scanner</string>
 								<key>Points</key>
 								<real>0</real>
@@ -41909,7 +41851,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>35</real>
+								<real>37</real>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Heavy)</string>
 								<key>Stats</key>
@@ -42265,7 +42207,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>35</real>
+								<real>37</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>Prime Advantage (Master Sergeant)</string>
@@ -42625,7 +42567,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>35</real>
+								<real>37</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>Prime Advantage (Petty Warlord)</string>
@@ -43140,7 +43082,7 @@
 					<key>Plural Name</key>
 					<string>Breacher Veterans</string>
 					<key>Points</key>
-					<real>20</real>
+					<real>22</real>
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
@@ -50247,6 +50189,8 @@
 								<array>
 									<string>Prime Slot</string>
 								</array>
+								<key>Special Rules</key>
+								<string>Concealed Positions, Expendable (1)</string>
 							</dict>
 						</array>
 					</array>
@@ -51056,6 +51000,8 @@
 								<array>
 									<string>Prime Slot</string>
 								</array>
+								<key>Special Rules</key>
+								<string>Concealed Positions, Expendable (1)</string>
 							</dict>
 						</array>
 					</array>
@@ -65396,6 +65342,20 @@
 						<array>
 							<dict>
 								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>smoke launchers</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
 								<real>1</real>
@@ -65502,7 +65462,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance], [Legiones Astartes]; Vehicle</string>
+					<string>[Allegiance], [Legiones Astartes], Smokescreen; Vehicle</string>
 					<key>Stats</key>
 					<string>M10•BS4•AF12•AS11•AR10•HP5•TC-</string>
 				</dict>
