@@ -10,7 +10,7 @@ note: Game system updated for core Prime Advantages
 - [Skitarii Conclaves](HH.html#HH3-Skitarii_Conclaves)
 - [Solar Auxilia](HH.html#HH3-Solar_Auxilia)
 - [Legio Custodes](HH.html#HH3-Legio_Custodes)
-- [Anathema Psykarna](HH.html#HH3-Anathema_Psykarna)
+- [Anathema Psykana](HH.html#HH3-Anathema_Psykana)
 - [Questoris Familia](HH.html#HH3-Questoris_Familia)
 - [Legio Titanicus](HH.html#HH3-Legio_Titanicus)
 - [Daemons of the Ruinstorm](HH.html#HH3-Daemons_of_the_Ruinstorm)
