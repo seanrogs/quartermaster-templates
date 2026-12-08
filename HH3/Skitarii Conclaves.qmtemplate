@@ -290,6 +290,10 @@
 					<true/>
 					<key>Points</key>
 					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>No 50% limit as a Mechanicum Taghmata ally</string>
+					</array>
 					<key>Size</key>
 					<integer>0</integer>
 					<key>Upper Limit</key>
@@ -2067,6 +2071,20 @@
 						<array>
 							<dict>
 								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>krak grenades</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
 								<real>-1</real>
@@ -2172,7 +2190,7 @@
 					<key>Size</key>
 					<integer>7</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance]; Fear (2); Infantry</string>
+					<string>[Allegiance]; Fast (2); Infantry</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS3•S3•T4•W2•I3•A2•LD7•CL8•WP8•IN7•SAV4+•INV6+</string>
 				</dict>
@@ -2468,7 +2486,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Triaros Armoured Conveyor</string>
+					<string>Skitarii Triaros Armoured Conveyor</string>
 					<key>Points</key>
 					<real>200</real>
 					<key>Size</key>
@@ -2620,7 +2638,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Vultarax Stratos-Automata</string>
+					<string>Skitarii Vultarax Stratos-Automata</string>
 					<key>Points</key>
 					<real>100</real>
 					<key>Size</key>
@@ -2788,13 +2806,13 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Karacnos Assault Tank</string>
+					<string>Skitarii Karacnos Assault Tank</string>
 					<key>Points</key>
 					<real>235</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>[Allegiance]; Auto-repair (4+), Shock Ram; Vehicle</string>
+					<string>[Allegiance]; Auto-repair (4+), Explodes (6+), Shock Ram; Vehicle</string>
 					<key>Stats</key>
 					<string>M10•BS4•AF14•AS12•AR12•HP7•TC-</string>
 				</dict>
@@ -2923,7 +2941,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Krios Battle Tank</string>
+					<string>Skitarii Krios Battle Tank</string>
 					<key>Points</key>
 					<real>135</real>
 					<key>Size</key>
@@ -2945,7 +2963,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Centreline Mounted pulsar fusil</string>
+								<string>Centreline Mounted pulsar-fusil</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3050,7 +3068,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Krios Venator</string>
+					<string>Skitarii Krios Venator Tank Destroyer</string>
 					<key>Points</key>
 					<real>160</real>
 					<key>Size</key>
@@ -3078,6 +3096,6 @@
 	<key>System</key>
 	<string>HH3</string>
 	<key>Version</key>
-	<integer>20261122</integer>
+	<integer>20261209</integer>
 </dict>
 </plist>
