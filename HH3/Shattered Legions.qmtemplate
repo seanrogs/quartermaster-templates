@@ -8705,100 +8705,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Prime Advantage</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Master Sergeant</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Combat Veterans</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>LD+1•CL+1•WP+1•IN+1</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Logistical Benefit</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>True Believers</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Prerequisite</key>
-											<array>
-												<string>Traitor</string>
-											</array>
-											<key>Special Rules</key>
-											<string>Malefic</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>The Sagyar Mazan</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Prerequisite</key>
-											<array>
-												<string>White Scars</string>
-											</array>
-											<key>Special Rules</key>
-											<string>Expendable (2)</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Revenants</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Prerequisite</key>
-											<array>
-												<string>Blood Angels</string>
-											</array>
-											<key>Special Rules</key>
-											<string>Fear (1)</string>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Prime Slot</string>
-								</array>
-							</dict>
-						</array>
-					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -24559,12 +24465,242 @@
 								<real>50</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Champion, Sergeant)</string>
 								<key>Stats</key>
 								<string>M7•WS6•BS4•S4•T4•W2•I4•A5•LD10•CL8•WP7•IN7•SAV2+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Chosen Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator rifle</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair of frost claws</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>50</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Champion, Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T4•W2•I4•A4•LD9•CL9•WP8•IN8•SAV2+•INV-</string>
 							</dict>
 							<dict>
 								<key>Additional</key>
@@ -24826,6 +24962,234 @@
 										<string>Legion Pistols</string>
 									</dict>
 								</array>
+								<key>Name</key>
+								<string>Combat Veteran Chosen Champion with Jump Pack</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator rifle</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair of frost claws</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>55</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>squad with Jump Packs, Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Champion, Antigrav, Sergeant)</string>
+								<key>Stats</key>
+								<string>M12•WS5•BS4•S4•T4•W2•I4•A4•LD9•CL9•WP8•IN8•SAV2+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -25017,7 +25381,7 @@
 								<real>55</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>squad with Jump Packs, Prime Advantage (Master Sergeant)</string>
+									<string>squad with Jump Packs, Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Champion, Antigrav, Sergeant)</string>
@@ -25464,6 +25828,164 @@
 										<string>Legion Sergeant Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Scimitar Chosen Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>4</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>75</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>squad on Scimitar Jetbikes, Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Cavalry (Champion, Antigrav)</string>
+								<key>Stats</key>
+								<string>M16•WS5•BS4•S4•T4•W3•I4•A4•LD9•CL9•WP8•IN8•SAV2+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Outrider Chosen Champion</string>
 								<key>Options</key>
@@ -25595,6 +26117,162 @@
 								<string>Cavalry (Champion)</string>
 								<key>Stats</key>
 								<string>M14•WS5•BS4•S4•T4•W3•I4•A4•LD8•CL8•WP7•IN6•SAV2+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Combat Veteran Outrider Chosen Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>4</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>70</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Outrider squad, Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Cavalry (Champion)</string>
+								<key>Stats</key>
+								<string>M14•WS5•BS4•S4•T4•W3•I4•A4•LD9•CL9•WP8•IN7•SAV2+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -26323,12 +27001,242 @@
 								<real>25</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Champion, Sergeant)</string>
 								<key>Stats</key>
 								<string>M7•WS6•BS4•S4•T4•W2•I4•A4•LD10•CL8•WP7•IN7•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Veteran Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator rifle</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair of frost claws</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>25</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Champion, Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T4•W2•I4•A3•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -26857,6 +27765,204 @@
 										<string>Legion Terminator Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Tartaros Chosen Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Vigil pattern storm shield</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair of frost claws</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>grenade harness</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>60</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Champion, Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T5•W2•I4•A4•LD9•CL9•WP8•IN8•SAV2+•INV5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Terminator Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Tartaros Chosen Master Sergeant</string>
 								<key>Options</key>
@@ -27022,7 +28128,7 @@
 								<real>60</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Champion, Sergeant)</string>
@@ -27415,6 +28521,204 @@
 										<string>Legion Terminator Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Cataphractii Chosen Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Vigil pattern storm shield</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair of frost claws</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>grenade harness</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>60</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Champion, Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M6•WS5•BS4•S4•T5•W2•I4•A4•LD9•CL9•WP8•IN8•SAV2+•INV4+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Terminator Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Cataphractii Chosen Master Sergeant</string>
 								<key>Options</key>
@@ -27580,7 +28884,7 @@
 								<real>60</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Champion, Sergeant, Heavy)</string>
@@ -28131,12 +29435,153 @@
 								<real>100</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Champion, Sergeant, Heavy)</string>
 								<key>Stats</key>
 								<string>M5•WS6•BS4•S4•T6•W3•I3•A4•LD10•CL8•WP7•IN7•SAV2+•INV4+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Saturnine Chosen Champion</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>paired Saturnine disruption fists</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma bombard &amp; Saturnine disruption fist</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>twin heavy disintegrator &amp; Saturnine disruption fist</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Saturnine war axe &amp; Saturnine disruption fist</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Saturnine concussion hammer &amp; Saturnine disruption fist</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>particle shredder</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma blaster</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>100</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Champion, Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M5•WS5•BS4•S4•T6•W3•I3•A3•LD9•CL9•WP8•IN8•SAV2+•INV4+</string>
 							</dict>
 						</array>
 					</array>
@@ -28473,6 +29918,152 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Veteran Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator rifle</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>25</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS5•S4•T4•W2•I4•A2•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Veteran Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -28665,7 +30256,7 @@
 								<real>25</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -29066,6 +30657,112 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Veteran Assault Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>32</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Antigrav)</string>
+								<key>Stats</key>
+								<string>M12•WS5•BS4•S4•T4•W2•I4•A3•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Veteran Assault Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -29230,7 +30927,7 @@
 								<real>32</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Antigrav, Champion)</string>
@@ -29577,6 +31274,130 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Seeker Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Kraken bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Kraken bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Kraken bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>33</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Skirmish)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS5•S4•T4•W1•I4•A1•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Seeker Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -29747,7 +31568,7 @@
 								<real>33</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Skirmish, Champion)</string>
@@ -30071,6 +31892,144 @@
 										<string>replace bolt pistol</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Veteran Despoiler Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolt pistol</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combat shield</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>heavy chainsword</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>replace bolt pistol and chainsword</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>heavy chainaxe</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>replace bolt pistol and chainsword</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>replace bolt pistol and chainsword</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>23</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T4•W2•I4•A3•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+										<key>Prerequisite</key>
+										<string>replace chainsword</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+										<key>Prerequisite</key>
+										<string>replace bolt pistol</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Veteran Despoiler Master Sergeant</string>
 								<key>Options</key>
@@ -30260,7 +32219,7 @@
 								<real>23</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -30793,6 +32752,294 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Veteran Breacher Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>chainaxe</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>charnabal sabre</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power fist</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>lightning claw</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>thunder hammer</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Calibanite warblade</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Dark Angels</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Fenrisian axe</string>
+											<key>Points</key>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Solarite power gauntlet</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Legatine axe</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>forge-crafted power weapon</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>forge-crafted power fist</string>
+											<key>Points</key>
+											<real>25</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>forge-crafted thunder hammer</string>
+											<key>Points</key>
+											<real>25</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>breacher charges</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>37</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M7•WS5•BS4•S4•T4•W2•I4•A2•LD9•CL9•WP8•IN8•SAV3+•INV5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Veteran Breacher Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -31175,7 +33422,7 @@
 								<real>37</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Heavy, Champion)</string>
@@ -31623,6 +33870,56 @@
 										<string>Legion Sergeant Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Veteran Support Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>forge-crafted flame weapon</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders, flame weapon</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W2•I4•A2•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Veteran Support Master Sergeant</string>
 								<key>Options</key>
@@ -31724,7 +34021,7 @@
 								<real>35</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -32121,6 +34418,116 @@
 										<string>Legion Terminator Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Cataphractii Terminator Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Vigil pattern storm shield</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>grenade harness</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M6•WS4•BS4•S4•T5•W2•I4•A3•LD9•CL9•WP8•IN8•SAV2+•INV4+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Terminator Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Cataphractii Terminator Master Sergeant</string>
 								<key>Options</key>
@@ -32274,7 +34681,7 @@
 								<real>30</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Heavy, Champion)</string>
@@ -32664,6 +35071,116 @@
 										<string>Legion Terminator Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Tartaros Terminator Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Vigil pattern storm shield</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>grenade harness</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T5•W2•I4•A3•LD9•CL9•WP8•IN8•SAV2+•INV5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Terminator Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Tartaros Terminator Master Sergeant</string>
 								<key>Options</key>
@@ -32817,7 +35334,7 @@
 								<real>30</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -33176,6 +35693,140 @@
 										<string>Legion Terminator Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Tartaros Terminator Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite charger</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>heavy flamer</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>reaper autocannon</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma blaster</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Vigil pattern storm shield</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>grenade harness</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T5•W2•I4•A3•LD9•CL9•WP8•IN8•SAV2+•INV5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Terminator Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Tartaros Terminator Master Sergeant</string>
 								<key>Options</key>
@@ -33353,7 +36004,7 @@
 								<real>30</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -33651,6 +36302,125 @@
 								<true/>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Saturnine Terminator Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>plasma bombard</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>twin heavy disintegrator</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Saturnine disruption fist</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma bombard</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>twin heavy disintegrator</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>particle shredder</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Saturnine disruption fist</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Occulix targeting auspex</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>thermal diffraction field</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>80</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M5•WS4•BS4•S4•T6•W3•I3•A2•LD9•CL9•WP8•IN8•SAV2+•INV4+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
 								<key>Name</key>
 								<string>Saturnine Terminator Master Sergeant</string>
 								<key>Options</key>
@@ -33832,7 +36602,7 @@
 								<real>80</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Heavy, Champion)</string>
@@ -34314,6 +37084,200 @@
 										<string>Legion Combi-weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Indomitus Terminator Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>combi-bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Proteus pattern storm shield</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>power fist</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>chainfist</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>thunder hammer</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Calibanite warblade</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Dark Angels</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Solarite power gauntlet</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Legatine axe</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>forge-crafted power weapon</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>forge-crafted power fist</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>40</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M6•WS4•BS4•S4•T5•W2•I4•A3•LD9•CL9•WP8•IN8•SAV2+•INV5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Indomitus Terminator Master Sergeant</string>
 								<key>Options</key>
@@ -34559,7 +37523,7 @@
 								<real>40</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Heavy, Champion)</string>
@@ -34832,6 +37796,112 @@
 										<string>Legion Sergeant Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Mortalis Destroyer Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>dual bolt pistols</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>dual volkite serpentas</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>dual hand flamers</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>heavy chainsword</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>phosphex bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>25</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A3•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Mortalis Destroyer Master Sergeant</string>
 								<key>Options</key>
@@ -34989,7 +38059,7 @@
 								<real>25</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -35385,6 +38455,112 @@
 										<string>Legion Sergeant Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Assault Destroyer Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>dual bolt pistols</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>dual volkite serpentas</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>dual hand flamers</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>heavy chainsword</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>phosphex bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>28</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Antigrav)</string>
+								<key>Stats</key>
+								<string>M12•WS4•BS4•S4•T4•W1•I4•A3•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Assault Destroyer Master Sergeant</string>
 								<key>Options</key>
@@ -35542,7 +38718,7 @@
 								<real>28</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Antigrav, Champion)</string>
@@ -35994,12 +39170,74 @@
 								<real>10</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
 								<key>Stats</key>
 								<string>M7•WS5•BS4•S4•T4•W1•I4•A2•LD9•CL7•WP7•IN7•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD9•CL8•WP8•IN8•SAV3+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -36266,6 +39504,72 @@
 										<string>Legion Pistols</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Despoiler Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A2•LD9•CL8•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Despoiler Master Sergeant</string>
 								<key>Options</key>
@@ -36387,7 +39691,7 @@
 								<real>10</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -36761,6 +40065,84 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Assault Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>disintegrator pistol</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>pair of lightning claws</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>32</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Antigrav)</string>
+								<key>Stats</key>
+								<string>M12•WS4•BS4•S4•T4•W1•I4•A2•LD9•CL8•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Assault Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -36893,7 +40275,7 @@
 								<real>32</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Antigrav, Champion)</string>
@@ -37203,6 +40585,80 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Breacher Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>breacher charges</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>32</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Heavy)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD9•CL8•WP8•IN8•SAV3+•INV5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Breacher Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -37311,7 +40767,7 @@
 								<real>32</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Heavy, Champion)</string>
@@ -37561,6 +41017,68 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Support Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>forge-crafted flamer</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders, flamer</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>8</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD9•CL8•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
 										<real>-1</real>
 										<key>Name</key>
 										<string>Legion Sergeant Melee Weapons</string>
@@ -37679,7 +41197,7 @@
 								<real>8</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -37927,6 +41445,56 @@
 										<string>Legion Sergeant Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Heavy Support Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>forge-crafted heavy flamer</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders, heavy flamer</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD9•CL8•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Heavy Support Master Sergeant</string>
 								<key>Options</key>
@@ -38028,7 +41596,7 @@
 								<real>10</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Champion)</string>
@@ -40884,6 +44452,158 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
+								<string>Combat Veteran Recon Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Nemesis bolter</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>42</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Skirmish)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD9•CL8•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
 								<string>Recon Master Sergeant</string>
 								<key>Options</key>
 								<array>
@@ -41002,7 +44722,7 @@
 								<real>42</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Skirmish, Champion)</string>
@@ -41321,6 +45041,37 @@
 										<string>Legion Sergeant Melee Weapons</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Outrider Sergeant</string>
+								<key>Points</key>
+								<real>45</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Cavalry (Sergeant)</string>
+								<key>Stats</key>
+								<string>M14•WS4•BS4•S4•T4•W2•I4•A1•LD9•CL9•WP8•IN7•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Outrider Master Sergeant</string>
 								<key>Options</key>
@@ -41406,7 +45157,7 @@
 								<real>45</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Cavalry (Sergeant, Champion)</string>
@@ -42314,6 +46065,308 @@
 										<string>Legion Pistols</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Scout Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with bayonet</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>bolter with chain bayonet</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power weapon</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power fist</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Nemesis bolter</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>chainsword</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Astartes shotgun</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Calibanite warblade</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Dark Angels</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Fenrisian axe</string>
+											<key>Points</key>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Space Wolves</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Solarite power gauntlet</string>
+											<key>Points</key>
+											<real>20</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Imperial Fists</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Blade of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Axe of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Maul of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Spear of Perdition</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Legatine axe</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>forge-crafted power weapon</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>forge-crafted power fist</string>
+											<key>Points</key>
+											<real>25</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>melta bombs</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>sonic shriekers</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>sonic lance</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Emperor’s Children, Traitor</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Trophies of Judgement</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Night Lords</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Argyrum pattern boarding shield</string>
+											<key>Points</key>
+											<real>15</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Ultramarines</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Drakenscale</string>
+											<key>Points</key>
+											<real>10</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Salamanders</string>
+											</array>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>venom spheres</string>
+											<key>Points</key>
+											<real>5</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Alpha Legion</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>22</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Infantry (Sergeant, Light, Skirmish)</string>
+								<key>Stats</key>
+								<string>M7•WS4•BS4•S4•T4•W1•I4•A2•LD9•CL8•WP8•IN8•SAV4+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Combi-weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Scout Master Sergeant</string>
 								<key>Options</key>
@@ -42659,7 +46712,7 @@
 								<real>22</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Infantry (Sergeant, Light, Skirmish, Champion)</string>
@@ -43231,6 +47284,86 @@
 										<string>Legion Pistols</string>
 									</dict>
 								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Combat Veteran Scimitar Sergeant</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>heavy bolter</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>volkite culverin</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>multi-melta</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>plasma cannon</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Prime Advantage: Combat Veterans</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Cavalry (Sergeant, Antigrav)</string>
+								<key>Stats</key>
+								<string>M16•WS4•BS4•S4•T4•W2•I4•A1•LD9•CL9•WP8•IN8•SAV3+•INV-</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Sergeant Melee Weapons</string>
+									</dict>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>Scimitar Master Sergeant</string>
 								<key>Options</key>
@@ -43354,7 +47487,7 @@
 								<real>35</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>Prime Advantage (Master Sergeant)</string>
+									<string>Prime Advantage: Master Sergeant</string>
 								</array>
 								<key>Special Rules</key>
 								<string>Cavalry (Sergeant, Antigrav, Champion)</string>
@@ -45671,6 +49804,16 @@
 							<key>Name</key>
 							<string>Legion Pintle Weapons</string>
 						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
+						</dict>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -45745,6 +49888,16 @@
 							<key>Name</key>
 							<string>Legion Pintle Weapons</string>
 						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
+						</dict>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -45818,6 +49971,16 @@
 							<real>1</real>
 							<key>Name</key>
 							<string>Legion Pintle Weapons</string>
+						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
 						</dict>
 					</array>
 					<key>Maximum Size</key>
@@ -45974,6 +50137,16 @@
 							<real>1</real>
 							<key>Name</key>
 							<string>Legion Pintle Weapons</string>
+						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
 						</dict>
 					</array>
 					<key>Maximum Size</key>
