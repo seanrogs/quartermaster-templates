@@ -464,16 +464,6 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Hull Mounted kustom mega-blasta</string>
-					<key>Points</key>
-					<real>0</real>
-				</dict>
-				<dict>
-					<key>Category</key>
-					<string>Ork Hull Weapons</string>
-					<key>Multiple</key>
-					<true/>
-					<key>Name</key>
 					<string>Hull Mounted twin dakkagun</string>
 					<key>Points</key>
 					<real>5</real>
@@ -591,6 +581,8 @@
 					<array>
 						<string>Mega Big Mek, Infantry/Walker</string>
 					</array>
+					<key>Special Rules</key>
+					<string>Deep Strike</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -627,7 +619,7 @@
 					<real>0</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Death Skulls, Command</string>
+						<string>Death Skulls / Freebooters, Command</string>
 					</array>
 				</dict>
 				<dict>
@@ -639,7 +631,7 @@
 					<real>0</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Snakebites, Nobz Mob / Slugga Boyz Mob</string>
+						<string>Snakebites / Freebooters, Nobz Mob / Slugga Boyz Mob</string>
 					</array>
 				</dict>
 			</array>
@@ -3774,6 +3766,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -3798,7 +3798,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3806,7 +3806,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3815,14 +3815,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3901,7 +3893,7 @@
 					<key>Special Rules</key>
 					<string>Xenos, [Orks], Prophet of the Waaagh!; Biggest an’ da Best, Bulky (4), Eternal Warrior (1), Fear (1), Feel No Pain (6+), Impact (S &amp; A), Implacable Advance, Mob Rule (LD), Slow and Purposeful; Paragon</string>
 					<key>Stats</key>
-					<string>M6•WS6•BS2•S6•T6•W5•I3•A5•LD9•CL10•WP9•IN7•SAV2+•INV4+</string>
+					<string>M7•WS7•BS3•S6•T6•W6•I3•A6•LD10•CL10•WP10•IN7•SAV2+•INV4+</string>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -3936,6 +3928,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -3960,7 +3960,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3968,7 +3968,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3977,14 +3977,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4184,11 +4176,13 @@
 											<key>Name</key>
 											<string>red paint job</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Evil Sunz</string>
 											</array>
+											<key>Stats</key>
+											<string>M+1</string>
 										</dict>
 									</array>
 								</array>
@@ -4276,6 +4270,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -4300,7 +4302,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4308,7 +4310,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4317,14 +4319,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4583,6 +4577,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -4607,7 +4609,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4615,7 +4617,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4624,14 +4626,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4848,11 +4842,13 @@
 											<key>Name</key>
 											<string>red paint job</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Evil Sunz</string>
 											</array>
+											<key>Stats</key>
+											<string>M+1</string>
 										</dict>
 									</array>
 								</array>
@@ -4893,11 +4889,13 @@
 											<key>Name</key>
 											<string>red paint job</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Evil Sunz</string>
 											</array>
+											<key>Stats</key>
+											<string>M+1</string>
 										</dict>
 									</array>
 								</array>
@@ -4906,7 +4904,7 @@
 								<key>Special Rules</key>
 								<string>Smokescreen; Bulky (3), Eternal Warrior (1), Firing Protocols (3); Cavalry (Command)</string>
 								<key>Stats</key>
-								<string>M=14•W+2•A+1•IN-1</string>
+								<string>M=14•W+3•A+1•IN-1</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4937,7 +4935,7 @@
 									<string>Snakebites</string>
 								</array>
 								<key>Special Rules</key>
-								<string>Bulky (3), Outflank, Eternal Warrior (1), Feel No Pain (5+); Cavalry (Command)</string>
+								<string>Bulky (2), Eternal Warrior (1), Feel No Pain (5+), Firing Protocols (2), Outflank; Cavalry (Command)</string>
 								<key>Stats</key>
 								<string>M=14•W+1•IN-1</string>
 							</dict>
@@ -4985,6 +4983,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -5009,7 +5015,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5017,7 +5023,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5026,14 +5032,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5308,7 +5306,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Xenos, Freebooters; Impact (S), Mob Rule (CL); Infantry (Command)</string>
+					<string>Xenos, Freebooters; Impact (S), Mob Rule (CL); Infantry (Command, Heavy)</string>
 					<key>Stats</key>
 					<string>M6•WS5•BS3•S4•T4•W3•I3•A3•LD9•CL8•WP8•IN6•SAV3+•INV5+</string>
 					<key>Tallies</key>
@@ -5343,6 +5341,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -5367,7 +5373,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5375,7 +5381,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5384,14 +5390,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5436,6 +5434,8 @@
 								<array>
 									<string>on foot</string>
 								</array>
+								<key>Special Rules</key>
+								<string>Bulky (2)</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5448,6 +5448,8 @@
 								<array>
 									<string>on foot</string>
 								</array>
+								<key>Special Rules</key>
+								<string>Bulky (2)</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5640,18 +5642,20 @@
 											<key>Name</key>
 											<string>red paint job</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>5</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>Evil Sunz</string>
 											</array>
+											<key>Stats</key>
+											<string>M+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
-								<string>Smokescreen; Bulky (2), Eternal Warrior (1), Firing Protocols (2), Outflank; Cavalry (Command)</string>
+								<string>Smokescreen; Bulky (2), Implacable Advance, Outflank; Cavalry (Command)</string>
 								<key>Stats</key>
 								<string>M=14•W+1•IN-1</string>
 							</dict>
@@ -5684,7 +5688,7 @@
 									<string>Snakebites</string>
 								</array>
 								<key>Special Rules</key>
-								<string>Bulky (3), Outflank, Eternal Warrior (1), Feel No Pain (5+); Cavalry (Command)</string>
+								<string>Bulky (2), Eternal Warrior (1), Feel No Pain (5+), Implacable Advance, Outflank; Cavalry (Command)</string>
 								<key>Stats</key>
 								<string>M=14•W+1•IN-1</string>
 							</dict>
@@ -5732,6 +5736,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -5756,7 +5768,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5764,7 +5776,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5773,14 +5785,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5964,6 +5968,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -5988,7 +6000,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -5996,7 +6008,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6005,14 +6017,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6088,6 +6092,10 @@
 								<string>ammo runt</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Freebooters</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -6161,6 +6169,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -6185,7 +6201,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6193,7 +6209,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6202,14 +6218,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6288,6 +6296,22 @@
 								<real>0</real>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>ammo runt</string>
+								<key>Points</key>
+								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Freebooters</string>
+								</array>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -6343,6 +6367,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -6367,7 +6399,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6375,7 +6407,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6384,14 +6416,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6435,6 +6459,22 @@
 								<string>Ork Dok Wargear</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>ammo runt</string>
+								<key>Points</key>
+								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Freebooters</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -6492,6 +6532,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -6516,7 +6564,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6524,7 +6572,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6533,14 +6581,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6574,11 +6614,15 @@
 								<key>Points</key>
 								<real>0</real>
 							</dict>
+						</array>
+						<array>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-0.2</real>
 								<key>Name</key>
-								<string>slugga and chainsword</string>
+								<string>chainsword</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -6659,6 +6703,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -6683,7 +6735,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6691,7 +6743,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6700,14 +6752,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6732,6 +6776,22 @@
 								<string>force staff</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>ammo runt</string>
+								<key>Points</key>
+								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Freebooters</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -6785,6 +6845,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -6809,7 +6877,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6817,7 +6885,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -6826,14 +6894,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7008,6 +7068,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -7032,7 +7100,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7040,7 +7108,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7049,14 +7117,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7098,25 +7158,6 @@
 								</array>
 								<key>Name</key>
 								<string>Ork Boss Weapons</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Magic Items</key>
-								<array>
-									<dict>
-										<key>Items</key>
-										<array/>
-										<key>Limit</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>Ork Kombi-weapons</string>
-									</dict>
-								</array>
-								<key>Name</key>
-								<string>Ork Kombi-weapons</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -7346,7 +7387,7 @@
 					<key>Special Rules</key>
 					<string>Xenos, Snakebites; Bulky (2), Impact (S), Implacable Advance, Mob Rule (CL), Outflank, Eternal Warrior (1), Feel No Pain (5+); Cavalry</string>
 					<key>Stats</key>
-					<string>M6•WS5•BS2•S4•T4•W3•I3•A3•LD7•CL8•WP7•IN4•SAV4+•INV-</string>
+					<string>M14•WS5•BS2•S4•T4•W3•I3•A3•LD7•CL8•WP7•IN4•SAV4+•INV-</string>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -7369,6 +7410,14 @@
 											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
+											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
 											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
@@ -7394,7 +7443,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7402,7 +7451,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7411,14 +7460,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7490,6 +7531,22 @@
 								<real>5</real>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>ammo runt</string>
+								<key>Points</key>
+								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Freebooters</string>
+								</array>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -7554,6 +7611,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -7578,7 +7643,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7586,7 +7651,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7595,14 +7660,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7650,17 +7707,6 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
-								<key>Magic Items</key>
-								<array>
-									<dict>
-										<key>Items</key>
-										<array/>
-										<key>Limit</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>Ork Kombi-weapons</string>
-									</dict>
-								</array>
 								<key>Name</key>
 								<string>pair of killsaws</string>
 								<key>Points</key>
@@ -7708,7 +7754,7 @@
 					<key>Special Rules</key>
 					<string>Xenos, [Orks]; Bulky (2), Impact (A), Implacable Advance, Mob Rule (CL), Slow and Purposeful, Vanguard (3); Infantry (Heavy)</string>
 					<key>Stats</key>
-					<string>M6•WS5•BS2•S4•T4•W2•I3•A3•LD7•CL8•WP7•IN5•SAV4+•INV-</string>
+					<string>M5•WS5•BS2•S5•T5•W3•I2•A3•LD7•CL8•WP7•IN5•SAV2+•INV5+</string>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -7731,6 +7777,14 @@
 											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
+											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
 											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
@@ -7756,7 +7810,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7764,7 +7818,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7773,14 +7827,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7868,6 +7914,18 @@
 								<real>0</real>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>rokkit packs</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -7932,6 +7990,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -7956,7 +8022,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7964,7 +8030,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -7973,14 +8039,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8109,21 +8167,6 @@
 					<integer>30</integer>
 					<key>Minimum Size</key>
 					<integer>10</integer>
-					<key>Mount</key>
-					<array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>rokkit packs</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-					</array>
 					<key>Name</key>
 					<string>Slugga Boyz Mob</string>
 					<key>Plural Name</key>
@@ -8159,6 +8202,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -8183,7 +8234,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8191,7 +8242,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8200,14 +8251,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8347,6 +8390,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -8371,7 +8422,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8379,7 +8430,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8388,14 +8439,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8459,14 +8502,6 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
-								<key>Name</key>
-								<string>slugga and chainsword</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
 								<key>Magic Items</key>
 								<array>
 									<dict>
@@ -8479,9 +8514,21 @@
 									</dict>
 								</array>
 								<key>Maximum</key>
-								<real>3</real>
+								<real>2</real>
 								<key>Name</key>
 								<string>Ork Special Weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-0.2</real>
+								<key>Name</key>
+								<string>chainsword</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -8525,7 +8572,7 @@
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
-					<string>Xenos, [Orks]; Impact (S), Line (1), Mob Rule (CL); Infantry (Light)</string>
+					<string>Xenos, [Orks]; Impact (S), Line (1), Mob Rule (CL); Infantry</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS2•S3•T4•W1•I2•A2•LD6•CL7•WP6•IN5•SAV4+•INV-</string>
 				</dict>
@@ -8551,6 +8598,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -8575,7 +8630,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8583,7 +8638,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8592,14 +8647,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8726,7 +8773,7 @@
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
-					<string>Xenos, Gretchin, [Clan]; Downtrodden, Expendable (3), Support Unit (1); Infantry (Light)</string>
+					<string>Xenos, [Orks]; Downtrodden, Expendable (3), Support Unit (1); Infantry (Light)</string>
 					<key>Stats</key>
 					<string>M6•WS2•BS3•S2•T2•W1•I2•A1•LD5•CL4•WP4•IN5•SAV-•INV-</string>
 				</dict>
@@ -8763,6 +8810,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -8787,7 +8842,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8795,7 +8850,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8804,14 +8859,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8862,7 +8909,7 @@
 								<key>Special Rules</key>
 								<string>Battlesmith (1)</string>
 								<key>Stats</key>
-								<string>M6•WS4•BS2•S3•T4•W1•I2•A2•LD6•CL7•WP6•IN8•SAV4+•INV-</string>
+								<string>M6•WS4•BS3•S3•T4•W1•I2•A2•LD6•CL7•WP6•IN8•SAV4+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -8945,6 +8992,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -8969,7 +9024,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8977,7 +9032,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -8986,14 +9041,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9044,7 +9091,7 @@
 								<key>Special Rules</key>
 								<string>Battlesmith (1)</string>
 								<key>Stats</key>
-								<string>M6•WS4•BS2•S3•T4•W1•I2•A2•LD6•CL7•WP6•IN8•SAV4+•INV-</string>
+								<string>M6•WS4•BS3•S3•T4•W1•I2•A2•LD6•CL7•WP6•IN8•SAV4+•INV-</string>
 							</dict>
 						</array>
 					</array>
@@ -9156,6 +9203,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -9180,7 +9235,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9188,7 +9243,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9197,14 +9252,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9416,6 +9463,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -9440,7 +9495,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9448,7 +9503,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9457,14 +9512,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9530,7 +9577,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Xenos, Gretchin, [Clan]; Bulky (4), Downtrodden, Implacable Advance, Expendable (2), Explodes (6+), Support Unit (1); Walker (Skirmish)</string>
+					<string>Xenos, [Orks]; Bulky (4), Downtrodden, Implacable Advance, Expendable (2), Explodes (6+), Support Unit (1); Walker (Skirmish)</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS3•S5•T5•W3•I2•A2•LD8•CL8•WP6•IN5•SAV3+•INV-</string>
 				</dict>
@@ -9556,6 +9603,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -9580,7 +9635,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9588,7 +9643,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9597,14 +9652,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9797,7 +9844,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Xenos, Gretchin, [Clan]; Big Gun Crew, Downtrodden, Slow and Purposeful, Support Unit (1)</string>
+					<string>Xenos, [Orks]; Big Gun Crew, Downtrodden, Slow and Purposeful, Support Unit (1)</string>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -9832,6 +9879,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -9856,7 +9911,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9864,7 +9919,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9873,14 +9928,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -9939,17 +9986,6 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
-								<key>Magic Items</key>
-								<array>
-									<dict>
-										<key>Items</key>
-										<array/>
-										<key>Limit</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>Ork Kombi-weapons</string>
-									</dict>
-								</array>
 								<key>Name</key>
 								<string>lots o’ dread klaws</string>
 								<key>Points</key>
@@ -10007,6 +10043,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -10031,7 +10075,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -10039,7 +10083,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -10048,14 +10092,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -10123,17 +10159,6 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
-								<key>Magic Items</key>
-								<array>
-									<dict>
-										<key>Items</key>
-										<array/>
-										<key>Limit</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>Ork Kombi-weapons</string>
-									</dict>
-								</array>
 								<key>Name</key>
 								<string>paired mega killsaws</string>
 								<key>Points</key>
@@ -10202,6 +10227,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -10226,7 +10259,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -10234,7 +10267,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -10243,14 +10276,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -10393,7 +10418,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Xenos, [Orks], Smokescreen; Auto-repair (5+), Ramshackle; Vehicle (Transport, Rapid)</string>
+					<string>Xenos, [Orks]; Auto-repair (5+), Ramshackle; Vehicle (Transport, Rapid)</string>
 					<key>Stats</key>
 					<string>M16•BS2•AF10•AS10•AR10•HP4•TC12</string>
 				</dict>
@@ -10422,6 +10447,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -10446,7 +10479,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10454,7 +10487,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10463,14 +10496,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10633,6 +10658,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -10657,7 +10690,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10665,7 +10698,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10674,14 +10707,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10797,6 +10822,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -10821,7 +10854,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10829,7 +10862,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10838,14 +10871,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -10983,6 +11008,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -11007,7 +11040,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -11015,7 +11048,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -11024,14 +11057,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -11127,7 +11152,7 @@
 								<key>Name</key>
 								<string>deff rolla</string>
 								<key>Points</key>
-								<real>20</real>
+								<real>10</real>
 							</dict>
 						</array>
 						<array>
@@ -11231,6 +11256,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -11255,7 +11288,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -11263,7 +11296,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -11272,14 +11305,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -11323,7 +11348,7 @@
 								<key>Name</key>
 								<string>deff rolla</string>
 								<key>Points</key>
-								<real>20</real>
+								<real>10</real>
 							</dict>
 						</array>
 						<array>
@@ -11488,6 +11513,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -11512,7 +11545,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11520,7 +11553,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11529,14 +11562,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11687,6 +11712,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -11711,7 +11744,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11719,7 +11752,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11728,14 +11761,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11902,6 +11927,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -11926,7 +11959,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11934,7 +11967,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -11943,14 +11976,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -12093,6 +12118,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -12117,7 +12150,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -12125,7 +12158,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -12134,14 +12167,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -12323,6 +12348,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -12347,7 +12380,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12355,7 +12388,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12364,14 +12397,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12594,6 +12619,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -12618,7 +12651,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12626,7 +12659,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12635,14 +12668,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12802,6 +12827,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -12826,7 +12859,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12834,7 +12867,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12843,14 +12876,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -12898,7 +12923,7 @@
 								<key>Maximum</key>
 								<real>2</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted big bomb</string>
+								<string>Centreline (Front, Rear) Mounted big bomb</string>
 								<key>Points</key>
 								<real>10</real>
 							</dict>
@@ -12983,6 +13008,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -13007,7 +13040,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13015,7 +13048,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13024,14 +13057,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13090,7 +13115,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>3</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
@@ -13182,6 +13209,20 @@
 						<array>
 							<dict>
 								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Cyboar Boyz Mob</string>
+								<key>Points</key>
+								<real>6</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
 								<integer>0</integer>
 								<key>Magic Items</key>
 								<array>
@@ -13222,13 +13263,15 @@
 								<key>Name</key>
 								<string>tusks and stomping feet</string>
 								<key>Points</key>
-								<real>10</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>3</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
@@ -13247,16 +13290,14 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>stikkbombs</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -13328,6 +13369,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -13352,7 +13401,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13360,7 +13409,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13369,14 +13418,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13487,6 +13528,8 @@
 								<array>
 									<string>Evil Sunz</string>
 								</array>
+								<key>Stats</key>
+								<string>M+1</string>
 							</dict>
 						</array>
 					</array>
@@ -13540,6 +13583,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -13564,7 +13615,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13572,7 +13623,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13581,14 +13632,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13696,6 +13739,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -13720,7 +13771,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13728,7 +13779,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13737,14 +13788,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -13823,7 +13866,7 @@
 											<key>Maximum</key>
 											<real>6</real>
 											<key>Name</key>
-											<string>Centreline Mounted skorcha missile</string>
+											<string>Centreline (Front) Mounted skorcha missile</string>
 											<key>Points</key>
 											<real>10</real>
 										</dict>
@@ -13893,7 +13936,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0</real>
+								<real>20</real>
 							</dict>
 						</array>
 					</array>
@@ -13944,7 +13987,7 @@
 					<key>Special Rules</key>
 					<string>Xenos, [Orks]; Vehicle (Flyer)</string>
 					<key>Stats</key>
-					<string>M22•BS3•AF11•AS11•AR11•HP5•TC-</string>
+					<string>M22•BS2•AF11•AS11•AR11•HP5•TC-</string>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -13967,6 +14010,14 @@
 											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
+											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
 											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
@@ -13992,7 +14043,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14000,7 +14051,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14009,14 +14060,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14120,10 +14163,21 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Ork Pintle Weapons</string>
+									</dict>
+								</array>
 								<key>Maximum</key>
 								<real>3</real>
 								<key>Name</key>
-								<string>Hull (Front) Mounted twin dakkagun</string>
+								<string>Pintle Weapon</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -14140,53 +14194,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>5</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Rear) Mounted twin dakkagun</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>-1</real>
-											<key>Name</key>
-											<string>grot gunner</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>5</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Hull (Front) Mounted twin rokkit launcha</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>-1</real>
-											<key>Name</key>
-											<string>grot gunner</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>10</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -14199,11 +14207,45 @@
 										<key>Limit</key>
 										<real>1</real>
 										<key>Name</key>
-										<string>Ork Pintle Weapons</string>
+										<string>Ork Hull Weapons</string>
 									</dict>
 								</array>
 								<key>Name</key>
-								<string>Pintle Weapon</string>
+								<string>Hull (Front) Weapon</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>-1</real>
+											<key>Name</key>
+											<string>grot gunner</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Ork Hull Weapons</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Hull (Rear) Weapon</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -14252,7 +14294,7 @@
 								<key>Name</key>
 								<string>deff rolla</string>
 								<key>Points</key>
-								<real>20</real>
+								<real>10</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -14296,7 +14338,7 @@
 								<key>Name</key>
 								<string>kustom force field</string>
 								<key>Points</key>
-								<real>50</real>
+								<real>30</real>
 							</dict>
 						</array>
 						<array>
@@ -14379,6 +14421,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -14403,7 +14453,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14411,7 +14461,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14420,14 +14470,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14449,7 +14491,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Centreline Mounted supa kannon</string>
+								<string>Centreline Mounted supa-kannon</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -14479,7 +14521,7 @@
 								<key>Name</key>
 								<string>deff rolla</string>
 								<key>Points</key>
-								<real>20</real>
+								<real>10</real>
 							</dict>
 						</array>
 						<array>
@@ -14583,6 +14625,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -14607,7 +14657,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14615,7 +14665,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14624,14 +14674,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14780,6 +14822,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -14804,7 +14854,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14812,7 +14862,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14821,14 +14871,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -14872,7 +14914,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Centreline Mounted supa kannon</string>
+								<string>Centreline Mounted supa-kannon</string>
 								<key>Points</key>
 								<real>30</real>
 							</dict>
@@ -14894,7 +14936,7 @@
 								<key>Name</key>
 								<string>deff rolla</string>
 								<key>Points</key>
-								<real>20</real>
+								<real>10</real>
 							</dict>
 						</array>
 						<array>
@@ -15032,7 +15074,7 @@
 					<key>Special Rules</key>
 					<string>Xenos, Snakebites; Bulky (8), Feel No Pain (5+), Firing Protocols (2), Implacable Advance; Cavalry</string>
 					<key>Stats</key>
-					<string>M9•WS3•BS2•S6•T7•W6•I1•A4•LD10•CL9•WP7•IN3•SAV4+•INV-•TC15</string>
+					<string>M9•WS3•BS2•S6•T7•W6•I1•A4•LD10•CL9•WP7•IN3•SAV4+•INV-</string>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -15055,6 +15097,14 @@
 											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
+											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
 											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
@@ -15080,7 +15130,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -15088,7 +15138,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -15097,14 +15147,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -15300,7 +15342,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Xenos, Gretchin, [Clan], Smokescreen; Downtrodden, Explodes (5+); Vehicle</string>
+					<string>Xenos, [Orks], Smokescreen; Downtrodden, Explodes (5+); Vehicle</string>
 					<key>Stats</key>
 					<string>M10•BS3•AF12•AS11•AR10•HP5•TC-</string>
 				</dict>
@@ -15326,6 +15368,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -15350,7 +15400,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -15358,7 +15408,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -15367,14 +15417,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -15463,7 +15505,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Xenos, Gretchin, [Clan]; Bulky (2), Downtrodden, Expendable (2), Implacable Advance, Firing Protocols (2), Support Unit (1); Cavalry (Skirmish)</string>
+					<string>Xenos, [Orks]; Bulky (2), Downtrodden, Expendable (2), Implacable Advance, Firing Protocols (2), Support Unit (1); Cavalry (Skirmish)</string>
 					<key>Stats</key>
 					<string>M10•WS2•BS3•S3•T5•W2•I2•A1•LD5•CL6•WP4•IN5•SAV3+•INV-</string>
 				</dict>
@@ -15492,6 +15534,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -15516,7 +15566,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -15524,7 +15574,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -15533,14 +15583,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -15770,6 +15812,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -15794,7 +15844,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -15802,7 +15852,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -15811,14 +15861,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16010,6 +16052,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -16034,7 +16084,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16042,7 +16092,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16051,14 +16101,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16226,6 +16268,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -16250,7 +16300,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16258,7 +16308,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16267,14 +16317,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16511,6 +16553,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -16535,7 +16585,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16543,7 +16593,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16552,14 +16602,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16714,6 +16756,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -16738,7 +16788,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16746,7 +16796,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16755,14 +16805,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16931,6 +16973,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -16955,7 +17005,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16963,7 +17013,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -16972,14 +17022,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17176,6 +17218,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -17200,7 +17250,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17208,7 +17258,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17217,14 +17267,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17393,6 +17435,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -17417,7 +17467,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17425,7 +17475,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17434,14 +17484,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17541,6 +17583,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -17565,7 +17615,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17573,7 +17623,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17582,14 +17632,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17689,6 +17731,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -17713,7 +17763,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17721,7 +17771,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17730,14 +17780,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17944,6 +17986,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -17968,7 +18018,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17976,7 +18026,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -17985,14 +18035,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18174,6 +18216,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -18198,7 +18248,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18206,7 +18256,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18215,14 +18265,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18453,6 +18495,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -18477,7 +18527,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18485,7 +18535,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18494,14 +18544,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18679,6 +18721,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -18703,7 +18753,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18711,7 +18761,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18720,14 +18770,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18918,6 +18960,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -18942,7 +18992,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18950,7 +19000,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -18959,14 +19009,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19099,6 +19141,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -19123,7 +19173,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19131,7 +19181,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19140,14 +19190,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19280,6 +19322,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -19304,7 +19354,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19312,7 +19362,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19321,14 +19371,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -19479,6 +19521,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -19503,7 +19553,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -19511,7 +19561,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -19520,14 +19570,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -19678,6 +19720,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -19702,7 +19752,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -19710,7 +19760,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -19719,14 +19769,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20091,7 +20133,7 @@
 					<key>Special Rules</key>
 					<string>Xenos, [Orks], Light Battle; Effigy (12), Repair Crew (D3); Vehicle (Titan, Transport)</string>
 					<key>Stats</key>
-					<string>M15•BS2</string>
+					<string>M15•BS3</string>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -20114,6 +20156,14 @@
 											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
+											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
 											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
@@ -20139,7 +20189,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20147,7 +20197,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20156,14 +20206,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20317,6 +20359,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -20341,7 +20391,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20349,7 +20399,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20358,14 +20408,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20504,17 +20546,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic Items</key>
-					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>5</real>
-							<key>Name</key>
-							<string>Ork Pintle Weapons</string>
-						</dict>
-					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -20552,6 +20583,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -20576,7 +20615,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20584,7 +20623,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20593,14 +20632,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20739,17 +20770,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic Items</key>
-					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>5</real>
-							<key>Name</key>
-							<string>Ork Pintle Weapons</string>
-						</dict>
-					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -20787,6 +20807,14 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
+											<string>Freebooters</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
 											<string>Bad Moons</string>
 											<key>Points</key>
 											<real>0</real>
@@ -20811,7 +20839,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Evil Suns</string>
+											<string>Evil Sunz</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20819,7 +20847,7 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Name</key>
-											<string>Bad Moons</string>
+											<string>Goffs</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -20828,14 +20856,6 @@
 											<integer>0</integer>
 											<key>Name</key>
 											<string>Snakebites</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Freebooters</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -21003,7 +21023,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Xenos, [Orks]; Explodes (5+); Vehicle (Super-heavy, Rapid)</string>
+					<string>Xenos, [Orks]; Explodes (5+); Vehicle (Transport, Super-heavy)</string>
 					<key>Stats</key>
 					<string>M9•BS2•AF14•AS13•AR11•HP12•TC30</string>
 				</dict>
@@ -21108,6 +21128,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -21132,7 +21160,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21140,7 +21168,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21149,14 +21177,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21310,6 +21330,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -21334,7 +21362,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21342,7 +21370,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21351,14 +21379,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21512,6 +21532,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -21536,7 +21564,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21544,7 +21572,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21553,14 +21581,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21733,6 +21753,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -21757,7 +21785,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21765,7 +21793,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21774,14 +21802,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21954,6 +21974,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -21978,7 +22006,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21986,7 +22014,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -21995,14 +22023,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22175,6 +22195,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -22199,7 +22227,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22207,7 +22235,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22216,14 +22244,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22358,6 +22378,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -22382,7 +22410,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22390,7 +22418,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22399,14 +22427,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22630,6 +22650,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -22654,7 +22682,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22662,7 +22690,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22671,14 +22699,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22859,6 +22879,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -22883,7 +22911,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22891,7 +22919,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -22900,14 +22928,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23042,6 +23062,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -23066,7 +23094,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23074,7 +23102,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23083,14 +23111,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23225,6 +23245,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -23249,7 +23277,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23257,7 +23285,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23266,14 +23294,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23459,6 +23479,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -23483,7 +23511,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23491,7 +23519,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23500,14 +23528,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23693,6 +23713,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -23717,7 +23745,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23725,7 +23753,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23734,14 +23762,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23896,6 +23916,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -23920,7 +23948,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23928,7 +23956,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -23937,14 +23965,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24127,6 +24147,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -24151,7 +24179,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24159,7 +24187,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24168,14 +24196,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24330,6 +24350,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -24354,7 +24382,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24362,7 +24390,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24371,14 +24399,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24533,6 +24553,14 @@
 													<key>Maximum</key>
 													<real>1</real>
 													<key>Name</key>
+													<string>Freebooters</string>
+													<key>Points</key>
+													<real>0</real>
+												</dict>
+												<dict>
+													<key>Count</key>
+													<integer>0</integer>
+													<key>Name</key>
 													<string>Bad Moons</string>
 													<key>Points</key>
 													<real>0</real>
@@ -24557,7 +24585,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Evil Suns</string>
+													<string>Evil Sunz</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24565,7 +24593,7 @@
 													<key>Count</key>
 													<integer>0</integer>
 													<key>Name</key>
-													<string>Bad Moons</string>
+													<string>Goffs</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24574,14 +24602,6 @@
 													<integer>0</integer>
 													<key>Name</key>
 													<string>Snakebites</string>
-													<key>Points</key>
-													<real>0</real>
-												</dict>
-												<dict>
-													<key>Count</key>
-													<integer>0</integer>
-													<key>Name</key>
-													<string>Freebooters</string>
 													<key>Points</key>
 													<real>0</real>
 												</dict>
@@ -24817,6 +24837,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261204</integer>
+	<integer>20261209</integer>
 </dict>
 </plist>
