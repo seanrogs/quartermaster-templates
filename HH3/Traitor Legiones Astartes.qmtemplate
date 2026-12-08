@@ -1626,6 +1626,20 @@
 					<key>Category</key>
 					<string>Prime Advantage</string>
 					<key>Name</key>
+					<string>Prime Advantage: Butcher-Surgeon</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>World Eaters, Apothecary</string>
+					</array>
+					<key>Special Rules</key>
+					<string>Ravening Madmen, Exhortation of Butchery</string>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Prime Advantage</string>
+					<key>Name</key>
 					<string>Prime Advantage: Telekine Shift</string>
 					<key>Points</key>
 					<real>0</real>
@@ -57146,7 +57160,7 @@
 							<key>Size</key>
 							<integer>10</integer>
 							<key>Special Rules</key>
-							<string>[Allegiance], Iron Warriors; Expendable (1), Implacable Advance, Inductii; Infantry</string>
+							<string>[Allegiance], Iron Warriors; Line (1), Expendable (1), Implacable Advance, Inductii; Infantry</string>
 							<key>Stats</key>
 							<string>M7•WS4•BS4•S4•T4•W1•I4•A1•LD7•CL8•WP6•IN5•SAV3+•INV-</string>
 						</dict>
@@ -57452,6 +57466,29 @@
 										<array>
 											<string>pistol</string>
 										</array>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>0</integer>
+										<key>Magic Items</key>
+										<array>
+											<dict>
+												<key>Items</key>
+												<array/>
+												<key>Limit</key>
+												<real>1</real>
+												<key>Name</key>
+												<string>Legion Pistols</string>
+											</dict>
+										</array>
+										<key>Maximum</key>
+										<real>-0.25</real>
+										<key>Name</key>
+										<string>Legion Pistols</string>
+										<key>Points</key>
+										<real>0</real>
 									</dict>
 								</array>
 								<array>
@@ -57968,7 +58005,7 @@
 										<key>Count</key>
 										<integer>0</integer>
 										<key>Maximum</key>
-										<real>-0.2</real>
+										<real>-0.25</real>
 										<key>Name</key>
 										<string>heavy chainsword</string>
 										<key>Points</key>
@@ -58263,17 +58300,6 @@
 										<real>10</real>
 									</dict>
 								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>2</real>
-									<key>Name</key>
-									<string>Legion Special Weapons</string>
-								</dict>
 							</array>
 							<key>Maximum Size</key>
 							<integer>20</integer>
