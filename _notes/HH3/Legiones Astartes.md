@@ -27,6 +27,7 @@ These are deliberate. A later review shouldn't "fix" them.
 - **Not given alternates:** leader models that come in multiples, such as each Rapier's Legionary and Carrier and the Traitor Procurators. A Command alternate would replace every model in the group.
 - **Paragon of Battle:** left as is. The item can't reach Terminator-armour profiles or one officer in a multi-model command unit without app changes.
 - **No Prime Advantage option** on Inductii (their rule bars it), the Ruinstorm Daemon Brutes, or Special Assignment copies (which get a default Special Assignment upgrade). Unique units get only Logistical Benefit.
+- **Fixed melee lists that look like the Sergeant list:** the Veteran Breacher Squad's bolter swap (Legacies p65), the Death’s Champion and the Atramentar Trucidor have their own lists in the books, not the Sergeant Melee Weapons list.
 - **Options from supplements** aren't bugs. The Liber Astartes review found many HH2-era extras on Legion units (Deathsworn, Varagyr, Ebon Keshig, Gorgon, Firedrakes and others); they were kept.
 - **Veteran Breacher Squad** is 22 per model with sergeants at +37 (125 for 5), from Zone Mortalis p48. Legacies v1.1 has 20 and +35, but the Journal is newer and makes the squad Core.
 - **Primary Detachments:**
@@ -244,6 +245,20 @@ These are deliberate. A later review shouldn't "fix" them.
 - **L:** "Order Preceptor Master Sergeant" in both Cenobium units.
 - **B:** "Prime Advantage: Petty Warlord" spelling (28 places).
 - **T:** the Khenetai Blademaster Master Sergeant takes one Legion Pistols item, as the Blademaster does, in place of a fixed pistol list.
+
+### 2026-12-10 · Sergeant Melee Weapons allowances
+
+Sergeants that the books give "one item from the Legion Sergeant Melee Weapons list" now take the allowance in place of a copied list, so Legion substitutions follow the list. Each change covers the Sergeant, its Master Sergeant and its Combat Veteran.
+
+- **T:**
+  - Outrider Sergeant: Sergeant Melee Weapons, 1 (Liber Astartes).
+  - Recon Sergeant: Sergeant Melee Weapons, 2, and Legion Pistols, 1, as in L, B and S.
+  - Scout Sergeant loses the allowance; its bolter swap gains power weapon +10 and power fist +15 (Legacies), as in L, B and S.
+  - 7 Legion items in the list move from category "Legion Sergeant Melee Wargear" to "…Weapons", so they clear and summarise with the rest of the list. Same in **B** and **S**.
+- **L:**
+  - Arch-Erelim: Sergeant Melee Weapons, 1, replaces one volkite serpenta (Legacies, Additional Blood Angels Unit Options).
+  - Nemesis Destroyer Sergeant: Sergeant Melee Weapons, 1 (Legacies).
+  - Advocate Master Sergeant: Sergeant Melee Weapons, 1, as the Advocate has.
 
 ## Checked and correct
 
