@@ -1,0 +1,25 @@
+---
+title: "[Horus Heresy](HH.html#HH3): Huge bug fix overhaul!"
+---
+- Legiones Astartes
+  - [Loyalist Legiones Astartes](HH.html#HH3-Loyalist_Legiones_Astartes)
+  - [Traitor Legiones Astartes](HH.html#HH3-Traitor_Legiones_Astartes)
+  - [Blackshields](HH.html#HH3-Blackshields)
+  - [Shattered Legions](HH.html#HH3-Shattered_Legions)
+- Forces of the Mechanicum
+  - [Mechanicum Taghmata](HH.html#HH3-Mechanicum_Taghmata)
+  - [Skitarii Conclaves](HH.html#HH3-Skitarii_Conclaves)
+- Forces of the Emperor
+  - [Solar Auxilia](HH.html#HH3-Solar_Auxilia)
+  - [Legio Custodes](HH.html#HH3-Legio_Custodes)
+  - [Anathema Psykana](HH.html#HH3-Anathema_Psykana)
+  - [Divisio Assassinorum](HH.html#HH3-Divisio_Assassinorum)
+- Knights and Titans
+  - [Questoris Familia](HH.html#HH3-Questoris_Familia)
+  - [Legio Titanicus](HH.html#HH3-Legio_Titanicus)
+- Forces of the Warmaster
+  - [Daemons](HH.html#HH3-Daemons)
+  - [Cults Abominatio](HH.html#HH3-Cults_Abominatio)
+- Militia and Fortifications
+  - [Imperialis Militia](HH.html#HH3-Imperialis_Militia)
+  - [Battlefield Fortifications](HH.html#HH3-Battlefield_Fortifications)
