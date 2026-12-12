@@ -41,7 +41,7 @@ Three files change for every release: `catalogue.json` (what the app downloads),
 
 ### IDs
 
-`<System>-<name>`: spaces become `_`, and `’`, `&` and `'` are dropped. A double space left by a dropped `&` becomes one `_`. Examples: `TOW-Orions_Wild_Hunt`, `TOW-Warriors_of_Wind_Field`, `TOW-City-state_of_Nuln`. The same ID is used in catalogue.json, as the HTML `<li id>`, and as the post's link anchor, so these must match.
+`<System>-<name>`: spaces become `_`, and `’`, `'`, `&` and `!` are dropped. A double space left by a dropped `&` becomes one `_`. Examples: `TOW-Nomadic_Waaagh`, `TOW-Orions_Wild_Hunt`, `TOW-Warriors_of_Wind_Field`, `TOW-City-state_of_Nuln`. The same ID is used in catalogue.json, as the HTML `<li id>`, and as the post's link anchor, so these must match.
 
 ## 3. HTML index page
 
