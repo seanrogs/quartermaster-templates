@@ -1,0 +1,11 @@
+---
+title: "[Warhammer 40,000 3rd Edition](WH40K.html#WH40K3)"
+---
+- All Codex, Campaign Supplement, and Chapter Approved armies:
+  - [Space Marines](WH40K.html#WH40K3-Space_Marines) with all Index Astartes, [Blood Angels](WH40K.html#WH40K3-Blood_Angels), [Dark Angels](WH40K.html#WH40K3-Dark_Angels), [Space Wolves](WH40K.html#WH40K3-Space_Wolves), [Space Wolves 13th Company](WH40K.html#WH40K3-Space_Wolves_13th_Company), [Black Templars](WH40K.html#WH40K3-Black_Templars), [Salamanders](WH40K.html#WH40K3-Salamanders)
+  - [Imperial Guard](WH40K.html#WH40K3-Imperial_Guard) with all Regiments, [Deathworld Veterans](WH40K.html#WH40K3-Deathworld_Veterans), [Armoured Company](WH40K.html#WH40K3-Armoured_Company)
+  - [Daemonhunters](WH40K.html#WH40K3-Daemonhunters), [Witch Hunters](WH40K.html#WH40K3-Witch_Hunters), [Assassins](WH40K.html#WH40K3-Assassins)
+  - [Chaos Space Marines](WH40K.html#WH40K3-Chaos_Space_Marines), [The Lost and the Damned](WH40K.html#WH40K3-The_Lost_and_the_Damned), [Adversaries of the Daemonhunter](WH40K.html#WH40K3-Adversaries_of_the_Daemonhunter), [Adversaries of the Witch Hunter](WH40K.html#WH40K3-Adversaries_of_the_Witch_Hunter)
+  - [Eldar](WH40K.html#WH40K3-Eldar), Craftworld Eldar ([Alaitoc Ranger Force](WH40K.html#WH40K3-Alaitoc_Ranger_Force), [Biel-Tan Swordwind](WH40K.html#WH40K3-Biel-Tan_Swordwind), [Iyanden Ghost Warriors](WH40K.html#WH40K3-Iyanden_Ghost_Warriors), [Saim-Hann Wild Rider Host](WH40K.html#WH40K3-Saim-Hann_Wild_Rider_Host), [Ulthwé the Damned](WH40K.html#WH40K3-Ulthwe_the_Damned), [Ulthwé Strike Force](WH40K.html#WH40K3-Ulthwe_Strike_Force)), [Dark Eldar](WH40K.html#WH40K3-Dark_Eldar)
+  - [Orks](WH40K.html#WH40K3-Orks), [Speed Freeks](WH40K.html#WH40K3-Speed_Freeks), [Feral Orks](WH40K.html#WH40K3-Feral_Orks)
+  - [Tyranids](WH40K.html#WH40K3-Tyranids), [Necrons](WH40K.html#WH40K3-Necrons), [Tau](WH40K.html#WH40K3-Tau), [Kroot Mercenaries](WH40K.html#WH40K3-Kroot_Mercenaries)
