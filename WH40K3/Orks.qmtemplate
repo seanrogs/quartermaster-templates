@@ -5134,6 +5134,10 @@
 					<string>Stormboyz</string>
 					<key>Points</key>
 					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Bad Moons, 0-1 for Blood Axes, 0-1 for Snakebites</string>
+					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
@@ -5344,6 +5348,10 @@
 					<string>Kommandos</string>
 					<key>Points</key>
 					<real>10</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Death Skulls, 0-1 for Goffs, 0-1 for Evil Sunz</string>
+					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
@@ -5795,6 +5803,10 @@
 					<string>Skarboyz</string>
 					<key>Points</key>
 					<real>11</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Bad Moons, 0-1 for Death Skulls, 0-1 for Evil Sunz</string>
+					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Stats</key>
@@ -6010,12 +6022,236 @@
 					<string>Flash Gitz</string>
 					<key>Points</key>
 					<real>9</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>no Death Skulls</string>
+						<string>no Snakebites</string>
+					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Stats</key>
 					<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
 					<key>Upper Limit</key>
 					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>40</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Nob</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>mega armour</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>mega armour</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>11</real>
+								<key>Stats</key>
+								<string>WS4•BS2•S4•T4•W2•I3•A3•Ld7•Sv6+</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>shootas</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Name</key>
+											<string>Shootier</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Name</key>
+											<string>Blasta</string>
+											<key>Points</key>
+											<real>3</real>
+										</dict>
+										<dict>
+											<key>Name</key>
+											<string>More Dakka</string>
+											<key>Points</key>
+											<real>4</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>4</real>
+								<key>Name</key>
+								<string>big shoota</string>
+								<key>Points</key>
+								<real>8</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>rokkit launcha</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>burna</string>
+								<key>Points</key>
+								<real>6</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>20</integer>
+					<key>Minimum Size</key>
+					<integer>5</integer>
+					<key>Name</key>
+					<string>Bad Moons Flash Gitz</string>
+					<key>Points</key>
+					<real>9</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Bad Moons</string>
+					</array>
+					<key>Size</key>
+					<integer>5</integer>
+					<key>Stats</key>
+					<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
 				</dict>
 				<dict>
 					<key>Attached Units</key>
@@ -7284,6 +7520,10 @@
 					<string>Slugga Boyz</string>
 					<key>Points</key>
 					<real>9</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Bad Moons</string>
+					</array>
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Stats</key>
@@ -9574,6 +9814,10 @@
 					<string>Gretchin</string>
 					<key>Points</key>
 					<real>3</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Evil Sunz</string>
+					</array>
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
@@ -9714,6 +9958,132 @@
 								<real>11</real>
 								<key>Stats</key>
 								<string>WS4•BS2•S4•T4•W2•I3•A3•Ld7•Sv6+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>22</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Mad Dok</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘urty syringe</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>3</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>3</real>
+											<key>Name</key>
+											<string>grot orderly</string>
+											<key>Points</key>
+											<real>6</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Stats</key>
+								<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
 							</dict>
 							<dict>
 								<key>Additional</key>
@@ -11567,6 +11937,674 @@
 											<key>Count</key>
 											<integer>0</integer>
 											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>mega armour</string>
+											</array>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>mega armour</string>
+											</array>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>11</real>
+								<key>Stats</key>
+								<string>WS4•BS2•S4•T4•W2•I3•A3•Ld7•Sv6+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>22</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Mad Dok</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘urty syringe</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>3</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>3</real>
+											<key>Name</key>
+											<string>grot orderly</string>
+											<key>Points</key>
+											<real>6</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Blood Axes</string>
+								</array>
+								<key>Stats</key>
+								<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>22</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Mekboy</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>burna</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kustom force field</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kustom mega-blasta</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>3</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>3</real>
+											<key>Name</key>
+											<string>grot oiler</string>
+											<key>Points</key>
+											<real>6</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bad Moons / Blood Axes / Deathskulls</string>
+								</array>
+								<key>Stats</key>
+								<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>40</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Mekboy</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>burna</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kustom force field</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kustom mega-blasta</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>kustom force field</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Evil Sunz</string>
+								</array>
+								<key>Stats</key>
+								<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>sluggas</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>choppas</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>frag stikkbombz</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>krak stikkbombz</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>3</real>
+								<key>Name</key>
+								<string>big shoota</string>
+								<key>Points</key>
+								<real>8</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>rokkit launcha</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>burna</string>
+								<key>Points</key>
+								<real>6</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>tankbusta bombz</string>
+								<key>Points</key>
+								<real>2</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>30</integer>
+					<key>Minimum Size</key>
+					<integer>10</integer>
+					<key>Name</key>
+					<string>Goffs Stikk Bommas</string>
+					<key>Points</key>
+					<real>10</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Goffs</string>
+					</array>
+					<key>Size</key>
+					<integer>10</integer>
+					<key>Stats</key>
+					<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>40</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Nob</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
 											<string>big shoota</string>
@@ -11922,6 +12960,148 @@
 								<real>22</real>
 								<key>Stats</key>
 								<string>WS4•BS2•S4•T4(5)•W2•I3•A3•Ld7•Sv6+/5+</string>
+							</dict>
+							<dict>
+								<key>Additional</key>
+								<true/>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>40</real>
+										<key>Name</key>
+										<string>Wargear</string>
+									</dict>
+								</array>
+								<key>Name</key>
+								<string>Mekboy</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>choppa</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>power klaw</string>
+											<key>Points</key>
+											<real>25</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>slugga</string>
+											<key>Points</key>
+											<real>1</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>big shoota</string>
+											<key>Points</key>
+											<real>12</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>burna</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/rokkit launcha</string>
+											<key>Points</key>
+											<real>5</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kombi weapon: shoota/skorcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kustom force field</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>kustom mega-blasta</string>
+											<key>Points</key>
+											<real>15</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>rokkit launcha</string>
+											<key>Points</key>
+											<real>8</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>shoota</string>
+											<key>Points</key>
+											<real>2</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>‘uge choppa</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>kustom force field</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>10</real>
+								<key>Stats</key>
+								<string>WS4•BS2•S3•T4•W1•I2•A2•Ld7•Sv6+</string>
 							</dict>
 						</array>
 					</array>
@@ -12359,6 +13539,10 @@
 					<string>Trukk Boyz</string>
 					<key>Points</key>
 					<real>9</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Blood Axes, 0-1 for Goffs</string>
+					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
@@ -12556,6 +13740,10 @@
 					<string>Warbuggies</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Goffs</string>
+					</array>
 					<key>Singular Name</key>
 					<string>Warbuggy</string>
 					<key>Size</key>
@@ -13184,6 +14372,11 @@
 					<string>Big Gunz</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>no Snakebites</string>
+						<string>no Evil Sunz</string>
+					</array>
 					<key>Singular Name</key>
 					<string>Big Gun</string>
 					<key>Size</key>
@@ -13886,6 +15079,10 @@
 					<string>Lootas</string>
 					<key>Points</key>
 					<real>10</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Goffs, 0-1 for Evil Sunz</string>
+					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
@@ -14027,6 +15224,10 @@
 					<string>Ork Dreadnought</string>
 					<key>Points</key>
 					<real>70</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Snakebites, 0-1 for Evil Sunz</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Stats</key>
@@ -14128,6 +15329,10 @@
 					<string>Killer Kans</string>
 					<key>Points</key>
 					<real>45</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 for Evil Sunz</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Stats</key>
@@ -14139,7 +15344,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -14191,7 +15398,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>2</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>2</real>
 								<key>Name</key>
@@ -14369,6 +15578,10 @@
 					<string>Battlewagon</string>
 					<key>Points</key>
 					<real>120</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>no Blood Axes</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -14384,7 +15597,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -14436,7 +15651,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>2</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>2</real>
 								<key>Name</key>
@@ -14611,12 +15828,12 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Bad Moons Battlewagon</string>
+					<string>Common Battlewagon</string>
 					<key>Points</key>
 					<real>120</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Bad Moons</string>
+						<string>Bad Moons / Evil Sunz</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -16693,6 +17910,10 @@
 					<string>Looted Vehicle</string>
 					<key>Points</key>
 					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>no Goffs</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Upper Limit</key>
@@ -18788,6 +20009,10 @@
 			<key>Variants</key>
 			<array>
 				<dict>
+					<key>Name</key>
+					<string>Freebooters</string>
+				</dict>
+				<dict>
 					<key>Base</key>
 					<string>#141414</string>
 					<key>Name</key>
@@ -18839,6 +20064,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261206</integer>
+	<integer>20261212</integer>
 </dict>
 </plist>
