@@ -565,9 +565,13 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>spear</string>
+								<string>cavalry spear</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -592,6 +596,10 @@
 								<string>lance</string>
 								<key>Points</key>
 								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1064,7 +1072,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1905,10 +1913,6 @@
 								<string>Level 3 Wizard</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Loremaster</string>
-								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2749,7 +2753,7 @@
 								<key>Name</key>
 								<string>Level 2 Wizard</string>
 								<key>Points</key>
-								<real>35</real>
+								<real>30</real>
 							</dict>
 						</array>
 						<array>
@@ -2877,7 +2881,7 @@
 					<key>Name</key>
 					<string>Dragon Mage</string>
 					<key>Points</key>
-					<real>350</real>
+					<real>275</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3204,9 +3208,13 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>spear</string>
+								<string>cavalry spear</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3231,6 +3239,10 @@
 								<string>lance</string>
 								<key>Points</key>
 								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3711,7 +3723,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -4412,10 +4424,6 @@
 								<string>Level 1 Wizard</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Loremaster</string>
-								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5738,6 +5746,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5918,6 +5928,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -6081,6 +6093,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -6156,10 +6170,6 @@
 						</array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
@@ -6272,6 +6282,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -6653,7 +6665,7 @@
 										<key>Limit</key>
 										<real>50</real>
 										<key>Name</key>
-										<string>Magic Weapon</string>
+										<string>Magic Items</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -6723,7 +6735,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1 per army</string>
 								</array>
 							</dict>
 						</array>
@@ -6735,7 +6747,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1 per army</string>
 								</array>
 							</dict>
 						</array>
@@ -6917,10 +6929,6 @@
 								<string>Veteran</string>
 								<key>Points</key>
 								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
 							</dict>
 						</array>
 					</array>
@@ -8043,7 +8051,7 @@
 										<key>Limit</key>
 										<real>50</real>
 										<key>Name</key>
-										<string>Magic Weapon</string>
+										<string>Magic Items</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -8106,7 +8114,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1 per army</string>
 								</array>
 							</dict>
 						</array>
@@ -8118,7 +8126,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1 per army</string>
 								</array>
 							</dict>
 						</array>
@@ -8899,6 +8907,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261213</integer>
 </dict>
 </plist>
