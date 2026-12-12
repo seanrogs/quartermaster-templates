@@ -1,6 +1,703 @@
 {
     "gameSystems": [
         {
+            "id": "HH3",
+            "gameSystemVersion": 20261202,
+            "name": "Horus Heresy 3rd Edition",
+            "notes": "Overhauled with bug fixes",
+            "templateGroups": [
+                {
+                    "name": "Legiones Astartes",
+                    "factionTemplates": [
+                        {
+                            "id": "HH3-Loyalist_Legiones_Astartes",
+                            "version": 20261210,
+                            "name": "Loyalist Legiones Astartes"
+                        },
+                        {
+                            "id": "HH3-Traitor_Legiones_Astartes",
+                            "version": 20261210,
+                            "name": "Traitor Legiones Astartes"
+                        },
+                        {
+                            "id": "HH3-Blackshields",
+                            "version": 20261210,
+                            "name": "Blackshields"
+                        },
+                        {
+                            "id": "HH3-Shattered_Legions",
+                            "version": 20261210,
+                            "name": "Shattered Legions"
+                        }
+                    ]
+                },
+                {
+                    "name": "Forces of the Mechanicum",
+                    "factionTemplates": [
+                        {
+                            "id": "HH3-Mechanicum_Taghmata",
+                            "version": 20261209,
+                            "name": "Mechanicum Taghmata"
+                        },
+                        {
+                            "id": "HH3-Skitarii_Conclaves",
+                            "version": 20261209,
+                            "name": "Skitarii Conclaves"
+                        }
+                    ]
+                },
+                {
+                    "name": "Forces of the Emperor",
+                    "factionTemplates": [
+                        {
+                            "id": "HH3-Solar_Auxilia",
+                            "version": 20261209,
+                            "name": "Solar Auxilia"
+                        },
+                        {
+                            "id": "HH3-Legio_Custodes",
+                            "version": 20261209,
+                            "name": "Legio Custodes"
+                        },
+                        {
+                            "id": "HH3-Anathema_Psykana",
+                            "version": 20261209,
+                            "name": "Anathema Psykana"
+                        },
+                        {
+                            "id": "HH3-Divisio_Assassinorum",
+                            "version": 20261209,
+                            "name": "Divisio Assassinorum"
+                        }
+                    ]
+                },
+                {
+                    "name": "Knights and Titans",
+                    "factionTemplates": [
+                        {
+                            "id": "HH3-Questoris_Familia",
+                            "version": 20261209,
+                            "name": "Questoris Familia"
+                        },
+                        {
+                            "id": "HH3-Legio_Titanicus",
+                            "version": 20261209,
+                            "name": "Legio Titanicus"
+                        }
+                    ]
+                },
+                {
+                    "name": "Forces of the Warmaster",
+                    "factionTemplates": [
+                        {
+                            "id": "HH3-Daemons",
+                            "version": 20261209,
+                            "name": "Daemons"
+                        },
+                        {
+                            "id": "HH3-Cults_Abominatio",
+                            "version": 20261209,
+                            "name": "Cults Abominatio"
+                        }
+                    ]
+                },
+                {
+                    "name": "Militia and Fortifications",
+                    "factionTemplates": [
+                        {
+                            "id": "HH3-Imperialis_Militia",
+                            "version": 20261209,
+                            "name": "Imperialis Militia"
+                        },
+                        {
+                            "id": "HH3-Battlefield_Fortifications",
+                            "version": 20261209,
+                            "name": "Battlefield Fortifications"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "WH40K3",
+            "gameSystemVersion": 20250228,
+            "name": "Warhammer 40,000 3rd Edition",
+            "templateGroups": [
+                {
+                    "name": "Space Marines",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Space_Marines",
+                            "version": 20261206,
+                            "name": "Space Marines",
+                            "notes": "White Scars, Imperial Fists, Iron Hands, Ultramarines, Raven Guard, Crimson Fists, Relictors, Cursed Founding"
+                        },
+                        {
+                            "id": "WH40K3-Blood_Angels",
+                            "version": 20261206,
+                            "name": "Blood Angels",
+                            "notes": "Flesh Tearers, Death Company Army"
+                        },
+                        {
+                            "id": "WH40K3-Dark_Angels",
+                            "version": 20261206,
+                            "name": "Dark Angels",
+                            "notes": "Deathwing, Ravenwing"
+                        },
+                        {
+                            "id": "WH40K3-Space_Wolves",
+                            "version": 20261206,
+                            "name": "Space Wolves"
+                        },
+                        {
+                            "id": "WH40K3-Space_Wolves_13th_Company",
+                            "version": 20261206,
+                            "name": "Space Wolves 13th Company"
+                        },
+                        {
+                            "id": "WH40K3-Black_Templars",
+                            "version": 20261206,
+                            "name": "Black Templars"
+                        },
+                        {
+                            "id": "WH40K3-Salamanders",
+                            "version": 20261206,
+                            "name": "Salamanders"
+                        }
+                    ]
+                },
+                {
+                    "name": "Imperial Guard",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Imperial_Guard",
+                            "version": 20261206,
+                            "name": "Imperial Guard",
+                            "notes": "Cadian Shock Troops, Armageddon Steel Legion, Regimental Doctrines and Famous Regiments"
+                        },
+                        {
+                            "id": "WH40K3-Deathworld_Veterans",
+                            "version": 20261206,
+                            "name": "Deathworld Veterans"
+                        },
+                        {
+                            "id": "WH40K3-Armoured_Company",
+                            "version": 20261206,
+                            "name": "Armoured Company"
+                        }
+                    ]
+                },
+                {
+                    "name": "Inquisition",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Daemonhunters",
+                            "version": 20261206,
+                            "name": "Daemonhunters",
+                            "notes": "Grey Knights"
+                        },
+                        {
+                            "id": "WH40K3-Witch_Hunters",
+                            "version": 20261206,
+                            "name": "Witch Hunters",
+                            "notes": "Sisters of Battle"
+                        },
+                        {
+                            "id": "WH40K3-Assassins",
+                            "version": 20261206,
+                            "name": "Assassins"
+                        }
+                    ]
+                },
+                {
+                    "name": "Chaos",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Chaos_Space_Marines",
+                            "version": 20261206,
+                            "name": "Chaos Space Marines",
+                            "notes": "Emperor's Children, Iron Warriors, Night Lords, World Eaters, Death Guard, Thousand Sons, Black Legion, Word Bearers, Alpha Legion"
+                        },
+                        {
+                            "id": "WH40K3-The_Lost_and_the_Damned",
+                            "version": 20261206,
+                            "name": "The Lost and the Damned"
+                        },
+                        {
+                            "id": "WH40K3-Adversaries_of_the_Daemonhunter",
+                            "version": 20261206,
+                            "name": "Adversaries of the Daemonhunter"
+                        },
+                        {
+                            "id": "WH40K3-Adversaries_of_the_Witch_Hunter",
+                            "version": 20261206,
+                            "name": "Adversaries of the Witch Hunter"
+                        }
+                    ]
+                },
+                {
+                    "name": "Eldar",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Eldar",
+                            "version": 20261206,
+                            "name": "Eldar"
+                        },
+                        {
+                            "id": "WH40K3-Alaitoc_Ranger_Force",
+                            "version": 20261206,
+                            "name": "Alaitoc Ranger Force"
+                        },
+                        {
+                            "id": "WH40K3-Biel-Tan_Swordwind",
+                            "version": 20261206,
+                            "name": "Biel-Tan Swordwind"
+                        },
+                        {
+                            "id": "WH40K3-Iyanden_Ghost_Warriors",
+                            "version": 20261206,
+                            "name": "Iyanden Ghost Warriors"
+                        },
+                        {
+                            "id": "WH40K3-Saim-Hann_Wild_Rider_Host",
+                            "version": 20261206,
+                            "name": "Saim-Hann Wild Rider Host"
+                        },
+                        {
+                            "id": "WH40K3-Ulthwe_the_Damned",
+                            "version": 20261206,
+                            "name": "Ulthwé the Damned"
+                        },
+                        {
+                            "id": "WH40K3-Ulthwe_Strike_Force",
+                            "version": 20261201,
+                            "name": "Ulthwé Strike Force"
+                        }
+                    ]
+                },
+                {
+                    "name": "Dark Eldar",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Dark_Eldar",
+                            "version": 20261206,
+                            "name": "Dark Eldar",
+                            "notes": "Wych Cult"
+                        }
+                    ]
+                },
+                {
+                    "name": "Orks",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Orks",
+                            "version": 20261212,
+                            "name": "Orks",
+                            "notes": "Ork Clanz"
+                        },
+                        {
+                            "id": "WH40K3-Speed_Freeks",
+                            "version": 20261206,
+                            "name": "Speed Freeks"
+                        },
+                        {
+                            "id": "WH40K3-Feral_Orks",
+                            "version": 20261206,
+                            "name": "Feral Orks"
+                        }
+                    ]
+                },
+                {
+                    "name": "Tyranids",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Tyranids",
+                            "version": 20261206,
+                            "name": "Tyranids",
+                            "notes": "Seeding Swarm"
+                        }
+                    ]
+                },
+                {
+                    "name": "Necrons",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Necrons",
+                            "version": 20261206,
+                            "name": "Necrons"
+                        }
+                    ]
+                },
+                {
+                    "name": "Tau Empire",
+                    "factionTemplates": [
+                        {
+                            "id": "WH40K3-Tau",
+                            "version": 20261206,
+                            "name": "Tau",
+                            "notes": "Farsight Enclaves"
+                        },
+                        {
+                            "id": "WH40K3-Kroot_Mercenaries",
+                            "version": 20261206,
+                            "name": "Kroot Mercenaries"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Titanicus",
+            "gameSystemVersion": 20261203,
+            "name": "Titanicus",
+            "notes": "Updated for Quartermaster 6.7 Traits",
+            "templateGroups": [
+                {
+                    "name": "All factions",
+                    "factionTemplates": [
+                        {
+                            "id": "Titanicus-Adeptus_Titanicus",
+                            "version": 20261203,
+                            "name": "Adeptus Titanicus"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "TOW",
+            "gameSystemVersion": 20261130,
+            "name": "Warhammer: The Old World",
+            "notes": "Updates for Quartermaster 6.7",
+            "templateGroups": [
+                {
+                    "name": "Tomb Kings of Khemri",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Tomb_Kings_of_Khemri",
+                            "version": 20261130,
+                            "name": "Tomb Kings of Khemri Grand Army",
+                            "filename": "Tomb Kings of Khemri"
+                        },
+                        {
+                            "id": "TOW-Mortuary_Cult",
+                            "version": 20261130,
+                            "name": "Mortuary Cult"
+                        },
+                        {
+                            "id": "TOW-Nehekharan_Royal_Host",
+                            "version": 20261130,
+                            "name": "Nehekharan Royal Host"
+                        },
+                        {
+                            "id": "TOW-Barrow_Kingdoms",
+                            "version": 20261130,
+                            "name": "Barrow Kingdoms"
+                        }
+                    ]
+                },
+                {
+                    "name": "Wood Elf Realms",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Wood_Elf_Realms",
+                            "version": 20261130,
+                            "name": "Wood Elf Realms Grand Army",
+                            "filename": "Wood Elf Realms"
+                        },
+                        {
+                            "id": "TOW-Host_of_Talsyn",
+                            "version": 20261130,
+                            "name": "Host of Talsyn"
+                        },
+                        {
+                            "id": "TOW-Orions_Wild_Hunt",
+                            "version": 20261130,
+                            "name": "Orion’s Wild Hunt"
+                        },
+                        {
+                            "id": "TOW-Spirits_of_the_Forest",
+                            "version": 20261130,
+                            "name": "Spirits of the Forest"
+                        }
+                    ]
+                },
+                {
+                    "name": "Hordes of Chaos",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Hordes_of_Chaos",
+                            "version": 20261130,
+                            "name": "Hordes of Chaos"
+                        }
+                    ]
+                },
+                {
+                    "name": "Beastmen Brayherds",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Beastmen_Brayherds",
+                            "version": 20261130,
+                            "name": "Beastmen Brayherds Grand Army",
+                            "filename": "Beastmen Brayherds"
+                        },
+                        {
+                            "id": "TOW-Minotaur_Blood_Herd",
+                            "version": 20261130,
+                            "name": "Minotaur Blood Herd"
+                        },
+                        {
+                            "id": "TOW-Wild_Herd",
+                            "version": 20261130,
+                            "name": "Wild Herd"
+                        }
+                    ]
+                },
+                {
+                    "name": "Warriors of Chaos",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Warriors_of_Chaos",
+                            "version": 20261130,
+                            "name": "Warriors of Chaos Grand Army",
+                            "filename": "Warriors of Chaos"
+                        },
+                        {
+                            "id": "TOW-Heralds_of_Darkness",
+                            "version": 20261130,
+                            "name": "Heralds of Darkness"
+                        },
+                        {
+                            "id": "TOW-Wolves_of_the_Sea",
+                            "version": 20261130,
+                            "name": "Wolves of the Sea"
+                        }
+                    ]
+                },
+                {
+                    "name": "Grand Cathay",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Grand_Cathay",
+                            "version": 20261130,
+                            "name": "Grand Cathay Grand Army",
+                            "filename": "Grand Cathay"
+                        },
+                        {
+                            "id": "TOW-Jade_Fleet",
+                            "version": 20261130,
+                            "name": "Jade Fleet"
+                        },
+                        {
+                            "id": "TOW-Warriors_of_Wind_Field",
+                            "version": 20261130,
+                            "name": "Warriors of Wind & Field"
+                        }
+                    ]
+                },
+                {
+                    "name": "Renegade Crowns",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Renegade_Crowns",
+                            "version": 20261130,
+                            "name": "Renegade Crowns"
+                        }
+                    ]
+                },
+                {
+                    "name": "The Empire of Man",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-The_Empire_of_Man",
+                            "version": 20261130,
+                            "name": "The Empire of Man Grand Army",
+                            "filename": "The Empire of Man"
+                        },
+                        {
+                            "id": "TOW-City-state_of_Nuln",
+                            "version": 20261130,
+                            "name": "City-state of Nuln"
+                        },
+                        {
+                            "id": "TOW-Knightly_Order",
+                            "version": 20261130,
+                            "name": "Knightly Order"
+                        }
+                    ]
+                },
+                {
+                    "name": "Kingdom of Bretonnia",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Kingdom_of_Bretonnia",
+                            "version": 20261130,
+                            "name": "Kingdom of Bretonnia Grand Army",
+                            "filename": "Kingdom of Bretonnia"
+                        },
+                        {
+                            "id": "TOW-Bretonnian_Exiles",
+                            "version": 20261130,
+                            "name": "Bretonnian Exiles"
+                        },
+                        {
+                            "id": "TOW-Errantry_Crusade",
+                            "version": 20261130,
+                            "name": "Errantry Crusade"
+                        }
+                    ]
+                },
+                {
+                    "name": "Dwarfen Mountain Holds",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Dwarfen_Mountain_Holds",
+                            "version": 20261130,
+                            "name": "Dwarfen Mountain Holds Grand Army",
+                            "filename": "Dwarfen Mountain Holds"
+                        },
+                        {
+                            "id": "TOW-Royal_Clan",
+                            "version": 20261130,
+                            "name": "Royal Clan"
+                        },
+                        {
+                            "id": "TOW-Expeditionary_Force",
+                            "version": 20261130,
+                            "name": "Expeditionary Force"
+                        },
+                        {
+                            "id": "TOW-Slayer_Host",
+                            "version": 20261130,
+                            "name": "Slayer Host"
+                        }
+                    ]
+                },
+                {
+                    "name": "High Elf Realms",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-High_Elf_Realms",
+                            "version": 20261130,
+                            "name": "High Elf Realms Grand Army",
+                            "filename": "High Elf Realms"
+                        },
+                        {
+                            "id": "TOW-The_Chracian_Warhost",
+                            "version": 20261130,
+                            "name": "The Chracian Warhost"
+                        },
+                        {
+                            "id": "TOW-Sea_Guard_Garrison",
+                            "version": 20261130,
+                            "name": "Sea Guard Garrison"
+                        }
+                    ]
+                },
+                {
+                    "name": "Orc & Goblin Tribes",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Orc_Goblin_Tribes",
+                            "version": 20261130,
+                            "name": "Orc & Goblin Tribes Grand Army",
+                            "filename": "Orc & Goblin Tribes"
+                        },
+                        {
+                            "id": "TOW-Nomadic_Waaagh!",
+                            "version": 20261130,
+                            "name": "Nomadic Waaagh!"
+                        },
+                        {
+                            "id": "TOW-Troll_Horde",
+                            "version": 20261130,
+                            "name": "Troll Horde"
+                        }
+                    ]
+                },
+                {
+                    "name": "Legacy",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Chaos_Dwarfs",
+                            "version": 20261130,
+                            "name": "Chaos Dwarfs"
+                        },
+                        {
+                            "id": "TOW-Daemons_of_Chaos",
+                            "version": 20261130,
+                            "name": "Daemons of Chaos"
+                        },
+                        {
+                            "id": "TOW-Dark_Elves",
+                            "version": 20261130,
+                            "name": "Dark Elves"
+                        },
+                        {
+                            "id": "TOW-Ogre_Kingdoms",
+                            "version": 20261130,
+                            "name": "Ogre Kingdoms"
+                        },
+                        {
+                            "id": "TOW-Lizardmen",
+                            "version": 20261130,
+                            "name": "Lizardmen"
+                        },
+                        {
+                            "id": "TOW-Skaven",
+                            "version": 20261130,
+                            "name": "Skaven"
+                        },
+                        {
+                            "id": "TOW-Vampire_Counts",
+                            "version": 20261130,
+                            "name": "Vampire Counts"
+                        }
+                    ]
+                },
+                {
+                    "name": "Renegades",
+                    "factionTemplates": [
+                        {
+                            "id": "TOW-Chaos_Dwarfs_Renegades",
+                            "version": 20261130,
+                            "name": "Chaos Dwarfs Renegades"
+                        },
+                        {
+                            "id": "TOW-Daemons_of_Chaos_Renegades",
+                            "version": 20261130,
+                            "name": "Daemons of Chaos Renegades"
+                        },
+                        {
+                            "id": "TOW-Dark_Elves_Renegades",
+                            "version": 20261130,
+                            "name": "Dark Elves Renegades"
+                        },
+                        {
+                            "id": "TOW-Ogre_Kingdoms_Renegades",
+                            "version": 20261130,
+                            "name": "Ogre Kingdoms Renegades"
+                        },
+                        {
+                            "id": "TOW-Lizardmen_Renegades",
+                            "version": 20261130,
+                            "name": "Lizardmen Renegades"
+                        },
+                        {
+                            "id": "TOW-Skaven_Renegades",
+                            "version": 20261130,
+                            "name": "Skaven Renegades"
+                        },
+                        {
+                            "id": "TOW-Vampire_Counts_Renegades",
+                            "version": 20261130,
+                            "name": "Vampire Counts Renegades"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "id": "N26",
             "gameSystemVersion": 20261115,
             "name": "Necromunda 26",
@@ -183,473 +880,6 @@
                             "id": "N26-Unaffiliated_Most_Wanted",
                             "version": 20260828,
                             "name": "Unaffiliated Most Wanted"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "HH3",
-            "gameSystemVersion": 20260802,
-            "name": "Horus Heresy 3rd Edition",
-            "templateGroups": [
-                {
-                    "name": "Legiones Astartes",
-                    "factionTemplates": [
-                        {
-                            "id": "HH3-Loyalist_Legiones_Astartes",
-                            "version": 20261112,
-                            "name": "Loyalist Legiones Astartes"
-                        },
-                        {
-                            "id": "HH3-Traitor_Legiones_Astartes",
-                            "version": 20261112,
-                            "name": "Traitor Legiones Astartes"
-                        },
-                        {
-                            "id": "HH3-Blackshields",
-                            "version": 20261112,
-                            "name": "Blackshields"
-                        },
-                        {
-                            "id": "HH3-Shattered_Legions",
-                            "version": 20261112,
-                            "name": "Shattered Legions"
-                        }
-                    ]
-                },
-                {
-                    "name": "Forces of the Mechanicum",
-                    "factionTemplates": [
-                        {
-                            "id": "HH3-Mechanicum_Taghmata",
-                            "version": 20261013,
-                            "name": "Mechanicum Taghmata"
-                        },
-                        {
-                            "id": "HH3-Skitarii_Conclaves",
-                            "version": 20260802,
-                            "name": "Skitarii Conclaves"
-                        }
-                    ]
-                },
-                {
-                    "name": "Forces of the Emperor",
-                    "factionTemplates": [
-                        {
-                            "id": "HH3-Solar_Auxilia",
-                            "version": 20261013,
-                            "name": "Solar Auxilia"
-                        },
-                        {
-                            "id": "HH3-Legio_Custodes",
-                            "version": 20261011,
-                            "name": "Legio Custodes"
-                        },
-                        {
-                            "id": "HH3-Anathema_Psykarna",
-                            "version": 20260802,
-                            "name": "Anathema Psykarna"
-                        },
-                        {
-                            "id": "HH3-Divisio_Assassinorum",
-                            "version": 20260523,
-                            "name": "Divisio Assassinorum"
-                        }
-                    ]
-                },
-                {
-                    "name": "Knights and Titans",
-                    "factionTemplates": [
-                        {
-                            "id": "HH3-Questoris_Familia",
-                            "version": 20260802,
-                            "name": "Questoris Familia"
-                        },
-                        {
-                            "id": "HH3-Legio_Titanicus",
-                            "version": 20260802,
-                            "name": "Legio Titanicus"
-                        }
-                    ]
-                },
-                {
-                    "name": "Forces of the Warmaster",
-                    "factionTemplates": [
-                        {
-                            "id": "HH3-Daemons",
-                            "version": 20261011,
-                            "name": "Daemons"
-                        },
-                        {
-                            "id": "HH3-Cults_Abominatio",
-                            "version": 20250905,
-                            "name": "Cults Abominatio"
-                        }
-                    ]
-                },
-                {
-                    "name": "Militia and Fortifications",
-                    "factionTemplates": [
-                        {
-                            "id": "HH3-Imperialis_Militia",
-                            "version": 20261011,
-                            "name": "Imperialis Militia"
-                        },
-                        {
-                            "id": "HH3-Battlefield_Fortifications",
-                            "version": 20251101,
-                            "name": "Battlefield Fortifications"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "TOW",
-            "gameSystemVersion": 20261109,
-            "name": "Warhammer: The Old World",
-            "notes": "River of Bones updates",
-            "templateGroups": [
-                {
-                    "name": "Tomb Kings of Khemri",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Tomb_Kings_of_Khemri",
-                            "version": 20260824,
-                            "name": "Tomb Kings of Khemri Grand Army",
-                            "filename": "Tomb Kings of Khemri"
-                        },
-                        {
-                            "id": "TOW-Mortuary_Cult",
-                            "version": 20260824,
-                            "name": "Mortuary Cult"
-                        },
-                        {
-                            "id": "TOW-Nehekharan_Royal_Host",
-                            "version": 20260824,
-                            "name": "Nehekharan Royal Host"
-                        },
-                        {
-                            "id": "TOW-Barrow_Kingdoms",
-                            "version": 20261110,
-                            "name": "Barrow Kingdoms"
-                        }
-                    ]
-                },
-                {
-                    "name": "Wood Elf Realms",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Wood_Elf_Realms",
-                            "version": 20261110,
-                            "name": "Wood Elf Realms Grand Army",
-                            "filename": "Wood Elf Realms"
-                        },
-                        {
-                            "id": "TOW-Host_of_Talsyn",
-                            "version": 20261110,
-                            "name": "Host of Talsyn"
-                        },
-                        {
-                            "id": "TOW-Orions_Wild_Hunt",
-                            "version": 20261110,
-                            "name": "Orion’s Wild Hunt"
-                        },
-                        {
-                            "id": "TOW-Spirits_of_the_Forest",
-                            "version": 20261110,
-                            "name": "Spirits of the Forest"
-                        }
-                    ]
-                },
-                {
-                    "name": "Hordes of Chaos",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Hordes_of_Chaos",
-                            "version": 20260831,
-                            "name": "Hordes of Chaos"
-                        }
-                    ]
-                },
-                {
-                    "name": "Beastmen Brayherds",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Beastmen_Brayherds",
-                            "version": 20260831,
-                            "name": "Beastmen Brayherds Grand Army",
-                            "filename": "Beastmen Brayherds"
-                        },
-                        {
-                            "id": "TOW-Minotaur_Blood_Herd",
-                            "version": 20260831,
-                            "name": "Minotaur Blood Herd"
-                        },
-                        {
-                            "id": "TOW-Wild_Herd",
-                            "version": 20260831,
-                            "name": "Wild Herd"
-                        }
-                    ]
-                },
-                {
-                    "name": "Warriors of Chaos",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Warriors_of_Chaos",
-                            "version": 20260831,
-                            "name": "Warriors of Chaos Grand Army",
-                            "filename": "Warriors of Chaos"
-                        },
-                        {
-                            "id": "TOW-Heralds_of_Darkness",
-                            "version": 20260831,
-                            "name": "Heralds of Darkness"
-                        },
-                        {
-                            "id": "TOW-Wolves_of_the_Sea",
-                            "version": 20260831,
-                            "name": "Wolves of the Sea"
-                        }
-                    ]
-                },
-                {
-                    "name": "Grand Cathay",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Grand_Cathay",
-                            "version": 20260824,
-                            "name": "Grand Cathay Grand Army",
-                            "filename": "Grand Cathay"
-                        },
-                        {
-                            "id": "TOW-Jade_Fleet",
-                            "version": 20260824,
-                            "name": "Jade Fleet"
-                        },
-                        {
-                            "id": "TOW-Warriors_of_Wind_Field",
-                            "version": 20260824,
-                            "name": "Warriors of Wind & Field"
-                        }
-                    ]
-                },
-                {
-                    "name": "Renegade Crowns",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Renegade_Crowns",
-                            "version": 20260824,
-                            "name": "Renegade Crowns"
-                        }
-                    ]
-                },
-                {
-                    "name": "The Empire of Man",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-The_Empire_of_Man",
-                            "version": 20260824,
-                            "name": "The Empire of Man Grand Army",
-                            "filename": "The Empire of Man"
-                        },
-                        {
-                            "id": "TOW-City-state_of_Nuln",
-                            "version": 20260824,
-                            "name": "City-state of Nuln"
-                        },
-                        {
-                            "id": "TOW-Knightly_Order",
-                            "version": 20260824,
-                            "name": "Knightly Order"
-                        }
-                    ]
-                },
-                {
-                    "name": "Kingdom of Bretonnia",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Kingdom_of_Bretonnia",
-                            "version": 20260824,
-                            "name": "Kingdom of Bretonnia Grand Army",
-                            "filename": "Kingdom of Bretonnia"
-                        },
-                        {
-                            "id": "TOW-Bretonnian_Exiles",
-                            "version": 20260824,
-                            "name": "Bretonnian Exiles"
-                        },
-                        {
-                            "id": "TOW-Errantry_Crusade",
-                            "version": 20260824,
-                            "name": "Errantry Crusade"
-                        }
-                    ]
-                },
-                {
-                    "name": "Dwarfen Mountain Holds",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Dwarfen_Mountain_Holds",
-                            "version": 20260824,
-                            "name": "Dwarfen Mountain Holds Grand Army",
-                            "filename": "Dwarfen Mountain Holds"
-                        },
-                        {
-                            "id": "TOW-Royal_Clan",
-                            "version": 20260824,
-                            "name": "Royal Clan"
-                        },
-                        {
-                            "id": "TOW-Expeditionary_Force",
-                            "version": 20260824,
-                            "name": "Expeditionary Force"
-                        },
-                        {
-                            "id": "TOW-Slayer_Host",
-                            "version": 20260824,
-                            "name": "Slayer Host"
-                        }
-                    ]
-                },
-                {
-                    "name": "High Elf Realms",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-High_Elf_Realms",
-                            "version": 20260824,
-                            "name": "High Elf Realms Grand Army",
-                            "filename": "High Elf Realms"
-                        },
-                        {
-                            "id": "TOW-The_Chracian_Warhost",
-                            "version": 20260824,
-                            "name": "The Chracian Warhost"
-                        },
-                        {
-                            "id": "TOW-Sea_Guard_Garrison",
-                            "version": 20260824,
-                            "name": "Sea Guard Garrison"
-                        }
-                    ]
-                },
-                {
-                    "name": "Orc & Goblin Tribes",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Orc_Goblin_Tribes",
-                            "version": 20260824,
-                            "name": "Orc & Goblin Tribes Grand Army",
-                            "filename": "Orc & Goblin Tribes"
-                        },
-                        {
-                            "id": "TOW-Nomadic_Waaagh!",
-                            "version": 20260824,
-                            "name": "Nomadic Waaagh!"
-                        },
-                        {
-                            "id": "TOW-Troll_Horde",
-                            "version": 20260824,
-                            "name": "Troll Horde"
-                        }
-                    ]
-                },
-                {
-                    "name": "Legacy",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Chaos_Dwarfs",
-                            "version": 20260824,
-                            "name": "Chaos Dwarfs"
-                        },
-                        {
-                            "id": "TOW-Daemons_of_Chaos",
-                            "version": 20260824,
-                            "name": "Daemons of Chaos"
-                        },
-                        {
-                            "id": "TOW-Dark_Elves",
-                            "version": 20260824,
-                            "name": "Dark Elves"
-                        },
-                        {
-                            "id": "TOW-Ogre_Kingdoms",
-                            "version": 20260824,
-                            "name": "Ogre Kingdoms"
-                        },
-                        {
-                            "id": "TOW-Lizardmen",
-                            "version": 20260824,
-                            "name": "Lizardmen"
-                        },
-                        {
-                            "id": "TOW-Skaven",
-                            "version": 20260824,
-                            "name": "Skaven"
-                        },
-                        {
-                            "id": "TOW-Vampire_Counts",
-                            "version": 20260824,
-                            "name": "Vampire Counts"
-                        }
-                    ]
-                },
-                {
-                    "name": "Renegades",
-                    "factionTemplates": [
-                        {
-                            "id": "TOW-Chaos_Dwarfs_Renegades",
-                            "version": 20260824,
-                            "name": "Chaos Dwarfs Renegades"
-                        },
-                        {
-                            "id": "TOW-Daemons_of_Chaos_Renegades",
-                            "version": 20260824,
-                            "name": "Daemons of Chaos Renegades"
-                        },
-                        {
-                            "id": "TOW-Dark_Elves_Renegades",
-                            "version": 20260824,
-                            "name": "Dark Elves Renegades"
-                        },
-                        {
-                            "id": "TOW-Ogre_Kingdoms_Renegades",
-                            "version": 20260824,
-                            "name": "Ogre Kingdoms Renegades"
-                        },
-                        {
-                            "id": "TOW-Lizardmen_Renegades",
-                            "version": 20260824,
-                            "name": "Lizardmen Renegades"
-                        },
-                        {
-                            "id": "TOW-Skaven_Renegades",
-                            "version": 20260824,
-                            "name": "Skaven Renegades"
-                        },
-                        {
-                            "id": "TOW-Vampire_Counts_Renegades",
-                            "version": 20260824,
-                            "name": "Vampire Counts Renegades"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "Titanicus",
-            "gameSystemVersion": 20250424,
-            "name": "Adeptus Titanicus",
-            "templateGroups": [
-                {
-                    "name": "All factions",
-                    "factionTemplates": [
-                        {
-                            "id": "Titanicus-Adeptus_Titanicus",
-                            "version": 20250430,
-                            "name": "Adeptus Titanicus"
                         }
                     ]
                 }

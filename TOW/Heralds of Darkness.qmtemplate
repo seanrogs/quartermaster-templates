@@ -563,7 +563,34 @@
 			<key>Class</key>
 			<string>Characters</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>1</real>
+			<key>Unit Limits</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Chaos Lord or Daemon Prince</string>
+					<key>Units</key>
+					<array>
+						<string>Chaos Lord</string>
+						<string>Daemon Prince</string>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Exalted Champion or Sorcerer Lord</string>
+					<key>Per Points</key>
+					<real>1000</real>
+					<key>Units</key>
+					<array>
+						<string>Exalted Champion</string>
+						<string>Sorcerer Lord</string>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+			</array>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -590,7 +617,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -600,7 +627,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -610,7 +637,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -620,7 +647,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -630,7 +657,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -640,7 +667,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -650,14 +677,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -674,7 +701,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -688,7 +715,7 @@
 								<key>Name</key>
 								<string>full plate armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -765,7 +792,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -928,7 +955,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -954,7 +981,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -988,7 +1015,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1002,7 +1029,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -1040,7 +1067,7 @@
 											<key>Name</key>
 											<string>Daemonic hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1054,7 +1081,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -1092,7 +1119,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1138,7 +1165,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -1152,7 +1179,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1164,7 +1191,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1178,7 +1205,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -1192,7 +1219,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -1230,7 +1257,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1276,7 +1303,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -1290,7 +1317,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1302,7 +1329,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1316,7 +1343,7 @@
 											<key>Name</key>
 											<string>Gorebeast</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M6•WS4•BS-•S5•T-•W-•I2•A3•Ld-</string>
 										</dict>
@@ -1332,7 +1359,7 @@
 											<key>Name</key>
 											<string>goring horns</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -1370,7 +1397,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1384,7 +1411,7 @@
 											<key>Name</key>
 											<string>scaly skin (heavy armour)</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1438,7 +1465,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1452,7 +1479,7 @@
 											<key>Name</key>
 											<string>Dark Fire of Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Breath Weapon, Flaming Attacks, Magical Attacks</string>
 											<key>Stats</key>
@@ -1470,7 +1497,7 @@
 											<key>Name</key>
 											<string>Fumes of Contagion</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>R:N/A•S2•AP:N/A</string>
 										</dict>
@@ -1486,7 +1513,7 @@
 											<key>Name</key>
 											<string>draconic scales</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -1524,7 +1551,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1570,7 +1597,7 @@
 											<key>Name</key>
 											<string>Chosen Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A2•Ld9</string>
 										</dict>
@@ -1584,7 +1611,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1596,7 +1623,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -1610,7 +1637,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -1624,7 +1651,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -1650,10 +1677,6 @@
 					<string>Chaos Lord</string>
 					<key>Points</key>
 					<real>195</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 Chaos Lord or Daemon Prince</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1684,7 +1707,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -1698,7 +1721,7 @@
 								<key>Name</key>
 								<string>light armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1723,7 +1746,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1817,7 +1840,7 @@
 								<key>Name</key>
 								<string>Battle Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1825,7 +1848,7 @@
 								<key>Name</key>
 								<string>Daemonology</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1833,7 +1856,7 @@
 								<key>Name</key>
 								<string>Dark Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -1871,7 +1894,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -1901,10 +1924,6 @@
 					<string>Daemon Prince</string>
 					<key>Points</key>
 					<real>215</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 Chaos Lord or Daemon Prince</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1945,7 +1964,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -1955,7 +1974,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -1965,7 +1984,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -1975,7 +1994,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -1985,7 +2004,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -1995,7 +2014,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -2005,14 +2024,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -2025,7 +2044,7 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<integer>-1</integer>
+										<real>-1</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
 									</dict>
@@ -2052,7 +2071,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -2066,7 +2085,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -2143,7 +2162,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2306,7 +2325,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -2332,7 +2351,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -2366,7 +2385,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2380,7 +2399,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -2418,7 +2437,7 @@
 											<key>Name</key>
 											<string>Daemonic hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2432,7 +2451,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -2470,7 +2489,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -2516,7 +2535,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -2530,7 +2549,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2542,7 +2561,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2556,7 +2575,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -2570,7 +2589,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -2608,7 +2627,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -2654,7 +2673,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -2668,7 +2687,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2680,7 +2699,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2694,7 +2713,7 @@
 											<key>Name</key>
 											<string>Gorebeast</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M6•WS4•BS-•S5•T-•W-•I2•A3•Ld-</string>
 										</dict>
@@ -2710,7 +2729,7 @@
 											<key>Name</key>
 											<string>goring horns</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -2748,7 +2767,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2762,7 +2781,7 @@
 											<key>Name</key>
 											<string>scaly skin (heavy armour)</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2816,7 +2835,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2830,7 +2849,7 @@
 											<key>Name</key>
 											<string>Dark Fire of Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Breath Weapon, Flaming Attacks, Magical Attacks</string>
 											<key>Stats</key>
@@ -2848,7 +2867,7 @@
 											<key>Name</key>
 											<string>Fumes of Contagion</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>R:N/A•S2•AP:N/A</string>
 										</dict>
@@ -2864,7 +2883,7 @@
 											<key>Name</key>
 											<string>draconic scales</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -2902,7 +2921,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -2948,7 +2967,7 @@
 											<key>Name</key>
 											<string>Chosen Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A2•Ld9</string>
 										</dict>
@@ -2962,7 +2981,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2974,7 +2993,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2988,7 +3007,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -3002,7 +3021,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -3028,10 +3047,6 @@
 					<string>Exalted Champion</string>
 					<key>Points</key>
 					<real>125</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 Exalted Champion or Sorcerer Lord per 1,000 points</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3072,7 +3087,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -3082,7 +3097,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -3092,7 +3107,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -3102,7 +3117,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -3112,7 +3127,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -3122,7 +3137,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -3132,14 +3147,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -3156,7 +3171,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -3170,7 +3185,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -3187,7 +3202,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3225,7 +3240,7 @@
 								<key>Name</key>
 								<string>Level 3 Wizard</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3245,7 +3260,7 @@
 								<key>Name</key>
 								<string>Battle Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3253,7 +3268,7 @@
 								<key>Name</key>
 								<string>Daemonology</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3261,7 +3276,7 @@
 								<key>Name</key>
 								<string>Dark Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3269,7 +3284,7 @@
 								<key>Name</key>
 								<string>Shadowlands</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -3400,7 +3415,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -3438,7 +3453,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -3472,7 +3487,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3486,7 +3501,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -3524,7 +3539,7 @@
 											<key>Name</key>
 											<string>Daemonic hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3538,7 +3553,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -3576,7 +3591,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -3622,7 +3637,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -3636,7 +3651,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3648,7 +3663,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3662,7 +3677,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -3676,7 +3691,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -3714,7 +3729,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3728,7 +3743,7 @@
 											<key>Name</key>
 											<string>scaly skin (heavy armour)</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3782,7 +3797,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -3796,7 +3811,7 @@
 											<key>Name</key>
 											<string>Dark Fire of Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Breath Weapon, Flaming Attacks, Magical Attacks</string>
 											<key>Stats</key>
@@ -3814,7 +3829,7 @@
 											<key>Name</key>
 											<string>Fumes of Contagion</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>R:N/A•S2•AP:N/A</string>
 										</dict>
@@ -3830,7 +3845,7 @@
 											<key>Name</key>
 											<string>draconic scales</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -3853,13 +3868,9 @@
 						</array>
 					</array>
 					<key>Name</key>
-					<string>Sorceror Lord</string>
+					<string>Sorcerer Lord</string>
 					<key>Points</key>
 					<real>195</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 Exalted Champion or Sorcerer Lord per 1,000 points</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3900,7 +3911,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -3910,7 +3921,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -3920,7 +3931,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -3930,7 +3941,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -3940,7 +3951,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -3950,7 +3961,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -3960,14 +3971,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -3980,7 +3991,7 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<integer>-1</integer>
+										<real>-1</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
 									</dict>
@@ -4007,7 +4018,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -4021,7 +4032,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -4098,7 +4109,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4203,7 +4214,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -4229,7 +4240,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -4263,7 +4274,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4277,7 +4288,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -4315,7 +4326,7 @@
 											<key>Name</key>
 											<string>Daemonic hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4329,7 +4340,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -4367,7 +4378,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -4413,7 +4424,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -4427,7 +4438,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4439,7 +4450,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4453,7 +4464,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -4467,7 +4478,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -4505,7 +4516,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -4551,7 +4562,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -4565,7 +4576,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4577,7 +4588,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4591,7 +4602,7 @@
 											<key>Name</key>
 											<string>Gorebeast</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M6•WS4•BS-•S5•T-•W-•I2•A3•Ld-</string>
 										</dict>
@@ -4607,7 +4618,7 @@
 											<key>Name</key>
 											<string>goring horns</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -4645,7 +4656,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -4691,7 +4702,7 @@
 											<key>Name</key>
 											<string>Chosen Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A2•Ld9</string>
 										</dict>
@@ -4705,7 +4716,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4717,7 +4728,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -4731,7 +4742,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -4745,7 +4756,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -4811,7 +4822,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -4821,7 +4832,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -4831,7 +4842,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -4841,7 +4852,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -4851,7 +4862,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -4861,7 +4872,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -4871,14 +4882,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -4895,7 +4906,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -4909,7 +4920,7 @@
 								<key>Name</key>
 								<string>light armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -4926,7 +4937,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4964,7 +4975,7 @@
 								<key>Name</key>
 								<string>Level 1 Wizard</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4984,7 +4995,7 @@
 								<key>Name</key>
 								<string>Battle Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4992,7 +5003,7 @@
 								<key>Name</key>
 								<string>Daemonology</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5000,7 +5011,7 @@
 								<key>Name</key>
 								<string>Dark Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5008,7 +5019,7 @@
 								<key>Name</key>
 								<string>Shadowlands</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -5099,7 +5110,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -5137,7 +5148,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -5171,7 +5182,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -5185,7 +5196,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -5223,7 +5234,7 @@
 											<key>Name</key>
 											<string>Daemonic hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -5237,7 +5248,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -5275,7 +5286,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -5321,7 +5332,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -5335,7 +5346,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -5347,7 +5358,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -5361,7 +5372,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -5375,7 +5386,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -5398,7 +5409,7 @@
 						</array>
 					</array>
 					<key>Name</key>
-					<string>Exalted Sorceror</string>
+					<string>Exalted Sorcerer</string>
 					<key>Points</key>
 					<real>90</real>
 					<key>Size</key>
@@ -5431,7 +5442,7 @@
 								<key>Name</key>
 								<string>wicked claws</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -5445,7 +5456,7 @@
 								<key>Name</key>
 								<string>Dark Fire of Chaos</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Special Rules</key>
 								<string>Breath Weapon, Flaming Attacks, Magical Attacks</string>
 								<key>Stats</key>
@@ -5463,7 +5474,7 @@
 								<key>Name</key>
 								<string>Fumes of Contagion</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Special Rules</key>
 								<string>Breath Weapon, Magical Attacks</string>
 								<key>Stats</key>
@@ -5493,12 +5504,12 @@
 											<key>Name</key>
 											<string>full plate armour</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -5515,7 +5526,7 @@
 								<key>Name</key>
 								<string>Level 4 Wizard</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -5529,7 +5540,7 @@
 								<key>Name</key>
 								<string>Dark Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -5551,7 +5562,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -5608,7 +5619,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -5618,7 +5629,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -5628,7 +5639,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -5638,7 +5649,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -5648,7 +5659,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -5658,7 +5669,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -5668,14 +5679,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -5692,7 +5703,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -5706,7 +5717,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5775,7 +5786,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5845,7 +5856,7 @@
 											<key>Name</key>
 											<string>Curse of Ambition</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -5855,7 +5866,7 @@
 											<key>Name</key>
 											<string>Curse of Ambition</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>already has Stupidity</string>
@@ -5871,7 +5882,7 @@
 											<key>Name</key>
 											<string>Flare of Anger</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Impetuous</string>
 										</dict>
@@ -5881,7 +5892,7 @@
 											<key>Name</key>
 											<string>Deadly Precision</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -5889,7 +5900,7 @@
 											<key>Name</key>
 											<string>Grisly Fortitude</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>W+1</string>
 										</dict>
@@ -5899,7 +5910,7 @@
 											<key>Name</key>
 											<string>Dark Executioner</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -5909,7 +5920,7 @@
 											<key>Name</key>
 											<string>Daemonic Swiftness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -5919,7 +5930,7 @@
 											<key>Name</key>
 											<string>Unchecked Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Hatred (all enemies)</string>
 										</dict>
@@ -5929,7 +5940,7 @@
 											<key>Name</key>
 											<string>Iron Fortitude</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -5939,7 +5950,7 @@
 											<key>Name</key>
 											<string>Strength of Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1</string>
 										</dict>
@@ -5949,7 +5960,7 @@
 											<key>Name</key>
 											<string>Ruinous Blessings</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Regeneration</string>
 										</dict>
@@ -5959,7 +5970,7 @@
 											<key>Name</key>
 											<string>Champion of the Gods</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>+D3 Attacks</string>
@@ -5973,7 +5984,7 @@
 											<key>Name</key>
 											<string>Champion of the Gods</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>+D3 Attacks</string>
@@ -5987,7 +5998,7 @@
 											<key>Name</key>
 											<string>Champion of the Gods</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Prerequisite</key>
 											<array>
 												<string>+D3 Attacks</string>
@@ -6024,7 +6035,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -6058,7 +6069,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -6072,7 +6083,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -6110,7 +6121,7 @@
 											<key>Name</key>
 											<string>Daemonic hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -6124,7 +6135,7 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -6162,7 +6173,7 @@
 											<key>Name</key>
 											<string>Mark of Chaos Undivided</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -6208,7 +6219,7 @@
 											<key>Name</key>
 											<string>Chaos Charioteer</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 										</dict>
@@ -6222,7 +6233,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -6234,7 +6245,7 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -6248,7 +6259,7 @@
 											<key>Name</key>
 											<string>Chaos Steed</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 										</dict>
@@ -6262,7 +6273,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -6300,7 +6311,7 @@
 											<key>Name</key>
 											<string>wicked claws</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -6314,7 +6325,7 @@
 											<key>Name</key>
 											<string>Dark Fire of Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Breath Weapon, Flaming Attacks, Magical Attacks</string>
 											<key>Stats</key>
@@ -6332,7 +6343,7 @@
 											<key>Name</key>
 											<string>Fumes of Contagion</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>R:N/A•S2•AP:N/A</string>
 										</dict>
@@ -6348,7 +6359,7 @@
 											<key>Name</key>
 											<string>draconic scales</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -6476,7 +6487,7 @@
 								<key>Name</key>
 								<string>hand weapons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -6488,7 +6499,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -6500,7 +6511,7 @@
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -6512,6 +6523,8 @@
 							</dict>
 						</array>
 					</array>
+					<key>Lower Limit</key>
+					<integer>1</integer>
 					<key>Magic</key>
 					<array>
 						<array>
@@ -6523,7 +6536,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -6592,7 +6605,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -6602,7 +6615,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -6636,7 +6649,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -6648,12 +6661,12 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 							</dict>
@@ -6663,10 +6676,6 @@
 					<string>Chaos Knights</string>
 					<key>Points</key>
 					<real>27</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>1+</string>
-					</array>
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
@@ -6762,7 +6771,7 @@
 								<key>Name</key>
 								<string>hand weapons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -6774,7 +6783,7 @@
 								<key>Name</key>
 								<string>light armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -6786,7 +6795,7 @@
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -6794,13 +6803,13 @@
 								<key>Name</key>
 								<string>cavalry spears</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>throwing spears</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -6861,7 +6870,7 @@
 								<key>Name</key>
 								<string>Ambushers</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>Frydaal the Chainmaker, 0-1</string>
@@ -6877,13 +6886,13 @@
 								<key>Name</key>
 								<string>Open Order</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>Skirmishers</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>0-1 per 1,000 points</string>
@@ -6907,7 +6916,7 @@
 											<key>Name</key>
 											<string>Unnatural Fortitude</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -6967,7 +6976,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -6977,7 +6986,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -7009,12 +7018,12 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M8•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 							</dict>
@@ -7055,7 +7064,7 @@
 											<key>Name</key>
 											<string>hand weapon</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -7069,7 +7078,7 @@
 											<key>Name</key>
 											<string>heavy armour</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -7081,7 +7090,7 @@
 											<key>Name</key>
 											<string>additional hand weapon</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -7089,7 +7098,7 @@
 											<key>Name</key>
 											<string>whip</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
@@ -7113,7 +7122,7 @@
 								<key>Name</key>
 								<string>claws and fangs</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -7198,7 +7207,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -7210,12 +7219,12 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 							</dict>
@@ -7234,7 +7243,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -7299,12 +7308,12 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 							</dict>
@@ -7314,10 +7323,6 @@
 					<string>Chaos Chariot</string>
 					<key>Points</key>
 					<real>110</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -7333,16 +7338,18 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
-			<real>0.33000000000000002</real>
+			<real>0.33</real>
 		</dict>
 		<dict>
 			<key>Class</key>
 			<string>Special</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>0</real>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -7420,7 +7427,7 @@
 								<key>Name</key>
 								<string>hand weapons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -7432,7 +7439,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -7481,7 +7488,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -7566,7 +7573,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -7619,7 +7626,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -7629,7 +7636,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -7644,10 +7651,6 @@
 					<string>Chosen Chaos Warriors</string>
 					<key>Points</key>
 					<real>17</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1</string>
-					</array>
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
@@ -7665,6 +7668,8 @@
 							<true/>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -7741,7 +7746,7 @@
 								<key>Name</key>
 								<string>hand weapons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -7753,7 +7758,7 @@
 								<key>Name</key>
 								<string>heavy armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -7771,7 +7776,7 @@
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -7794,7 +7799,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -7871,7 +7876,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -7881,7 +7886,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -7915,7 +7920,7 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -7927,12 +7932,12 @@
 											<key>Name</key>
 											<string>barding</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 							</dict>
@@ -7942,10 +7947,6 @@
 					<string>Chosen Chaos Knights</string>
 					<key>Points</key>
 					<real>36</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1</string>
-					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -7963,6 +7964,8 @@
 							<true/>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -7988,7 +7991,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -8000,17 +8003,19 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS5•BS3•S4•T-•W-•I4•A2•Ld9</string>
 							</dict>
 						</array>
 					</array>
+					<key>Limit Per Points</key>
+					<real>1000</real>
 					<key>Magic</key>
 					<array>
 						<array>
@@ -8024,7 +8029,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -8089,12 +8094,12 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 							</dict>
@@ -8104,10 +8109,6 @@
 					<string>Chosen Chaos Chariot</string>
 					<key>Points</key>
 					<real>140</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 per 1,000 points</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -8123,6 +8124,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -8165,7 +8168,7 @@
 								<key>Name</key>
 								<string>flailing appendages</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -8177,7 +8180,7 @@
 								<key>Name</key>
 								<string>scaly skin</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -8187,7 +8190,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -8242,7 +8245,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -8254,12 +8257,12 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 							</dict>
@@ -8278,7 +8281,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -8343,12 +8346,12 @@
 											<key>Name</key>
 											<string>iron-shod hooves</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S4•T-•W-•I3•A1•Ld-</string>
 							</dict>
@@ -8388,7 +8391,7 @@
 								<key>Name</key>
 								<string>claws and fangs</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -8414,12 +8417,12 @@
 											<key>Name</key>
 											<string>heavy armour</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -8551,7 +8554,7 @@
 								<key>Name</key>
 								<string>hand weapons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -8563,7 +8566,7 @@
 								<key>Name</key>
 								<string>light armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -8599,7 +8602,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -8642,7 +8645,7 @@
 			<key>Class</key>
 			<string>Rare</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>0</real>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -8669,7 +8672,7 @@
 											<key>Name</key>
 											<string>hand weapons</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -8681,12 +8684,12 @@
 											<key>Name</key>
 											<string>halberds</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS5•BS3•S4•T-•W-•I4•A1•Ld8</string>
 							</dict>
@@ -8705,7 +8708,7 @@
 								<key>Name</key>
 								<string>Mark of Chaos Undivided</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -8770,12 +8773,12 @@
 											<key>Name</key>
 											<string>goring horns</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>M6•WS4•BS-•S5•T-•W-•I2•A3•Ld-</string>
 							</dict>
@@ -8815,7 +8818,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -8829,7 +8832,7 @@
 								<key>Name</key>
 								<string>light armour</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -8861,6 +8864,13 @@
 							</dict>
 						</array>
 					</array>
+					<key>Link Requirement</key>
+					<dict>
+						<key>Names</key>
+						<array>
+							<string>Dragon Ogres</string>
+						</array>
+					</dict>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -8974,7 +8984,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -8984,7 +8994,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -8994,7 +9004,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -9004,7 +9014,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -9014,7 +9024,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -9024,7 +9034,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -9034,14 +9044,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>Favour of the Gods</string>
@@ -9062,7 +9072,7 @@
 								<key>Name</key>
 								<string>slashing talons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-1</string>
 							</dict>
@@ -9078,14 +9088,45 @@
 								<key>Name</key>
 								<string>gnashing maws</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Special Rules</key>
 								<string>Strikes Last, Notes</string>
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>scaly skin</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>heavy armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
 					</array>
+					<key>Limit Per Points</key>
+					<real>1000</real>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -9094,10 +9135,6 @@
 					<string>Gigantic Spawn of Chaos</string>
 					<key>Points</key>
 					<real>145</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 per 1,000 points</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -9113,6 +9150,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -9128,7 +9167,7 @@
 								<key>Name</key>
 								<string>giant’s club</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -9142,7 +9181,7 @@
 								<key>Name</key>
 								<string>calloused hide</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -9170,6 +9209,8 @@
 							</dict>
 						</array>
 					</array>
+					<key>Limit Per Points</key>
+					<real>1000</real>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -9178,16 +9219,14 @@
 					<string>Chaos Giant</string>
 					<key>Points</key>
 					<real>200</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1 per 1,000 points</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
 					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -9203,7 +9242,7 @@
 								<key>Name</key>
 								<string>wicked claws</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -9217,7 +9256,7 @@
 								<key>Name</key>
 								<string>Warpfire Blast</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 								<key>Special Rules</key>
 								<string>Bombardment, Cumbersome, Flaming Attacks, Multiple Wounds (D3+1), Notes</string>
 								<key>Stats</key>
@@ -9247,12 +9286,12 @@
 											<key>Name</key>
 											<string>full plate armour</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -9287,7 +9326,7 @@
 								<key>Name</key>
 								<string>Battle Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -9295,7 +9334,7 @@
 								<key>Name</key>
 								<string>Daemonology</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -9303,7 +9342,7 @@
 								<key>Name</key>
 								<string>Dark Magic</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -9327,10 +9366,6 @@
 					<string>Warpfire Dragon</string>
 					<key>Points</key>
 					<real>375</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-1</string>
-					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -9346,6 +9381,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -9355,7 +9392,7 @@
 			<key>Class</key>
 			<string>Mercenaries</string>
 			<key>Lower Limit</key>
-			<real>0.0</real>
+			<real>0</real>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -9382,7 +9419,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Special Rules</key>
 											<string>Stupidity</string>
 										</dict>
@@ -9392,7 +9429,7 @@
 											<key>Name</key>
 											<string>Damned by Chaos</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>Ld-1</string>
 										</dict>
@@ -9402,7 +9439,7 @@
 											<key>Name</key>
 											<string>Unnatural Quickness</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>I+1</string>
 										</dict>
@@ -9412,7 +9449,7 @@
 											<key>Name</key>
 											<string>Iron Skin</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>T+1</string>
 										</dict>
@@ -9422,7 +9459,7 @@
 											<key>Name</key>
 											<string>Murderous Mutation</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>WS+1</string>
 										</dict>
@@ -9432,7 +9469,7 @@
 											<key>Name</key>
 											<string>Dark Fury</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>A+1</string>
 										</dict>
@@ -9442,14 +9479,14 @@
 											<key>Name</key>
 											<string>Apotheosis</string>
 											<key>Points</key>
-											<real>0.0</real>
+											<real>0</real>
 											<key>Stats</key>
 											<string>S+1•Ld+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -9466,7 +9503,7 @@
 								<key>Name</key>
 								<string>hand weapon</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -9564,7 +9601,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Seasoned Commander</string>
 							<key>Prerequisite</key>
@@ -9689,7 +9726,7 @@
 								<key>Name</key>
 								<string>hand weapons</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -9701,7 +9738,7 @@
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>0.0</real>
+								<real>0</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -9764,7 +9801,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<integer>-1</integer>
+							<real>-1</real>
 							<key>Name</key>
 							<string>Veteran Abilities</string>
 							<key>Prerequisite</key>
@@ -9804,9 +9841,25 @@
 			<real>0.25</real>
 		</dict>
 	</array>
+	<key>Role Comparisons</key>
+	<array>
+		<dict>
+			<key>Comparison</key>
+			<string>At Least</string>
+			<key>Number</key>
+			<integer>3</integer>
+			<key>Roles</key>
+			<array>
+				<string>Core</string>
+				<string>Special</string>
+				<string>Rare</string>
+				<string>Mercenaries</string>
+			</array>
+		</dict>
+	</array>
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20260831</integer>
+	<integer>20261130</integer>
 </dict>
 </plist>
