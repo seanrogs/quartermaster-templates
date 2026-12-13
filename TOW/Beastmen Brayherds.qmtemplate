@@ -436,6 +436,10 @@
 					<string>Pelt of Midnight</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -4227,6 +4231,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4266,6 +4272,10 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
@@ -4455,7 +4465,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>10</integer>
 					<key>Name</key>
 					<string>Ungor Herd</string>
 					<key>Plural Name</key>
@@ -4463,7 +4473,7 @@
 					<key>Points</key>
 					<real>5</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>10</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Chariot Runners, Horde, Mark of Chaos Undivided, Move through Cover, Open Order, Primal Fury, Skirmishers, Warband</string>
 					<key>Stats</key>
@@ -5648,6 +5658,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5719,12 +5731,10 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
 								<key>Name</key>
 								<string>throwing axes</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5732,7 +5742,7 @@
 								<key>Name</key>
 								<string>javelins</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -6264,7 +6274,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value 4+; Close Order, First Charge, Impact Hits (D6+1), Mark of Chaos Undivided, Primal Fury, Razor Tusks, Warband</string>
+					<string>Heavy chariot; Armour Value 4+; Armour Bane (1, Razorgor only), Close Order, Fear, First Charge, Foe Render (Razorgor only), Impact Hits (D6+2), Mark of Chaos Undivided, Primal Fury, Razor Tusks</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S5•T5•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -6513,7 +6523,7 @@
 					<key>Name</key>
 					<string>Chaos Ogres</string>
 					<key>Points</key>
-					<real>33</real>
+					<real>31</real>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -6759,7 +6769,7 @@
 					<key>Special Rules</key>
 					<string>Behemoth; Blood Greed, Close Order, Frenzy, Large Target, Primal Fury, Regeneration (6+), Stomp Attacks (D3), Stubborn, Swallow Whole, Terror, Timmm-berrr!</string>
 					<key>Stats</key>
-					<string>M7•WS4•BS0•S6•T6•W6•I4•A5•Ld9</string>
+					<string>M7•WS4•BS0•S6•T7•W6•I4•A5•Ld9</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -6919,7 +6929,7 @@
 					<array>
 						<dict>
 							<key>Count</key>
-							<real>4</real>
+							<real>5</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
 						</dict>
@@ -7317,7 +7327,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -7352,9 +7362,13 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>troll vomit</string>
+								<string>Troll vomit</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Notes (RH p65)</string>
+								<key>Stats</key>
+								<string>R:Combat•S3•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -7365,20 +7379,43 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>-1</real>
 								<key>Name</key>
-								<string>additional hand weapons</string>
+								<string>additional hand weapon</string>
 								<key>Points</key>
 								<real>3</real>
 							</dict>
 							<dict>
+								<key>Count</key>
+								<integer>0</integer>
 								<key>Name</key>
-								<string>great weapons</string>
+								<string>great weapon</string>
 								<key>Points</key>
 								<real>4</real>
 							</dict>
@@ -7406,15 +7443,15 @@
 					<key>Plural Name</key>
 					<string>Chaos Trolls</string>
 					<key>Points</key>
-					<real>41</real>
+					<real>39</real>
 					<key>Singular Name</key>
 					<string>Chaos Troll</string>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Flammable, Regeneration (5+), Stupidity</string>
+					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Flammable, Motley Crew, Regeneration (5+), Stupidity</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS1•S5•T4•W3•I2•A3•Ld4</string>
+					<string>M6•WS3•BS1•S5•T4•W3•I2•A3•Ld6</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -7498,7 +7535,7 @@
 						</dict>
 					</array>
 					<key>Maximum Size</key>
-					<integer>1</integer>
+					<integer>4</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
@@ -7809,6 +7846,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261213</integer>
 </dict>
 </plist>
