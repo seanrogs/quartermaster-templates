@@ -906,6 +906,10 @@
 								<string>the Axe of Dargo</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Monster Slayer</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -1430,6 +1434,10 @@
 								<string>Grudge-settler</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1964,6 +1972,10 @@
 								<string>furnace hammer</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:*•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -1978,6 +1990,10 @@
 								<string>rivet gun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R10"•S3•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4481,22 +4497,6 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Detachment for Ironbreakers</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Ironbreakers, no command group</string>
-								</array>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>Ironwarden</string>
 								<key>Options</key>
 								<array>
@@ -5114,7 +5114,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -5421,6 +5423,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>

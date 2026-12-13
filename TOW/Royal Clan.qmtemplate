@@ -52,6 +52,10 @@
 					<string>Master Rune of Flight</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -162,6 +166,10 @@
 					<string>Rune of Speed*</string>
 					<key>Points</key>
 					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 					<key>Stats</key>
 					<string>I+1</string>
 				</dict>
@@ -354,6 +362,10 @@
 					<string>Master Rune of Grungni</string>
 					<key>Points</key>
 					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Battle Standard Bearer</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -435,6 +447,10 @@
 					<string>Master Rune of Balance</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmiths</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -453,6 +469,10 @@
 					<string>Rune of Spellbreaking*</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmiths</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -506,6 +526,10 @@
 					<string>Master Rune of Immolation</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>cannon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -522,6 +546,10 @@
 					<string>Rune of Skewering</string>
 					<key>Points</key>
 					<real>20</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>bolt thrower</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -555,7 +583,7 @@
 					<key>Name</key>
 					<string>Stalwart Rune</string>
 					<key>Points</key>
-					<real>15</real>
+					<real>5</real>
 				</dict>
 			</array>
 		</dict>
@@ -847,7 +875,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
+					<string>Heavy infantry (character); Ancestral Grudge, Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS7•BS4•S4•T5•W3•I4•A4•Ld10</string>
 					<key>Tallies</key>
@@ -889,6 +917,10 @@
 								<string>the Axe of Dargo</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Monster Slayer</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -1143,7 +1175,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
+					<string>Heavy infantry (character); Ancestral Grudge, Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS6•BS4•S4•T5•W2•I3•A3•Ld9</string>
 					<key>Tallies</key>
@@ -1185,6 +1217,10 @@
 								<string>Grudge-settler</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3475,6 +3511,10 @@
 											<string>brace of drakefire pistols</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Dwarf Crafted, Flaming Attacks, Multiple Shots (2), Quick Shot / Extra Attacks (1), Flaming Attacks, Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R12"•S5•AP-1 / R:Combat•S:S•AP-</string>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -3483,6 +3523,10 @@
 											<string>drakegun</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Dwarf Crafted, Flaming Attacks, Quick Shot</string>
+											<key>Stats</key>
+											<string>R18"•S5•AP-1</string>
 										</dict>
 									</array>
 									<array>
@@ -3495,6 +3539,10 @@
 											<string>cinderblast bombs</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Flaming Attacks, Quick Shot, Notes</string>
+											<key>Stats</key>
+											<string>R8"•S5•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -3517,6 +3565,8 @@
 										<real>75</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3710,6 +3760,8 @@
 										<real>75</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3882,6 +3934,8 @@
 										<real>75</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4037,8 +4091,6 @@
 							<true/>
 						</dict>
 					</array>
-					<key>Upper Limit</key>
-					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -4064,7 +4116,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<real>75</real>
+							<real>50</real>
 							<key>Name</key>
 							<string>Weapon Runes</string>
 						</dict>
@@ -4229,6 +4281,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261213</integer>
 </dict>
 </plist>
