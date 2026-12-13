@@ -103,4 +103,5 @@ Other Knightly Order bugs:
 
 ## Also changed
 
+- The empty **Allies** role is removed from City-state of Nuln and Knightly Order, since Armies of Infamy have no Allies slot.
 - Every touched template (Empire of Man, City-state of Nuln, Knightly Order, Dwarfen Mountain Holds, Renegade Crowns) is version 20261214, in the template and in `catalogue.json`.
