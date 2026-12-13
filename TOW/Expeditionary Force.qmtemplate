@@ -52,6 +52,10 @@
 					<string>Master Rune of Flight</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -162,6 +166,10 @@
 					<string>Rune of Speed*</string>
 					<key>Points</key>
 					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 					<key>Stats</key>
 					<string>I+1</string>
 				</dict>
@@ -354,6 +362,10 @@
 					<string>Master Rune of Grungni</string>
 					<key>Points</key>
 					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Battle Standard Bearer</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -435,6 +447,10 @@
 					<string>Master Rune of Balance</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmiths</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -453,6 +469,10 @@
 					<string>Rune of Spellbreaking*</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmiths</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -506,6 +526,10 @@
 					<string>Master Rune of Immolation</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>cannon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -522,6 +546,10 @@
 					<string>Rune of Skewering</string>
 					<key>Points</key>
 					<real>20</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>bolt thrower</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -555,7 +583,7 @@
 					<key>Name</key>
 					<string>Stalwart Rune</string>
 					<key>Points</key>
-					<real>15</real>
+					<real>5</real>
 				</dict>
 			</array>
 		</dict>
@@ -774,9 +802,13 @@
 								<key>Points</key>
 								<real>4</real>
 							</dict>
+						</array>
+						<array>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
 								<key>Name</key>
 								<string>handgun</string>
 								<key>Points</key>
@@ -859,6 +891,10 @@
 								<string>furnace hammer</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:*•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -873,6 +909,10 @@
 								<string>rivet gun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R10"•S3•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -926,6 +966,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -989,9 +1031,13 @@
 								<key>Points</key>
 								<real>4</real>
 							</dict>
+						</array>
+						<array>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
 								<key>Name</key>
 								<string>handgun</string>
 								<key>Points</key>
@@ -1422,7 +1468,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
+					<string>Heavy infantry (character); Ancestral Grudge, Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS6•BS4•S4•T5•W2•I3•A3•Ld9</string>
 					<key>Tallies</key>
@@ -1464,6 +1510,10 @@
 								<string>Grudge-settler</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1545,6 +1595,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1722,6 +1774,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2068,7 +2122,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -2355,6 +2411,10 @@
 								<string>clattergun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Dwarf Crafted, Move &amp; Shoot, Multiple Shots (D6), Quick Shot</string>
+								<key>Stats</key>
+								<string>R24"•S4•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2367,6 +2427,23 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>lightly armoured fuselage</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>heavy armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2400,7 +2477,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Extended Formation, Fire &amp; Flee, Fly (10), Hatred (Orcs &amp; Goblins), Hit &amp; Run, Impact Hits (D3), Magic Resistance (-1), Skirmishers, Swiftstride, Vanguard</string>
+					<string>Monstrous cavalry; Dispersed Formation, Fire &amp; Flee, Fly (10), Hatred (Orcs &amp; Goblins), Hit &amp; Run, Impact Hits (D3), Magic Resistance (-1), Skirmishers, Swiftstride, Vanguard</string>
 					<key>Stats</key>
 					<string>M1•WS4•BS4•S4•T4•W3•I2•A2•Ld9</string>
 					<key>Tallies</key>
@@ -2479,6 +2556,10 @@
 											<string>steam drill</string>
 											<key>Points</key>
 											<real>20</real>
+											<key>Special Rules</key>
+											<string>Furious Charge, Requires Two Hands, Strike Last, Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+3•AP-3</string>
 										</dict>
 									</array>
 								</array>
@@ -2501,6 +2582,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2568,6 +2651,10 @@
 								<string>blasting charges</string>
 								<key>Points</key>
 								<real>1</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Flaming Attacks, Quick Shot</string>
+								<key>Stats</key>
+								<string>R6"•S3•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -2672,6 +2759,10 @@
 								<string>clattergun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Dwarf Crafted, Move &amp; Shoot, Multiple Shots (D6), Quick Shot</string>
+								<key>Stats</key>
+								<string>R24"•S4•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2684,6 +2775,23 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>lightly armoured fuselage</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>heavy armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2755,18 +2863,30 @@
 								<string>steam gun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon</string>
+								<key>Stats</key>
+								<string>R:N/A•S3•AP-1</string>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>brimstone gun</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Special Rules</key>
+								<string>Dwarf Crafted, Flaming Attacks, Multiple Shots (D3+1), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S5•AP-2</string>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>clattergun</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Dwarf Crafted, Move &amp; Shoot, Multiple Shots (D6), Quick Shot</string>
+								<key>Stats</key>
+								<string>R24"•S4•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2779,6 +2899,23 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>armoured fuselage</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>full plate armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2798,7 +2935,7 @@
 						</dict>
 					</array>
 					<key>Maximum Size</key>
-					<integer>1</integer>
+					<integer>6</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
@@ -2808,7 +2945,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Dispersed Formation, Dive Bomb, Fire &amp; Flee, Fly (9), Hatred (Orcs &amp; Goblins), Impact Hits (D3), Magic Resistance (1), Skirmishers, Swiftstride, Vanguard</string>
+					<string>Monstrous cavalry; Dispersed Formation, Dive Bomb, Fire &amp; Flee, Fly (9), Impact Hits (D3), Skirmishers, Swiftstride, Vanguard</string>
 					<key>Stats</key>
 					<string>M1•WS4•BS3•S4•T5•W3•I2•A2•Ld9</string>
 					<key>Tallies</key>
@@ -3180,18 +3317,30 @@
 								<string>steam gun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon</string>
+								<key>Stats</key>
+								<string>R:N/A•S3•AP-1</string>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>brimstone gun</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Special Rules</key>
+								<string>Dwarf Crafted, Flaming Attacks, Multiple Shots (D3+1), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S5•AP-2</string>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>clattergun</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Dwarf Crafted, Move &amp; Shoot, Multiple Shots (D6), Quick Shot</string>
+								<key>Stats</key>
+								<string>R24"•S4•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3204,6 +3353,23 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>armoured fuselage</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>full plate armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3220,7 +3386,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous creature; Bombing Run, Close Order, Fly (8), Hatred (Orcs &amp; Goblins), Impact Hits (D3+1), Magic Resistance (1), Swiftstride</string>
+					<string>Monstrous creature; Bombing Run, Close Order, Fly (8), Impact Hits (D3+1), Swiftstride</string>
 					<key>Stats</key>
 					<string>M1•WS4•BS3•S4•T5•W4•I2•A2•Ld9</string>
 					<key>Tallies</key>
@@ -3636,6 +3802,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3983,6 +4151,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261213</integer>
 </dict>
 </plist>
