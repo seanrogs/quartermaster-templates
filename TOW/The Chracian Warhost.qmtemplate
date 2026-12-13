@@ -73,7 +73,7 @@
 					<key>Points</key>
 					<real>90</real>
 					<key>Special Rules</key>
-					<string>Magical Attacks, Monster Slayer, Requires Two Hands, Strike Last</string>
+					<string>Magical Attacks, Monster Slayer, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S+3•AP-4</string>
 				</dict>
@@ -184,6 +184,10 @@
 					<string>Circlet of Atrazar</string>
 					<key>Points</key>
 					<real>55</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not infantry, not cavalry</string>
+					</array>
 					<key>Stats</key>
 					<string>W+1</string>
 				</dict>
@@ -523,9 +527,13 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>spear</string>
+								<string>cavalry spear</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -550,6 +558,10 @@
 								<string>lance</string>
 								<key>Points</key>
 								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1022,7 +1034,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1501,10 +1513,6 @@
 								<string>Level 3 Wizard</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Loremaster</string>
-								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2165,7 +2173,7 @@
 								<key>Points</key>
 								<real>105</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value 4+; Close Order, Elven Reflexes, Fear, First Charge, Impact Hits (D6), Lion Cloak, Stubborn, Valour of Ages</string>
+								<string>Heavy chariot; Armour Value 4+; Close Order, Elven Reflexes, Fear, First Charge, Impact Hits (D6), Stubborn, Valour of Ages</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -2245,7 +2253,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Level 2 Wizard</string>
+								<string>Level 3 Wizard</string>
 								<key>Points</key>
 								<real>60</real>
 							</dict>
@@ -2360,7 +2368,7 @@
 								<key>Points</key>
 								<real>35</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Armour Bane (2); Armoured Hide (1); Beguiling Aura; Counter Charge; Magical Attacks; Stomp Attacks (1); Swiftstride</string>
+								<string>Monstrous cavalry; Armour Bane (2, Unicorn only), Armoured Hide (1), Beguiling Aura, Counter Charge, Magical Attacks, Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M10•WS4•BS-•S4•T-•W(+1)•I5•A2•Ld-</string>
 								<key>Tallies</key>
@@ -2508,9 +2516,13 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>spear</string>
+								<string>cavalry spear</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2535,6 +2547,10 @@
 								<string>lance</string>
 								<key>Points</key>
 								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3015,7 +3031,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -3343,7 +3359,7 @@
 								<key>Points</key>
 								<real>105</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value 4+; Close Order, Elven Reflexes, Fear, First Charge, Impact Hits (D6), Lion Cloak, Stubborn, Valour of Ages</string>
+								<string>Heavy chariot; Armour Value 4+; Close Order, Elven Reflexes, Fear, First Charge, Impact Hits (D6), Stubborn, Valour of Ages</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -3567,6 +3583,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3771,6 +3789,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3983,6 +4003,14 @@
 								<string>Chracian great blades</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>warbows</string>
+								<key>Points</key>
+								<real>1</real>
 							</dict>
 						</array>
 						<array>
@@ -4209,10 +4237,6 @@
 								<string>Veteran</string>
 								<key>Points</key>
 								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
 							</dict>
 						</array>
 					</array>
@@ -4389,10 +4413,6 @@
 								<string>Veteran</string>
 								<key>Points</key>
 								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
 							</dict>
 						</array>
 					</array>
@@ -4634,7 +4654,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Lion Guard Champion</string>
+								<string>Lion Guard Captain</string>
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
@@ -4713,31 +4733,6 @@
 								<string>heavy armour</string>
 								<key>Points</key>
 								<real>0</real>
-							</dict>
-						</array>
-					</array>
-					<key>Magic</key>
-					<array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>Valour of Ages</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Name</key>
-								<string>Veteran</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
 							</dict>
 						</array>
 					</array>
@@ -4943,7 +4938,7 @@
 										<key>Limit</key>
 										<real>50</real>
 										<key>Name</key>
-										<string>Magic Weapon</string>
+										<string>Magic Items</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5006,7 +5001,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1 per army</string>
 								</array>
 							</dict>
 						</array>
@@ -5018,7 +5013,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1 per army</string>
 								</array>
 							</dict>
 						</array>
@@ -5253,6 +5248,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
