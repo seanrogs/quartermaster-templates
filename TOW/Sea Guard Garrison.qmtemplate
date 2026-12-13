@@ -101,7 +101,7 @@
 					<key>Points</key>
 					<real>40</real>
 					<key>Special Rules</key>
-					<string>Magical Attacks, Multiple Wounds (D3)</string>
+					<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S+1•AP-1</string>
 				</dict>
@@ -184,6 +184,10 @@
 					<string>Circlet of Atrazar</string>
 					<key>Points</key>
 					<real>55</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not infantry, not cavalry</string>
+					</array>
 					<key>Stats</key>
 					<string>W+1</string>
 				</dict>
@@ -416,7 +420,6 @@
 						<string>Dragon Mage</string>
 						<string>High Elf Noble</string>
 						<string>Mage</string>
-						<string>Ishaya Vess</string>
 					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
@@ -839,7 +842,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular Infantry (character); Accomplished Archers, Ithilmar Weapons, Naval Discipline, Strike First*, Valour of Ages</string>
+					<string>Regular infantry (character); Accomplished Archers, Ithilmar Weapons, Naval Discipline, Strike First*, Valour of Ages</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS7•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -897,7 +900,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Level 2 Wizard</string>
+								<string>Level 3 Wizard</string>
 								<key>Points</key>
 								<real>60</real>
 							</dict>
@@ -1012,7 +1015,7 @@
 								<key>Points</key>
 								<real>35</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Armour Bane (2); Armoured Hide (1); Beguiling Aura; Counter Charge; Magical Attacks; Stomp Attacks (1); Swiftstride</string>
+								<string>Monstrous cavalry; Armour Bane (2, Unicorn only), Armoured Hide (1), Beguiling Aura, Counter Charge, Magical Attacks, Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M10•WS4•BS-•S4•T-•W(+1)•I5•A2•Ld-</string>
 								<key>Tallies</key>
@@ -1096,7 +1099,7 @@
 								<key>Name</key>
 								<string>Level 2 Wizard</string>
 								<key>Points</key>
-								<real>35</real>
+								<real>30</real>
 							</dict>
 						</array>
 						<array>
@@ -1224,7 +1227,7 @@
 					<key>Name</key>
 					<string>Dragon Mage</string>
 					<key>Points</key>
-					<real>350</real>
+					<real>275</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1354,9 +1357,13 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>spear</string>
+								<string>cavalry spear</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1381,6 +1388,10 @@
 								<string>lance</string>
 								<key>Points</key>
 								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1861,7 +1872,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -2258,10 +2269,6 @@
 								<string>Level 1 Wizard</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Loremaster</string>
-								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2784,7 +2791,7 @@
 			<key>Class</key>
 			<string>Core</string>
 			<key>Lower Limit</key>
-			<real>0.25</real>
+			<real>0.33</real>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -2828,6 +2835,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2903,10 +2912,6 @@
 						</array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
@@ -2979,7 +2984,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Close Order, Elven Reflexes, Martial Prowess, Naval Discipline</string>
+					<string>Regular infantry; Close Order, Elven Reflexes, Martial Prowess, Naval Discipline, Regimental Unit</string>
 					<key>Stats</key>
 					<string>M5•WS4•BS4•S3•T3•W1•I4•A1•Ld8</string>
 					<key>Tallies</key>
@@ -3716,6 +3721,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4115,7 +4122,7 @@
 				</dict>
 			</array>
 			<key>Upper Limit</key>
-			<real>0.25</real>
+			<real>0.33</real>
 		</dict>
 		<dict>
 			<key>Class</key>
@@ -4157,6 +4164,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

@@ -172,6 +172,10 @@
 					<string>Circlet of Atrazar</string>
 					<key>Points</key>
 					<real>55</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not infantry, not cavalry</string>
+					</array>
 					<key>Stats</key>
 					<string>W+1</string>
 				</dict>
@@ -5122,7 +5126,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Level 2 Wizard</string>
+								<string>Level 3 Wizard</string>
 								<key>Points</key>
 								<real>60</real>
 							</dict>
@@ -5237,7 +5241,7 @@
 								<key>Points</key>
 								<real>35</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Armour Bane (2); Armoured Hide (1); Beguiling Aura; Counter Charge; Magical Attacks; Stomp Attacks (1); Swiftstride</string>
+								<string>Monstrous cavalry; Armour Bane (2, Unicorn only), Armoured Hide (1), Beguiling Aura, Counter Charge, Magical Attacks, Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M10•WS4•BS-•S4•T-•W(+1)•I5•A2•Ld-</string>
 								<key>Tallies</key>
@@ -5429,7 +5433,7 @@
 								<key>Points</key>
 								<real>105</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value 4+; Close Order, Elven Reflexes, Fear, First Charge, Impact Hits (D6), Lion Cloak, Stubborn, Valour of Ages</string>
+								<string>Heavy chariot; Armour Value 4+; Close Order, Elven Reflexes, Fear, First Charge, Impact Hits (D6), Stubborn, Valour of Ages</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -8348,6 +8352,10 @@
 								<string>eagle-eye bolt thrower</string>
 								<key>Points</key>
 								<real>25</real>
+								<key>Special Rules</key>
+								<string>Cumbersome, Multiple Wounds (D3)</string>
+								<key>Stats</key>
+								<string>R24"•S5•AP-3</string>
 							</dict>
 						</array>
 					</array>
@@ -8907,6 +8915,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261213</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
