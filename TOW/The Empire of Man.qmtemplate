@@ -220,6 +220,18 @@
 					<key>Category</key>
 					<string>Magic Standard</string>
 					<key>Name</key>
+					<string>Banner of the Knights Panther</string>
+					<key>Points</key>
+					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Order of the Knights Panther Battle Standard Bearer</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Magic Standard</string>
+					<key>Name</key>
 					<string>Tapestry of Sigmar’s Triumph</string>
 					<key>Points</key>
 					<real>40</real>
@@ -995,7 +1007,7 @@
 					<key>Name</key>
 					<string>General Hans Von Löwenhacke</string>
 					<key>Points</key>
-					<real>90</real>
+					<real>190</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3156,6 +3168,22 @@
 								<array>
 									<string>mounted</string>
 								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>wolf hammer</string>
+								<key>Points</key>
+								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Order of the White Wolf</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Requires Two Hands, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S+1•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -9126,17 +9154,13 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>grenade launching blunderbuss</string>
+											<string>brace of pistols</string>
 											<key>Points</key>
-											<real>5</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>repeater handgun</string>
-											<key>Points</key>
-											<real>5</real>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>crossbows</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -9144,7 +9168,11 @@
 											<key>Name</key>
 											<string>repeater pistol</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>crossbows</string>
+											</array>
 										</dict>
 									</array>
 								</array>
@@ -9410,10 +9438,6 @@
 								<string>wolf hammers</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Order of the White Wolf</string>
-								</array>
 								<key>Special Rules</key>
 								<string>Requires Two Hands, Notes</string>
 								<key>Stats</key>
@@ -10144,7 +10168,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M6•WS3•BS2•S4•T4•W3•I2•A4•Ld7</string>
+								<string>M6•WS3•BS4•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
 						</array>
 					</array>
@@ -10251,7 +10275,7 @@
 					<key>Special Rules</key>
 					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Impact Hits (1), Mercenaries, Motley Crew, Ogre Charge</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS2•S4•T4•W3•I2•A3•Ld7</string>
+					<string>M6•WS3•BS3•S4•T4•W3•I2•A3•Ld7</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -10499,6 +10523,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261213</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

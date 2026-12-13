@@ -236,6 +236,18 @@
 					<key>Category</key>
 					<string>Magic Standard</string>
 					<key>Name</key>
+					<string>Banner of the Knights Panther</string>
+					<key>Points</key>
+					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Order of the Knights Panther Battle Standard Bearer</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Magic Standard</string>
+					<key>Name</key>
 					<string>Tapestry of Sigmar’s Triumph</string>
 					<key>Points</key>
 					<real>40</real>
@@ -370,7 +382,7 @@
 					<key>Category</key>
 					<string>Arcane Item</string>
 					<key>Name</key>
-					<string>Time of Midnight</string>
+					<string>Tome of Midnight</string>
 					<key>Points</key>
 					<real>30</real>
 				</dict>
@@ -694,7 +706,7 @@
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Counter Charge; First Charge; Fly (10); Swiftstride</string>
+								<string>Monstrous cavalry; Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
 								<string>M8•WS3•BS-•S4•T-•W(+1)•I4•A2•Ld-</string>
 								<key>Tallies</key>
@@ -1023,7 +1035,7 @@
 					<key>Name</key>
 					<string>General Hans Von Löwenhacke</string>
 					<key>Points</key>
-					<real>90</real>
+					<real>190</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1611,7 +1623,7 @@
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Counter Charge; First Charge; Fly (10); Swiftstride</string>
+								<string>Monstrous cavalry; Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
 								<string>M8•WS3•BS-•S4•T-•W(+1)•I4•A2•Ld-</string>
 								<key>Tallies</key>
@@ -1972,7 +1984,7 @@
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Counter Charge; First Charge; Fly (10); Swiftstride</string>
+								<string>Monstrous cavalry; Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
 								<string>M8•WS3•BS-•S4•T-•W(+1)•I4•A2•Ld-</string>
 								<key>Tallies</key>
@@ -2014,8 +2026,20 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
+								<key>Name</key>
+								<string>Suffer Not…</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
 								<key>Name</key>
 								<string>Suffer Not The Witch</string>
 								<key>Points</key>
@@ -2239,7 +2263,7 @@
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Counter Charge; First Charge; Fly (10); Swiftstride</string>
+								<string>Monstrous cavalry; Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
 								<string>M8•WS3•BS-•S4•T-•W(+1)•I4•A2•Ld-</string>
 								<key>Tallies</key>
@@ -2261,7 +2285,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Immune to Psychology, Killing Blow, Suffer Not</string>
+					<string>Regular infantry (character); Immune to Psychology, Killing Blow, Suffer Not…</string>
 					<key>Stats</key>
 					<string>M4•WS4•BS4•S4•T4•W2•I5•A2•Ld8</string>
 					<key>Tallies</key>
@@ -2962,8 +2986,6 @@
 									</dict>
 								</array>
 							</array>
-							<key>Lower Limit</key>
-							<integer>1</integer>
 							<key>Magic</key>
 							<array>
 								<array>
@@ -3001,7 +3023,7 @@
 							<key>Plural Name</key>
 							<string>State Missile Troopers</string>
 							<key>Points</key>
-							<real>5</real>
+							<real>7</real>
 							<key>Prerequisite</key>
 							<array>
 								<string>1-2 State Missile Troops and/or Swordsmen</string>
@@ -3086,6 +3108,10 @@
 								</array>
 								<array>
 									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
 										<key>Name</key>
 										<string>shields</string>
 										<key>Points</key>
@@ -3093,8 +3119,6 @@
 									</dict>
 								</array>
 							</array>
-							<key>Lower Limit</key>
-							<integer>1</integer>
 							<key>Magic Items</key>
 							<array>
 								<dict>
@@ -3210,14 +3234,12 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>halberds</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-							<dict>
-								<key>Name</key>
-								<string>thrusting spears</string>
 								<key>Points</key>
 								<real>1</real>
 							</dict>
@@ -3377,8 +3399,6 @@
 									</dict>
 								</array>
 							</array>
-							<key>Lower Limit</key>
-							<integer>1</integer>
 							<key>Magic</key>
 							<array>
 								<array>
@@ -3416,7 +3436,7 @@
 							<key>Plural Name</key>
 							<string>State Missile Troopers</string>
 							<key>Points</key>
-							<real>5</real>
+							<real>7</real>
 							<key>Prerequisite</key>
 							<array>
 								<string>1-2 State Missile Troops and/or Swordsmen</string>
@@ -3501,6 +3521,10 @@
 								</array>
 								<array>
 									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
 										<key>Name</key>
 										<string>shields</string>
 										<key>Points</key>
@@ -3508,8 +3532,6 @@
 									</dict>
 								</array>
 							</array>
-							<key>Lower Limit</key>
-							<integer>1</integer>
 							<key>Magic Items</key>
 							<array>
 								<dict>
@@ -4006,7 +4028,7 @@
 					<key>Plural Name</key>
 					<string>Free Company Militia Fighters</string>
 					<key>Points</key>
-					<real>5</real>
+					<real>6</real>
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
@@ -4213,11 +4235,11 @@
 							<key>Plural Name</key>
 							<string>Free Company Militia Fighters</string>
 							<key>Points</key>
-							<real>5</real>
+							<real>6</real>
 							<key>Size</key>
 							<integer>5</integer>
 							<key>Special Rules</key>
-							<string>Regular infantry; Detachment, Horde, Impetuous, Levies, Open Order, Warband</string>
+							<string>Regular infantry; Detachment, Furious Charge, Horde, Impetuous, Levies, Open Order, Warband</string>
 							<key>Stats</key>
 							<string>M4•WS3•BS3•S3•T3•W1•I3•A1•Ld6</string>
 							<key>Tallies</key>
@@ -4428,6 +4450,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5097,16 +5121,8 @@
 						</array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
 								<key>Equipped</key>
 								<true/>
-								<key>Name</key>
-								<string>shields</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
 								<key>Name</key>
 								<string>shields, great weapons</string>
 								<key>Points</key>
@@ -5728,17 +5744,13 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>grenade launching blunderbuss</string>
+											<string>brace of pistols</string>
 											<key>Points</key>
-											<real>5</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>repeater handgun</string>
-											<key>Points</key>
-											<real>5</real>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>crossbows</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -5746,7 +5758,11 @@
 											<key>Name</key>
 											<string>repeater pistol</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>crossbows</string>
+											</array>
 										</dict>
 									</array>
 								</array>
@@ -5984,7 +6000,7 @@
 								<key>Name</key>
 								<string>Gun Limbers</string>
 								<key>Points</key>
-								<real>10</real>
+								<real>15</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>0-1 per 1,000 points</string>
@@ -6279,7 +6295,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M6•WS3•BS2•S4•T4•W3•I2•A4•Ld7</string>
+								<string>M6•WS3•BS4•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
 						</array>
 					</array>
@@ -6386,7 +6402,7 @@
 					<key>Special Rules</key>
 					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Impact Hits (1), Mercenaries, Motley Crew, Ogre Charge</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS2•S4•T4•W3•I2•A3•Ld7</string>
+					<string>M6•WS3•BS3•S4•T4•W3•I2•A3•Ld7</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -6705,6 +6721,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
