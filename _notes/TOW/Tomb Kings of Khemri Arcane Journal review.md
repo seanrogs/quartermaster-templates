@@ -6,7 +6,8 @@ Each Army of Infamy unit was compared in full with the same unit in the Tomb Kin
 
 ## Errata and FAQ check
 
-- There are no Tomb Kings errata.
+- **Tomb Guard Chariots:** the errata change their points to 49, which the template already had (see item 26).
+- The other errata (Sepulchral Animus, the Flail of Conquered Kings' notes, Stone Shaper) change rules text that the templates don't record.
 - **Tomb Guard Chariots:** the FAQ says their shields don't improve the Armour Value. Royal Host has Armour Value 4+, which is right.
 - The other FAQ answers (raising the dead, Royal Heralds, Eternal Taskmaster, Necrosphinx, Casket of Souls, Skirmishers, Terrors Below) don't affect the templates.
 
@@ -62,7 +63,7 @@ The Army of Infamy differences that the Journal explains, and which are right:
 23. **Royal Herald:** "Battle Standard" should be "Battle Standard Bearer".
 24. **Necropolis Knights:** rules typo "Khopesh,; Nehekharan Undead".
 25. **Khemrian Warsphinx:** the Tomb Guard Crew have light armour where they should have shortbows; additional crew cost 0 where they should cost +10 each; envenomed sting and fiery roar have no profiles.
-26. **Tomb Guard Chariots:** 49 points should be 53.
+26. **Tomb Guard Chariots:** the Journal prints 53 points, but the errata change it to 49, which the template had. It was briefly changed to 53 and is back at 49.
 27. **Skeleton Infantry Cohort:** the Master of Arms has I2; it should be I3. Its Skeleton Archers detachment is labelled "Detachment for Skeleton Warriors"; it should say Skeleton Infantry Cohort.
 28. **Skeleton Cavalry Cohort:** the Royal Host Horse Archer has BS2; it should be BS3. The Master of Horse has M4; it should be M-.
 29. **Items:** the Journal weapons have no profiles or prerequisites. Copy them from the Grand Army: Crook & Flail of Radiance, Destroyer of Eternities, Flail of Skulls, Phakth’s Blades of Justice, Serpent Staff and The Conqueror’s Blade. The Blade of Antarhak needs 'R:Combat•S:S+1•AP-1', "Magical Attacks, Notes".
