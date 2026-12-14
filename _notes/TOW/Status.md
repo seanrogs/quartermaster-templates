@@ -90,7 +90,8 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Great Eagle Unit Strength sets Use Size, as High Elf Realms does.
   - Allowlisted: Kinbands of Fyr Darric Shadowdancers gain Dances of Loec (Battle March, Servants of Loec).
   - Checked against Forces of Fantasy and its errata, the Wood Elf Journal (read as page images), River of Bones and Battle March: every profile, weapon, option cost and composition matches. Orion (T6, 405, no Fear) and Araloth (150) follow the Journal errata.
-  - Not checked: the Beast Keeper’s points and Leadership are cut off in the Journal photo (template: 11 points, Ld8).
+  - Re-checked against the full Journal (“Wood Elf Realms.pdf”, replacing a photographed copy): the Beast Keeper (11 points, Ld8), item costs and the Army of Infamy rule costs match.
+  - **Host of Talsyn:** In Tune With Nature lets Wood Elf Mages, Treeman Ancients and Branchwraiths know the Lore of the Wilds. The Spellweaver, Spellsinger, Treeman Ancient and Branchwraith gain it as a lore choice.
 
 ## Open questions
 
