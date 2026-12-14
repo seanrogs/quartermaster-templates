@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Bretonnia and Tomb Kings go first (user, 2026-12-15). The order after that isn�
 | 2 | Tomb Kings | Tomb Kings of Khemri, Mortuary Cult, Nehekharan Royal Host, Barrow Kingdoms | 47 | done | done | done | to do | done |
 | 3 | System | TOW.qmsystem | 19 | | | | | |
 | 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
-| 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 67 | | | | | |
+| 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 83 | done | done | done | to do | done |
 | 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | | | | | |
 | 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
 | 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | | | | | |
@@ -64,6 +64,16 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - The Flail of Conquered Kings gains “Notes”: the book’s note limits its Strength bonus to the first round.
   - Every other existing profile matches Ravening Hordes or the Journal. The Ravening Hordes review’s Tomb Kings fixes were all found in the templates.
   - Stat check: **Settra** had the wrong profile in the Grand Army, Royal Host and Barrow Kingdoms (M4•WS6•S5•W4•I4•A4); the Journal prints M-•WS7•BS3•S6•T5•W-•I3•A5•Ld10, as a chariot. The Royal Host’s **Master of Horse** had I2; the Journal prints I3. Every other profile and option cost matches, after errata (Tomb Guard Chariots 49 points). All four compositions match their lists.
+
+- **Empire** (2026-12-15):
+  - Mechanical fixes: S+N Strength (Beast Reaver), Extra Attacks (+D3) (Pearl Daggers), and free crew Counts (War Altar and War Wagon horses, War Wagon Crew).
+  - Harald Gemunsen gains Maximum 1 in the Grand Army.
+  - City-state of Nuln: Squintsoffen’s Marvellous Magnifier is printed with “*”; its name now ends in “*”, matching its Multiple.
+  - Army-only items lose their army-name prerequisites (Von Trickschotte’s Wondrous Arquebus, the Banner of the Free State of Nuln, the Magnifier, the Blade of Silvered Steel and the Shield of the Gorgon).
+  - City-state of Nuln composition: War Wagons are unlimited Special choices (the 0-1 per 1,000 points limit is the Grand Army’s, in Engines of Destruction), and the Steam Tank counts towards the 0-2 Rare war machines per 1,000 points.
+  - Allowlisted, citing the reviews: Knightly Order’s order options and trait prerequisites, its mercenary White Wolf knights, Nuln’s handgun-only missile detachments, and Witchfinders’ Crusade’s Pious Fury rules.
+  - Stat check: every profile and option cost matches Forces of Fantasy, its errata or the Journal (read as page images where OCR failed). Imperial Dwarf Mercenaries come from the Dwarfen Mountain Holds Journal and are checked with Dwarfs.
+  - Von Trickschotte’s Wondrous Arquebus has Magical Attacks, which the Journal’s profile omits; kept, since attacks made with a magic weapon are magical.
 
 ## Open questions
 

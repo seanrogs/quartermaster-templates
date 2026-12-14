@@ -103,13 +103,15 @@ def key(name):
 
 def loose(a, b):
     a, b = key(a), key(b)
+    a, b = (re.sub(r'\btrooper\b', 'troop', x) for x in (a, b))  # "State Trooper" rows under "State Troops"
     return a == b or a.replace('men', 'man') == b.replace('men', 'man')
 
 
 def unit_tables(texts, unit_name):
     """Stat tables printed under a heading that names the unit: lists of rows."""
     tables = []
-    head = re.compile(r'(?:^\s*|\s{3,})' + r'\s+'.join(map(re.escape, unit_name.split())) + r'(?:\s{3,}|\s*$)',
+    # the heading may be the plural ("State Troops") and may share its line with the column header
+    head = re.compile(r'(?:^\s*|\s{3,})' + r'\s+'.join(map(re.escape, unit_name.split())) + r's?(?:\s{3,}|\s*$)',
                       re.IGNORECASE)
     for title, text in texts:
         lines = text.split('\n')
@@ -293,7 +295,8 @@ def allowance_lines(texts, unit_name):
     for title, text in texts:
         for m in re.finditer(r'([^\n•]{0,60}?)may purchase (magic items|a magic standard) (?:worth )?up to[^\d\n]*(\d+)',
                              text):
-            if word.search(m.group(1)):
+            # "A Priest of Ulric may…", not "A High Priest of Ulric may…"
+            if re.search(r'(?:^|[•\s]An? |^\s*)' + re.escape(unit_name) + r's?\s*$', m.group(1), re.IGNORECASE):
                 out.append(('Magic Items' if 'items' in m.group(2) else 'Magic Standard', int(m.group(3))))
     return out
 
@@ -325,7 +328,8 @@ def check_options(name, T):
             if not pts or len(op) > 1 and k != 'Mount':
                 continue
             nm = re.sub(r'^\d+ ', '', o['Name']).lower()
-            hits = [(t, txt, p) for t, txt, p in lines if re.search(r'\b' + re.escape(nm) + r'\b', txt.lower())]
+            hits = [(t, txt, p) for t, txt, p in lines if re.search(r'\b' + re.escape(nm) + r'\b', txt.lower())
+                    and 'may purchase' not in txt]
             if not hits:
                 unmatched.append(' > '.join([u['Name']] + op))
             else:
