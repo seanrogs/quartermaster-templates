@@ -27,7 +27,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Monster Slayer, Requires Two Hands, Strike Last</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP-2</string>
+					<string>R:Combat•S+3•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -51,7 +51,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R30"•S:S+1•AP-</string>
+					<string>R30"•S+1•AP-</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -73,7 +73,7 @@
 					<key>Points</key>
 					<real>50</real>
 					<key>Special Rules</key>
-					<string>Cumbersome, Magical Attacks, Multiple Wounds (D3), Through &amp; Through</string>
+					<string>Cumbersome, Magical Attacks, Multiple Wounds (D3), Through &amp; Through, Notes</string>
 					<key>Stats</key>
 					<string>R30"•S5•AP-3</string>
 				</dict>
@@ -91,7 +91,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Strike First, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP-4</string>
+					<string>R:Combat•S+3•AP-4</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -101,9 +101,9 @@
 					<key>Points</key>
 					<real>40</real>
 					<key>Special Rules</key>
-					<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
+					<string>Magical Attacks, Multiple Wounds (D3)</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -335,7 +335,7 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Ring of Fury</string>
+					<string>Ring of Fury*</string>
 					<key>Points</key>
 					<real>25</real>
 				</dict>
@@ -595,7 +595,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -647,7 +647,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1675,7 +1675,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1685,7 +1685,7 @@
 											<key>Points</key>
 											<real>0</real>
 											<key>Stats</key>
-											<string>M-•WS3•BS3•S3•T-•W-•I4•A1•Ld8</string>
+											<string>M-•WS4•BS4•S3•T-•W-•I4•A1•Ld8</string>
 										</dict>
 									</array>
 									<array>
@@ -1727,7 +1727,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1881,7 +1881,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1933,7 +1933,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2420,7 +2420,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2472,7 +2472,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2604,7 +2604,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Magical Attacks, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+1•AP-2</string>
+								<string>R:Combat•S+1•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3874,7 +3874,7 @@
 								<key>Special Rules</key>
 								<string>Strike Last, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-2</string>
+								<string>R:Combat•S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3957,26 +3957,6 @@
 			<key>Upper Limit</key>
 			<real>0.33</real>
 		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Mercenaries</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
-		</dict>
 	</array>
 	<key>Role Comparisons</key>
 	<array>
@@ -3997,6 +3977,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261214</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>
