@@ -86,7 +86,7 @@
 					<key>Category</key>
 					<string>Magic Armour</string>
 					<key>Name</key>
-					<string>The Accursed Armor</string>
+					<string>The Accursed Armour</string>
 					<key>Points</key>
 					<real>30</real>
 					<key>Prerequisite</key>
@@ -151,14 +151,14 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Wight Lord Battle Standard Bearer</string>
+						<string>no Dark Vitality</string>
 					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
 					<string>Magic Standard</string>
 					<key>Name</key>
-					<string>Standard of Hellish Vigor</string>
+					<string>Standard of Hellish Vigour</string>
 					<key>Points</key>
 					<real>40</real>
 				</dict>
@@ -200,7 +200,7 @@
 					<real>35</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Necromancers</string>
+						<string>Necromancers/Wights</string>
 					</array>
 				</dict>
 				<dict>
@@ -239,6 +239,10 @@
 					<string>Sceptre de Noirot</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Master Necromancer</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -249,6 +253,10 @@
 					<string>Spell Familiar*</string>
 					<key>Points</key>
 					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per Wizard</string>
+					</array>
 				</dict>
 			</array>
 		</dict>
@@ -266,6 +274,10 @@
 					<string>Red Fury</string>
 					<key>Points</key>
 					<real>50</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Level 1 Wizard Vampires</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -681,7 +693,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -732,6 +744,10 @@
 											<string>hand weapons and spectral lances</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1), Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+2•AP-2</string>
 										</dict>
 									</array>
 								</array>
@@ -784,6 +800,10 @@
 											<string>poisonous tail</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Poisoned Attacks, Strike First, Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP:N/A</string>
 										</dict>
 									</array>
 									<array>
@@ -811,7 +831,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>6</real>
+										<real>7</real>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -850,6 +870,10 @@
 											<string>pestilential breath</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Breath Weapon</string>
+											<key>Stats</key>
+											<string>R:N/A•S2•AP-3</string>
 										</dict>
 									</array>
 									<array>
@@ -877,7 +901,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>7</real>
+										<real>8</real>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -1107,7 +1131,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1158,6 +1182,10 @@
 											<string>hand weapons and spectral lances</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1), Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+2•AP-2</string>
 										</dict>
 									</array>
 								</array>
@@ -1210,6 +1238,10 @@
 											<string>poisonous tail</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Poisoned Attacks, Strike First, Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP:N/A</string>
 										</dict>
 									</array>
 									<array>
@@ -1276,6 +1308,10 @@
 											<string>pestilential breath</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Breath Weapon</string>
+											<key>Stats</key>
+											<string>R:N/A•S2•AP-3</string>
 										</dict>
 									</array>
 									<array>
@@ -1579,6 +1615,10 @@
 											<string>filth-encrusted talons</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1), Poisoned Attacks</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 									<array>
@@ -1593,6 +1633,10 @@
 											<string>rancid maw</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-2</string>
 										</dict>
 									</array>
 									<array>
@@ -1605,6 +1649,23 @@
 											<real>1</real>
 											<key>Name</key>
 											<string>scaly skin</string>
+											<key>Options</key>
+											<array>
+												<array>
+													<dict>
+														<key>Count</key>
+														<integer>1</integer>
+														<key>Default</key>
+														<true/>
+														<key>Maximum</key>
+														<real>1</real>
+														<key>Name</key>
+														<string>heavy armour</string>
+														<key>Points</key>
+														<real>0</real>
+													</dict>
+												</array>
+											</array>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -1613,7 +1674,7 @@
 								<key>Points</key>
 								<real>185</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Carrion Feeders, Close Order, Fly (9), Large Target, Necromantic Undead, Stomp Attacks (D6), Swiftstride, Terror, Wailing Dirge (-2)</string>
+								<string>Behemoth; Close Order, Fly (9), Indomitable (1), Infested, Large Target, Necromantic Undead, Regeneration (5+), Stomp Attacks (D6), Swiftstride, Terror, Wailing Dirge (-2)</string>
 								<key>Stats</key>
 								<string>M6•WS3•BS-•S5•T(+1)•W(+5)•I3•A4•Ld-</string>
 								<key>Tallies</key>
@@ -1832,7 +1893,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Indomitable (1), Killing Blow, Necromantic Undead, Regeneration (5+)</string>
+					<string>Regular infantry (character); Indomitable (1), Killing Blow, Necromantic Undead, Regeneration (5+)</string>
 					<key>Stats</key>
 					<string>M4•WS5•BS0•S5•T5•W3•I4•A3•Ld9</string>
 					<key>Tallies</key>
@@ -2252,7 +2313,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2303,6 +2364,10 @@
 											<string>hand weapons and spectral lances</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1), Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+2•AP-2</string>
 										</dict>
 									</array>
 								</array>
@@ -2600,6 +2665,15 @@
 								<string>Heavy chariot; Armour Value 4+; Close Order, Dark Vitality, First Charge, Impact Hits (D3+1), Indomitable (1), Necromantic Undead, Random Attacks (The Restless Dead only), Regeneration (6+), Vigor Mortis</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>3</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -2869,6 +2943,10 @@
 								<string>spectral scythe</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP:N/A</string>
 							</dict>
 						</array>
 					</array>
@@ -3507,7 +3585,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Implacable Defense</string>
+								<string>Implacable Defence</string>
 								<key>Points</key>
 								<real>1</real>
 								<key>Prerequisite</key>
@@ -3685,7 +3763,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Mount</key>
 					<array>
 						<array>
@@ -3737,7 +3815,7 @@
 					<key>Points</key>
 					<real>24</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Special Rules</key>
 					<string>Heavy cavalry; Cleaving Blow (Black Knights &amp; Hell Knight only), Close Order, First Charge, Necromantic Undead, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
@@ -3883,7 +3961,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Save 4+; Close Order, Dark Vitality, First Charge, Impact Hits (D3+1), Indomitable (1), Necromantic Undead, Random Attacks (The Restless Dead only), Regeneration (6+), Vigor Mortis</string>
+					<string>Heavy chariot; Armour Value 4+; Close Order, Dark Vitality, First Charge, Impact Hits (D3+1), Indomitable (1), Necromantic Undead, Random Attacks (The Restless Dead only), Regeneration (6+), Vigor Mortis</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -4049,7 +4127,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Implacable Defense</string>
+								<string>Implacable Defence</string>
 								<key>Points</key>
 								<real>1</real>
 								<key>Prerequisite</key>
@@ -4225,7 +4303,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Mount</key>
 					<array>
 						<array>
@@ -4277,7 +4355,7 @@
 					<key>Points</key>
 					<real>24</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Special Rules</key>
 					<string>Heavy cavalry; Cleaving Blow (Black Knights &amp; Hell Knight only), Close Order, First Charge, Necromantic Undead, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
@@ -4324,6 +4402,10 @@
 								<string>filth-encrusted claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4940,6 +5022,10 @@
 								<string>filth-encrusted talons</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Poisoned Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4954,6 +5040,10 @@
 								<string>rancid maw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4966,6 +5056,23 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>scaly skin</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>heavy armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -5131,6 +5238,10 @@
 								<string>filth-encrusted talons</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Poisoned Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -5145,6 +5256,10 @@
 								<string>rancid maw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -5453,6 +5568,10 @@
 											<string>Spectral scythe</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP:N/A</string>
 										</dict>
 									</array>
 								</array>
@@ -5496,21 +5615,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Equipment</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Armour Save 3+</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-					</array>
 					<key>Limit Per Points</key>
 					<real>1000</real>
 					<key>Maximum Size</key>
@@ -5524,7 +5628,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Close Order, First Charge, Impact Hits (D6+2), Indomitable (1), Magical Attacks, Necromantic Undead, Regeneration (6+), Spectral Coach, Terror</string>
+					<string>Heavy chariot; Armour Value 3+; Close Order, First Charge, Impact Hits (D6+2), Indomitable (1), Magical Attacks, Necromantic Undead, Regeneration (6+), Spectral Coach, Terror</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S5•T6•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -5916,6 +6020,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
