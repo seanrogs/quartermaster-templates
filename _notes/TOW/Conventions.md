@@ -36,6 +36,7 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
   - “Regular infantry”, “Heavy cavalry”, “Monstrous creature”, “War machine”, “War beasts”.
   - Characters add “(character)”; named characters add “(named character)”.
   - Prince Ulther’s Dragon Company is “Heavy infantry (named character)” on purpose, though it’s a unit (user, 2026-12-15).
+- **Rider Movement:** cavalry riders have M “-”, except the Marauder Tribe Huscarls, which keep the Journal’s M4 (user, 2026-12-15).
 - **Named rules only:** Special Rules list only named rules, never summaries or paraphrases. A constraint that can’t be modelled becomes a structural limit or is left out. It never goes into Special Rules.
 - **Army-wide rules** (Mercenaries, the army’s own special rules) aren’t added to each unit (Empire AJ review #17; Bretonnia AJ review).
 - **Items don’t list the rules they grant.** Rulebook and Battle March items such as Banner of Iron Resolve leave out the rule they give (System file review).
