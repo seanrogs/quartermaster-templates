@@ -51,6 +51,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Mechanical fixes: S+N Strength, Extra Attacks (+D6) and Hatred (all enemies) in all three templates.
   - Every Army of Infamy Special Rules difference is a vow or Crusader’s Zeal change the Journal explains; recorded in the allowlist.
   - Every existing profile matches Forces of Fantasy or the Journal.
+  - Frontier Axe and Wyrmbreath Vial lose “Notes”: their notes only limit them to Bretonnian Exiles.
 - **Tomb Kings** (2026-12-15):
   - Mechanical fixes: S+N Strength, Extra Attacks (+D3), and free crew Counts (Skeletal Steeds, Tomb Guard Crew) in all four templates.
   - Barrow Kingdoms: the Tomb Guard’s archer detachments were labelled “Detachment for Skeleton Warriors”; now “Detachment for Tomb Guard”.
@@ -60,7 +61,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
 
 ## Open questions
 
-- **“Notes” for restriction-only notes:** some book notes only say who may take a weapon (Serpent Staff: “Liche Priests only”; Crook & Flail of Radiance: “Monarchs of Nehekhara only”). Those profiles have no “Notes”, but the Frontier Axe and Wyrmbreath Vial, whose notes are also only restrictions, do. Should restriction-only notes get “Notes”?
+None.
 
 ## Before merging
 
