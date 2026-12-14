@@ -57,7 +57,7 @@
 					<key>Category</key>
 					<string>Magic Weapon</string>
 					<key>Name</key>
-					<string>Wallopa’s One Hit Wunda</string>
+					<string>Wollopa’s One Hit Wunda</string>
 					<key>Points</key>
 					<real>15</real>
 					<key>Prerequisite</key>
@@ -159,6 +159,8 @@
 					<array>
 						<string>Black Orc Boss / Orc Boss, infantry/cavalry/chariot</string>
 					</array>
+					<key>Stats</key>
+					<string>T+1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -295,7 +297,7 @@
 					<key>Category</key>
 					<string>Enchanted Item</string>
 					<key>Name</key>
-					<string>Big Boss ‘At</string>
+					<string>Big Boss ’At</string>
 					<key>Points</key>
 					<real>50</real>
 				</dict>
@@ -305,7 +307,7 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>‘Eadbuttin’ ‘At*</string>
+					<string>’Eadbuttin’ ’At*</string>
 					<key>Points</key>
 					<real>15</real>
 				</dict>
@@ -1113,6 +1115,10 @@
 								<string>Bog-wood staff</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Requires Two Hands, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1214,85 +1220,6 @@
 					<integer>1</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
-					<key>Mount</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>War Boar</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>tusks</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>16</real>
-								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge</string>
-								<key>Stats</key>
-								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Wyvern</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>venomous tail</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>130</real>
-								<key>Special Rules</key>
-								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
-								<key>Stats</key>
-								<string>M4•WS5•BS-•S6•T(+1)•W(+4)•I3•A3•Ld-</string>
-							</dict>
-						</array>
-					</array>
 					<key>Name</key>
 					<string>Ogdruz Swampdigga</string>
 					<key>Points</key>
@@ -2131,18 +2058,6 @@
 										<dict>
 											<key>Count</key>
 											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2231,8 +2146,45 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Da Skull Smasha</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>hammer</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Magical Attacks</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+2•AP-1</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>pick</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Magical Attacks, Multiple Wounds (2)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-2</string>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Notes</string>
 							</dict>
 						</array>
 						<array>
@@ -2622,18 +2574,6 @@
 										<dict>
 											<key>Count</key>
 											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2903,18 +2843,6 @@
 											<string>shortbows</string>
 											<key>Points</key>
 											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
 										</dict>
 									</array>
 									<array>
@@ -3326,18 +3254,6 @@
 										<dict>
 											<key>Count</key>
 											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3418,12 +3334,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -3446,6 +3360,10 @@
 								<string>swamp breath</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon, Notes</string>
+								<key>Stats</key>
+								<string>R:N/A•S3•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3484,7 +3402,7 @@
 								<key>Name</key>
 								<string>Level 2 Wizard</string>
 								<key>Points</key>
-								<real>30</real>
+								<real>35</real>
 							</dict>
 						</array>
 						<array>
@@ -3610,12 +3528,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -3634,6 +3550,23 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3723,12 +3656,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -3747,6 +3678,23 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3836,12 +3784,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -3860,6 +3806,23 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3973,6 +3936,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4121,7 +4086,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Big ‘Uns</string>
+								<string>Big ’Uns</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -4223,6 +4188,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4356,7 +4323,7 @@
 								<real>0</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1</string>
+									<string>0-1 per 1,000 points</string>
 								</array>
 							</dict>
 						</array>
@@ -4432,6 +4399,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4491,6 +4460,18 @@
 								<string>light armour</string>
 								<key>Points</key>
 								<real>1</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>shields</string>
+								<key>Points</key>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -4597,6 +4578,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4809,12 +4792,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -4833,6 +4814,23 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -4918,12 +4916,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -4942,6 +4938,23 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -5027,12 +5040,10 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>Troll vomit</string>
 								<key>Points</key>
@@ -5051,6 +5062,23 @@
 								<true/>
 								<key>Name</key>
 								<string>calloused hides</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>light armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -5131,7 +5159,7 @@
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
-								<string>2 Goblin Crew</string>
+								<string>3 Goblin Crew</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -5175,6 +5203,18 @@
 								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS2•BS3•S3•T-•W-•I3•A1•Ld6</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>standard bearer</string>
+								<key>Points</key>
+								<real>5</real>
 							</dict>
 						</array>
 					</array>
@@ -5276,6 +5316,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5376,7 +5418,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Big ‘Uns</string>
+								<string>Big ’Uns</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -5715,7 +5757,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -5775,17 +5817,6 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>standard bearer</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Name</key>
-											<string>Look-out Gnoblar</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>6</real>
 							</dict>
@@ -5985,6 +6016,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
