@@ -564,7 +564,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Bloodfail</string>
+								<string>Bloodflail</string>
 								<key>Points</key>
 								<real>25</real>
 							</dict>
@@ -615,6 +615,10 @@
 					<string>Bloodthirster</string>
 					<key>Points</key>
 					<real>355</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>(Renegades: 0-1 Greater Daemon per 1,000 points and per unit with the same Daemonic Alignment)</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -789,12 +793,16 @@
 					<string>Great Unclean One</string>
 					<key>Points</key>
 					<real>330</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>(Renegades: 0-1 Greater Daemon per 1,000 points and per unit with the same Daemonic Alignment)</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
 					<string>Behemoth (character); Daemonic, Daemon of Nurgle, Infernal Favour (2), Large Target, Lore of Daemons, Poisoned Attacks, Regeneration (5+), Stomp Attacks (D3+1), Terror, Close Order (Renegades only)</string>
 					<key>Stats</key>
-					<string>M6•WS6•BS3•S6•T7•W7•I4•A5•Ld9</string>
+					<string>M5•WS6•BS3•S6•T7•W7•I4•A5•Ld9</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -934,7 +942,11 @@
 					<key>Name</key>
 					<string>Keeper of Secrets</string>
 					<key>Points</key>
-					<real>375</real>
+					<real>330</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>(Renegades: 0-1 Greater Daemon per 1,000 points and per unit with the same Daemonic Alignment)</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1115,6 +1127,10 @@
 					<string>Lord of Change</string>
 					<key>Points</key>
 					<real>310</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>(Renegades: 0-1 Greater Daemon per 1,000 points and per unit with the same Daemonic Alignment)</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1198,7 +1214,7 @@
 							<string>Bloodletters of Khorne</string>
 							<string>Flesh Hounds of Khorne</string>
 							<string>Bloodcrushers of Khorne</string>
-							<string>Skullcannon of Khorne</string>
+							<string>Skull Cannon of Khorne</string>
 						</array>
 					</dict>
 					<key>Magic Items</key>
@@ -1839,7 +1855,7 @@
 								<key>Points</key>
 								<real>100</real>
 								<key>Special Rules</key>
-								<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Impact Hits (D3+1), Open Order, Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
+								<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Armour Piercing (-1, Impact Hits only, Renegades only), Impact Hits (D3+1), Open Order, Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -1909,7 +1925,7 @@
 								<key>Special Rules</key>
 								<string>Heavy chariot; Armour Value 4+; Armour Bane (1, Steed of Slaanesh only), Close Order, Daemonic, Daemon of Slaanesh, First Charge, Impact Hits (D6+1), Poisoned Attacks (Steed of Slaanesh only)</string>
 								<key>Stats</key>
-								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
+								<string>M-•WS-•BS-•S4•T4•W(+6)•I-•A-•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1935,7 +1951,7 @@
 					<key>Special Rules</key>
 					<string>Regular infantry (character); Daemonic, Daemon of Slaanesh, Infernal Favour (1), Lore of Daemons</string>
 					<key>Stats</key>
-					<string>M6•WS6•BS6•S4•T3•W2•I6•A3•Ld8</string>
+					<string>M6•WS6•BS4•S4•T3•W2•I6•A3•Ld8</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -2214,7 +2230,7 @@
 								<key>Points</key>
 								<real>90</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Slashing Attack</string>
+								<string>Heavy chariot; Armour Value 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Slashing Attack</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -2392,7 +2408,7 @@
 								<key>Points</key>
 								<real>190</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
+								<string>Heavy chariot; Armour Value 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -2668,7 +2684,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Chaos Armour, Daemonic, Infernal Favour (2), Lore of Daemons, Regeneration (5+, Renegades only)</string>
+					<string>Monstrous infantry (character); Chaos Armour, Daemonic, Infernal Favour (2), Lore of Daemons, Regeneration (5+, Renegades only)</string>
 					<key>Stats</key>
 					<string>M6•WS7•BS5•S6•T5•W4•I7•A5•Ld9</string>
 					<key>Tallies</key>
@@ -2794,10 +2810,10 @@
 					<key>Name</key>
 					<string>Bloodletters of Khorne</string>
 					<key>Points</key>
-					<real>16</real>
+					<real>14</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Khorne General</string>
+						<string>Daemon of Khorne General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>8</integer>
@@ -2999,17 +3015,17 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>10</integer>
+					<integer>7</integer>
 					<key>Name</key>
 					<string>Plaguebearers of Nurgle</string>
 					<key>Points</key>
 					<real>13</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Nurgle General</string>
+						<string>Daemon of Nurgle General/Renegades</string>
 					</array>
 					<key>Size</key>
-					<integer>10</integer>
+					<integer>7</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Close Order, Daemonic, Daemons of Nurgle, Poisoned Attacks, Regeneration (6+)</string>
 					<key>Stats</key>
@@ -3027,6 +3043,21 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -3148,7 +3179,7 @@
 					<real>11</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Slaanesh General</string>
+						<string>Daemon of Slaanesh General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>6</integer>
@@ -3414,7 +3445,7 @@
 					<real>12</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Tzeentch General</string>
+						<string>Daemon of Tzeentch General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>9</integer>
@@ -3523,10 +3554,25 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Brimstone Horrors of Tzeentch</string>
 					<key>Points</key>
@@ -3536,7 +3582,7 @@
 						<string>Daemon of Tzeentch General</string>
 					</array>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Swarms; Daemonic, Daemons of Tzeentch, Flaming Attacks, Loner, Skirmishers</string>
 					<key>Stats</key>
@@ -3749,6 +3795,10 @@
 					<string>Bloodletters of Khorne</string>
 					<key>Points</key>
 					<real>14</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>8</integer>
 					<key>Special Rules</key>
@@ -3945,13 +3995,17 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>10</integer>
+					<integer>7</integer>
 					<key>Name</key>
 					<string>Plaguebearers of Nurgle</string>
 					<key>Points</key>
 					<real>13</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
-					<integer>10</integer>
+					<integer>7</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Close Order, Daemonic, Daemons of Nurgle, Poisoned Attacks, Regeneration (6+)</string>
 					<key>Stats</key>
@@ -3969,6 +4023,21 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -4084,6 +4153,10 @@
 					<string>Daemonettes of Slaanesh</string>
 					<key>Points</key>
 					<real>11</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>6</integer>
 					<key>Special Rules</key>
@@ -4342,6 +4415,10 @@
 					<string>Pink Horrors of Tzeentch</string>
 					<key>Points</key>
 					<real>12</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>9</integer>
 					<key>Special Rules</key>
@@ -4445,16 +4522,31 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Brimstone Horrors of Tzeentch</string>
 					<key>Points</key>
 					<real>38</real>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Swarms; Daemonic, Daemons of Tzeentch, Flaming Attacks, Loner, Skirmishers</string>
 					<key>Stats</key>
@@ -4618,7 +4710,7 @@
 					<real>65</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Khorne General</string>
+						<string>Daemon of Khorne General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>3</integer>
@@ -4689,7 +4781,7 @@
 					<real>62</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Nurgle General</string>
+						<string>Daemon of Nurgle General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>2</integer>
@@ -4860,7 +4952,7 @@
 					<real>63</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Nurgle General</string>
+						<string>Daemon of Nurgle General, not Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>3</integer>
@@ -4933,7 +5025,7 @@
 					<real>66</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Slaanesh General</string>
+						<string>Daemon of Slaanesh General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>3</integer>
@@ -5067,12 +5159,12 @@
 					<real>145</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Slaanesh General</string>
+						<string>Daemon of Slaanesh General, not Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Close Order, Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Impact Hits (2D6+1), Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
+					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Close Order, Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Armour Piercing (-1, Impact Hits only, Renegades only), Impact Hits (2D6+1), Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -5168,12 +5260,12 @@
 					<real>100</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Slaanesh General</string>
+						<string>Daemon of Slaanesh General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Impact Hits (D3+1), Open Order, Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
+					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Armour Piercing (-1, Impact Hits only, Renegades only), Impact Hits (D3+1), Open Order, Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -5304,7 +5396,7 @@
 								<key>Points</key>
 								<real>47</real>
 								<key>Special Rules</key>
-								<string>Infernal Favour (1),; Lore of Daemons</string>
+								<string>Infernal Favour (1), Lore of Daemons</string>
 								<key>Stats</key>
 								<string>M6•WS2•BS5•S4•T4•W3•I4•A2•Ld7</string>
 							</dict>
@@ -5360,7 +5452,7 @@
 					<real>40</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Tzeentch General</string>
+						<string>Daemon of Tzeentch General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>3</integer>
@@ -5406,12 +5498,12 @@
 					<real>44</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon of Tzeentch General</string>
+						<string>Daemon of Tzeentch General/Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>War beasts; Daemonic, Daemons of Tzeentch, Fly (9), Loner, Skirmishers,; Slashing Attack</string>
+					<string>War beasts; Daemonic, Daemons of Tzeentch, Fly (9), Loner, Skirmishers, Slashing Attack</string>
 					<key>Stats</key>
 					<string>M1•WS3•BS0•S4•T4•W2•I4•A2•Ld7</string>
 					<key>Tallies</key>
@@ -5582,6 +5674,10 @@
 					<string>Bloodcrushers of Khorne</string>
 					<key>Points</key>
 					<real>65</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -5649,6 +5745,10 @@
 					<string>Beasts of Nurgle</string>
 					<key>Points</key>
 					<real>62</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
@@ -5885,6 +5985,10 @@
 					<string>Fiends of Slaanesh</string>
 					<key>Points</key>
 					<real>66</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -6018,7 +6122,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Close Order, Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Impact Hits (2D6+1), Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
+					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Close Order, Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Armour Piercing (-1, Impact Hits only, Renegades only), Impact Hits (2D6+1), Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -6112,10 +6216,14 @@
 					<string>Seeker Chariots of Slaanesh</string>
 					<key>Points</key>
 					<real>100</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Impact Hits (D3+1), Open Order, Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
+					<string>Light chariot; Armour Value 5+; Armour Bane (1, Steed of Slaanesh only), Counter Charge, Daemonic, Daemon of Slaanesh, First Charge, Armour Piercing (-1, Impact Hits only, Renegades only), Impact Hits (D3+1), Open Order, Poisoned Attacks (Steed of Slaanesh only), Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -6246,7 +6354,7 @@
 								<key>Points</key>
 								<real>47</real>
 								<key>Special Rules</key>
-								<string>Infernal Favour (1),; Lore of Daemons</string>
+								<string>Infernal Favour (1), Lore of Daemons</string>
 								<key>Stats</key>
 								<string>M6•WS2•BS5•S4•T4•W3•I4•A2•Ld7</string>
 							</dict>
@@ -6300,6 +6408,10 @@
 					<string>Flamers of Tzeentch</string>
 					<key>Points</key>
 					<real>40</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -6342,10 +6454,14 @@
 					<string>Screamers of Tzeentch</string>
 					<key>Points</key>
 					<real>44</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not Renegades</string>
+					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>War beasts; Daemonic, Daemons of Tzeentch, Fly (9), Loner, Skirmishers,; Slashing Attack</string>
+					<string>War beasts; Daemonic, Daemons of Tzeentch, Fly (9), Loner, Skirmishers, Slashing Attack</string>
 					<key>Stats</key>
 					<string>M1•WS3•BS0•S4•T4•W2•I4•A2•Ld7</string>
 					<key>Tallies</key>
@@ -6588,7 +6704,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
+					<string>Heavy chariot; Armour Value 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -6676,7 +6792,7 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>harvest cannon</string>
+								<string>harvester cannon</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -6721,7 +6837,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Soulgrinder</string>
+					<string>Soul Grinder</string>
 					<key>Points</key>
 					<real>255</real>
 					<key>Size</key>
@@ -6813,7 +6929,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Skullcannon of Khorne</string>
+					<string>Skull Cannon of Khorne</string>
 					<key>Points</key>
 					<real>185</real>
 					<key>Size</key>
@@ -6898,8 +7014,23 @@
 				</dict>
 			</array>
 		</dict>
+		<dict>
+			<key>Name</key>
+			<string>Army</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Legacy</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Renegades</string>
+				</dict>
+			</array>
+		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
