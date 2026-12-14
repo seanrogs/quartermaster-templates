@@ -63,6 +63,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Necrolith Colossus: “great paired khopeshes” renamed “paired great khopeshes”, as the book prints it.
   - The Flail of Conquered Kings gains “Notes”: the book’s note limits its Strength bonus to the first round.
   - Every other existing profile matches Ravening Hordes or the Journal. The Ravening Hordes review’s Tomb Kings fixes were all found in the templates.
+  - **Winged Warsphinx** cost 175 points in Tomb Kings of Khemri, Mortuary Cult and Barrow Kingdoms; War of Settra’s Fury prints 180, and no erratum changes it. The Barded Skeletal Steed matches, with its Counter Charge erratum.
   - Stat check: **Settra** had the wrong profile in the Grand Army, Royal Host and Barrow Kingdoms (M4•WS6•S5•W4•I4•A4); the Journal prints M-•WS7•BS3•S6•T5•W-•I3•A5•Ld10, as a chariot. The Royal Host’s **Master of Horse** had I2; the Journal prints I3. Every other profile and option cost matches, after errata (Tomb Guard Chariots 49 points). All four compositions match their lists.
 
 - **Empire** (2026-12-15):
@@ -81,7 +82,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Prince Ulther’s Dragon Company is “Heavy infantry”, not a named character: it’s a unit, and its Upper Limit 1 keeps it unique. Its source isn’t in the books folder, so its profiles aren’t checked.
   - Carried across to the Empire and Renegade Crowns templates: The Empire of Man, City-state of Nuln and Renegade Crowns gain the Weapon Runes, Standard Runes and Runic Tattoos categories, so their Dwarf mercenaries’ rune allowances can be spent. The Empire of Man gains 0-3 Doomseekers as Mercenaries (Dwarfen Mountain Holds Journal, Dogs of War).
   - Allowlisted, citing the reviews: Royal Clan’s +25 Standard rune allowances (Riches & Heirlooms), and the Bugman’s-only carts in Royal Clan and Slayer Host. Goblin-Hewer crew W2 A2 is an erratum.
-  - Stat check: every other profile, weapon, option cost and composition matches Forces of Fantasy, its errata, the Journal or Battle March. Slayer Host’s book (War of Settra’s Fury) isn’t in the books folder; its list rests on the earlier review.
+  - Stat check: every other profile, weapon, option cost and composition matches Forces of Fantasy, its errata, the Journal or Battle March. Slayer Host’s list and the Brotherhood of Grimnir match War of Settra’s Fury (read as page images).
 
 ## Open questions
 
@@ -107,4 +108,5 @@ From the consistency review (2026-12-14), still to fix in their families:
 - **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type.
 - **Named characters without Upper Limit 1:** Kiknik Toofsnatcha (Orc & Goblin Tribes, Nomadic Waaagh!), Ogdruz Swampdigga (Orc & Goblin Tribes).
 - **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; Gorebeast Chariot has no Armour Value; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
+- **Errata to check in their families:** Lion Guard 17 points and Merwyrms 200 points (War of Settra’s Fury errata, High Elves).
 - **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail, and the Beastmen Brayherds Gigantic Spawn talons and maws, both copied from Warriors of Chaos.
