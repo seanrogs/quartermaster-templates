@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire and Dwarfs (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire, Dwarfs and Wood Elves (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Bretonnia and Tomb Kings go first, then Empire and Dwarfs (user, 2026-12-15). Th
 | 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 83 | done | done | done | to do | done |
 | 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | done | done | done | to do | done |
 | 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
-| 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | | | | | |
+| 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | done | done | done | to do | done |
 | 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | | | | | |
 | 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | | | | | |
 | 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | | | | | |
@@ -83,6 +83,14 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Carried across to the Empire and Renegade Crowns templates: The Empire of Man, City-state of Nuln and Renegade Crowns gain the Weapon Runes, Standard Runes and Runic Tattoos categories, so their Dwarf mercenaries’ rune allowances can be spent. The Empire of Man gains 0-3 Doomseekers as Mercenaries (Dwarfen Mountain Holds Journal, Dogs of War).
   - Allowlisted, citing the reviews: Royal Clan’s +25 Standard rune allowances (Riches & Heirlooms), and the Bugman’s-only carts in Royal Clan and Slayer Host. Goblin-Hewer crew W2 A2 is an erratum.
   - Stat check: every other profile, weapon, option cost and composition matches Forces of Fantasy, its errata, the Journal or Battle March. Slayer Host’s list and the Brotherhood of Grimnir match War of Settra’s Fury (read as page images).
+- **Wood Elves** (2026-12-15):
+  - Mechanical fixes in all five templates: S+N Strength, Extra Attacks (+1) (Blades of Endless Flame), “Lord’s Bowman” with a curly apostrophe, and the Battle Standard Bearer option named in full (Glade Captain, Branchwraith, Warden of Talsyn).
+  - **Handmaiden of the Thorn** A1, should be A2 (Forces of Fantasy), in every template with Sisters of the Thorn.
+  - The Hounds of Orion and the four beast profiles in Beast Packs had “War beast(s),” with a comma; now “War beasts;”.
+  - Great Eagle Unit Strength sets Use Size, as High Elf Realms does.
+  - Allowlisted: Kinbands of Fyr Darric Shadowdancers gain Dances of Loec (Battle March, Servants of Loec).
+  - Checked against Forces of Fantasy and its errata, the Wood Elf Journal (read as page images), River of Bones and Battle March: every profile, weapon, option cost and composition matches. Orion (T6, 405, no Fear) and Araloth (150) follow the Journal errata.
+  - Not checked: the Beast Keeper’s points and Leadership are cut off in the Journal photo (template: 11 points, Ld8).
 
 ## Open questions
 
