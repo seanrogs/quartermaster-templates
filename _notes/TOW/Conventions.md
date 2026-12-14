@@ -4,7 +4,9 @@ The single reference for how the Warhammer: The Old World templates are written,
 
 **How it’s used:**
 - Every review finding is checked against this file before it is reported or fixed. If a finding contradicts an entry here, it is dropped, or raised as a question to change the entry. It is never silently “fixed”.
-- The lint script (`tools/tow_lint.py`, to come) encodes the rules below. Its allowed exceptions each cite an entry here.
+- The lint script `tools/tow_lint.py` encodes the rules below. Its allowed exceptions, in `tools/tow_lint_allow.json`, each cite an entry here.
+- The source map `tools/tow_sources.json` names each template’s books, and the source of every unit and item: its own book, or the template it’s borrowed from. A borrowed unit must match its source unless an allowed exception says why not.
+- Progress through the families is tracked in `Status.md`.
 - A new decision is added here when it’s made, with its date. The per-book review notes stay as the record of how each fix was found.
 
 Status: **agreed 2026-12-15.** The open questions were answered on that date; their answers are the entries marked (2026-12-15). The templates are brought into line family by family, so until a family is done some of its files still differ from these entries.
