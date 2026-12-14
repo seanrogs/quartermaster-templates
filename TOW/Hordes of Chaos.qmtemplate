@@ -234,6 +234,8 @@
 					</array>
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Multiple Wounds (2)</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -265,7 +267,7 @@
 					<real>40</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Warriors of Chaos</string>
+						<string>Warriors of Chaos, infantry/cavalry</string>
 					</array>
 				</dict>
 				<dict>
@@ -650,7 +652,7 @@
 					<real>30</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Warriors of Chaos</string>
+						<string>Warriors of Chaos, infantry/cavalry</string>
 					</array>
 				</dict>
 				<dict>
@@ -2229,8 +2231,10 @@
 								<string>Level 2 Wizard</string>
 								<key>Points</key>
 								<real>50</real>
-								<key>Special Rules</key>
-								<string>no Mark of Khorne</string>
+								<key>Prerequisite</key>
+								<array>
+									<string>no Mark of Khorne</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3651,7 +3655,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>7</real>
+										<integer>6</integer>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -3737,7 +3741,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>9</real>
+										<integer>8</integer>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -4672,7 +4676,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>7</real>
+										<integer>6</integer>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -4758,7 +4762,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>9</real>
+										<integer>8</integer>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -6925,6 +6929,10 @@
 								<string>sacrificial dagger</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Strike First</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -10425,6 +10433,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -10464,6 +10474,10 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
@@ -10768,7 +10782,7 @@
 					<key>Special Rules</key>
 					<string>Regular infantry; Ambushers, Dark Pawns, Mark of Chaos Undivided, Open Order, Skirmishers, Unseen Threat, Warband</string>
 					<key>Stats</key>
-					<string>M4•WS4•BS3•S3•T3•W1•I3•A1•Ld6</string>
+					<string>M4•WS3•BS3•S3•T3•W1•I3•A1•Ld6</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -11102,59 +11116,6 @@
 								<string>Drilled</string>
 								<key>Points</key>
 								<real>1</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Chaotic Trait: Dark Hearts</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-							<dict>
-								<key>Name</key>
-								<string>Chaotic Trait: Enhanced Reflexes</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-							<dict>
-								<key>Name</key>
-								<string>Chaotic Trait</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Battle Hunger</string>
-											<key>Points</key>
-											<real>20</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Brazen Will</string>
-											<key>Points</key>
-											<real>15</real>
-											<key>Special Rules</key>
-											<string>Magic Resistance (-1)</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Prophetic Foresight</string>
-											<key>Points</key>
-											<real>10</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -12372,6 +12333,15 @@
 							</dict>
 						</array>
 					</array>
+					<key>Link Requirement</key>
+					<dict>
+						<key>Names</key>
+						<array>
+							<string>Chaos Lord</string>
+							<string>Exalted Champion</string>
+							<string>Daemon Prince</string>
+						</array>
+					</dict>
 					<key>Magic</key>
 					<array>
 						<array>
@@ -12416,51 +12386,6 @@
 								<string>Drilled</string>
 								<key>Points</key>
 								<real>2</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Chaotic Trait: Dark Hearts</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-							<dict>
-								<key>Name</key>
-								<string>Chaotic Trait: Enhanced Reflexes</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-							<dict>
-								<key>Name</key>
-								<string>Chaotic Trait</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Brazen Will</string>
-											<key>Points</key>
-											<real>15</real>
-											<key>Special Rules</key>
-											<string>Magic Resistance (-1)</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Prophetic Foresight</string>
-											<key>Points</key>
-											<real>10</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>0</real>
 							</dict>
 						</array>
 						<array>
@@ -12576,6 +12501,10 @@
 					<string>Chosen Chaos Knights</string>
 					<key>Points</key>
 					<real>36</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>General is a Chaos Lord, Exalted Champion or Daemon Prince</string>
+					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -13465,26 +13394,6 @@
 			<key>Upper Limit</key>
 			<real>0.33</real>
 		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Mercenaries</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
-		</dict>
 	</array>
 	<key>Role Comparisons</key>
 	<array>
@@ -13505,6 +13414,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

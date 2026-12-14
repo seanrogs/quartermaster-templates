@@ -725,7 +725,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Bombardment, Move &amp; Shoot, Multiple Wounds (D3+1)</string>
+								<string>Bombardment, Move &amp; Shoot, Multiple Wounds (D3+1), Notes</string>
 								<key>Stats</key>
 								<string>R24"•S3(6)•AP-1</string>
 							</dict>
@@ -869,7 +869,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth (character); Close Order, Flammable, Immune to Psychology, Large Target, Lore of Athel Loren, Magical Attacks, Move through Cover, Regeneration (5+), Stomp Attacks (D6), Stubborn, Terror, Timmm-berrr!, Tree Spirit, Tree Whack, Unbreakable</string>
+					<string>Behemoth (character); Close Order, Flammable, Immune to Psychology, Large Target, Lore of Athel Loren, Magical Attacks, Move through Cover, Regeneration (5+), Stomp Attacks (D6), Terror, Timmm-berrr!, Tree Spirit, Tree Whack, Unbreakable</string>
 					<key>Stats</key>
 					<string>M5•WS5•BS5•S6•T7•W7•I1•A4•Ld10</string>
 					<key>Tallies</key>
@@ -1580,7 +1580,7 @@
 								<key>Name</key>
 								<string>arcane bodkins</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1588,7 +1588,7 @@
 								<key>Name</key>
 								<string>hagbane tips</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1604,7 +1604,7 @@
 								<key>Name</key>
 								<string>swiftshiver shards</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1841,7 +1841,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire and Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
+					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire &amp; Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS6•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -2779,26 +2779,22 @@
 					<array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
-								<string>hand weapon</string>
+								<string>hand weapons</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>sapwood flesh</string>
 								<key>Options</key>
@@ -3005,6 +3001,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -3015,6 +3013,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -3129,6 +3129,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3253,6 +3255,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -3263,6 +3267,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -3614,6 +3620,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -3624,6 +3632,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -3854,6 +3864,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -3864,6 +3876,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -3978,6 +3992,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4102,6 +4118,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -4112,6 +4130,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -4198,7 +4218,7 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>50</real>
+										<real>25</real>
 										<key>Name</key>
 										<string>Magic Items</string>
 									</dict>
@@ -4312,7 +4332,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (Character), Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
+					<string>Regular infantry; Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS4•S4•T3•W1•I6•A2•Ld8</string>
 					<key>Tallies</key>
@@ -4460,6 +4480,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -4470,6 +4492,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -4673,6 +4697,17 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>25</real>
+										<key>Name</key>
+										<string>Magic Items</string>
+									</dict>
+								</array>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -4693,9 +4728,11 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>25</real>
+										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4844,6 +4881,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -4854,6 +4893,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -5013,7 +5054,7 @@
 								<key>Name</key>
 								<string>Handmaiden of the Thorn</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>8</real>
 								<key>Stats</key>
 								<string>M-•WS4•BS6•S3•T3•W1•I4•A1•Ld9</string>
 							</dict>
@@ -5322,7 +5363,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Bombardment, Move &amp; Shoot, Multiple Wounds (D3+1)</string>
+								<string>Bombardment, Move &amp; Shoot, Multiple Wounds (D3+1), Notes</string>
 								<key>Stats</key>
 								<string>R24"•S3(6)•AP-1</string>
 							</dict>
@@ -5476,26 +5517,6 @@
 			</array>
 			<key>Upper Limit</key>
 			<real>0.33</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Mercenaries</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
 		</dict>
 	</array>
 	<key>Role Comparisons</key>
