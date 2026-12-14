@@ -20,6 +20,10 @@
 					<string>Black Hammer of Hashut</string>
 					<key>Points</key>
 					<real>60</real>
+					<key>Special Rules</key>
+					<string>(Killing Blow), Flaming Attacks, Magical Attacks, Multiple Wounds (D3), Notes</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S+2•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -28,6 +32,10 @@
 					<string>Dark Maul</string>
 					<key>Points</key>
 					<real>50</real>
+					<key>Special Rules</key>
+					<string>Killing Blow, Magical Attacks, Notes</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -36,6 +44,10 @@
 					<string>Dagger of Malice</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Special Rules</key>
+					<string>Frenzy, Hatred (all enemies), Magical Attacks, Notes</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S•AP-</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -44,6 +56,10 @@
 					<string>The Graven Sceptre</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Special Rules</key>
+					<string>Magical Attacks, Notes</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S+1•AP-</string>
 				</dict>
 			</array>
 		</dict>
@@ -82,6 +98,8 @@
 				<dict>
 					<key>Category</key>
 					<string>Talisman</string>
+					<key>Multiple</key>
+					<true/>
 					<key>Name</key>
 					<string>Mantle of Stone*</string>
 					<key>Points</key>
@@ -160,6 +178,10 @@
 					<string>Breath of Hashut</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Special Rules</key>
+					<string>Breath Weapon, Flaming Attacks, Magical Attacks</string>
+					<key>Stats</key>
+					<string>R:N/A•S4•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -197,6 +219,8 @@
 				<dict>
 					<key>Category</key>
 					<string>Arcane Item</string>
+					<key>Multiple</key>
+					<true/>
 					<key>Name</key>
 					<string>Scroll of Binding*</string>
 					<key>Points</key>
@@ -283,7 +307,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>naphtha bombs</string>
+								<string>naptha bombs</string>
 								<key>Points</key>
 								<real>15</real>
 							</dict>
@@ -969,7 +993,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Armour Bane (1), Armoured Hide (1), Blackshard Armour,; Ensorcelled Weapons, Fear, First Charge, Impact Hits (D3+1), Loner, Stampede, Stubborn, Swiftstride</string>
+					<string>Monstrous cavalry (character); Armour Bane (1), Armoured Hide (1), Blackshard Armour, Ensorcelled Weapons, Fear, First Charge, Impact Hits (D3+1), Loner, Stampede, Stubborn, Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS5•BS2•S5•T5•W4•I4•A4•Ld9</string>
 					<key>Tallies</key>
@@ -1024,7 +1048,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>naphtha bombs</string>
+								<string>naptha bombs</string>
 								<key>Points</key>
 								<real>15</real>
 							</dict>
@@ -1945,7 +1969,7 @@
 								<key>Special Rules</key>
 								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
-								<string>M-•WS-•BS-•S5•T5•W4•I-•A-•Ld-</string>
+								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1989,6 +2013,10 @@
 											<string>venomous tail</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Poisoned Attacks, Strike First, Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-</string>
 										</dict>
 									</array>
 								</array>
@@ -2325,7 +2353,7 @@
 								<key>Special Rules</key>
 								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
-								<string>M-•WS-•BS-•S5•T5•W4•I-•A-•Ld-</string>
+								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -2792,7 +2820,7 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>heavy armour</string>
+								<string>full plate armour</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3708,7 +3736,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hellhound</string>
+								<string>Hellbound</string>
 								<key>Points</key>
 								<real>35</real>
 							</dict>
@@ -3824,7 +3852,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hellhound</string>
+								<string>Hellbound</string>
 								<key>Points</key>
 								<real>30</real>
 							</dict>
@@ -3943,7 +3971,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hellhound</string>
+								<string>Hellbound</string>
 								<key>Points</key>
 								<real>30</real>
 							</dict>
@@ -4216,7 +4244,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Armour Bane (1), Armoured Hide (1), Blackshard Armour,; Ensorcelled Weapons, Fear, First Charge, Impact Hits (D3+1), Loner, Stampede, Stubborn, Swiftstride</string>
+					<string>Monstrous cavalry (character); Armour Bane (1), Armoured Hide (1), Blackshard Armour, Ensorcelled Weapons, Fear, First Charge, Impact Hits (D3+1), Loner, Stampede, Stubborn, Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS5•BS2•S5•T5•W4•I4•A4•Ld9</string>
 					<key>Tallies</key>
@@ -4241,23 +4269,11 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Wolf Boss</string>
+								<string>Boss</string>
 								<key>Points</key>
-								<real>10</real>
+								<real>8</real>
 								<key>Stats</key>
-								<string>M4•WS3•BS3•S3•T3•W1•I2•A2•Ld6</string>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>musician</string>
-								<key>Points</key>
-								<real>5</real>
+								<string>M-•WS3•BS4•S3•T3•W1•I3•A2•Ld6</string>
 							</dict>
 						</array>
 						<array>
@@ -4269,7 +4285,19 @@
 								<key>Name</key>
 								<string>standard bearer</string>
 								<key>Points</key>
-								<real>10</real>
+								<real>6</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>musician</string>
+								<key>Points</key>
+								<real>6</real>
 							</dict>
 						</array>
 					</array>
@@ -4301,24 +4329,30 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>0</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>spears</string>
+								<string>cavalry spears</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>0</real>
 							</dict>
+						</array>
+						<array>
 							<dict>
 								<key>Name</key>
-								<string>bows</string>
+								<string>shortbows</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -4329,6 +4363,33 @@
 							<string>Hobgoblin Khan</string>
 						</array>
 					</dict>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Feigned Flight</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per 1,000 points</string>
+								</array>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Reserve Move</string>
+								<key>Points</key>
+								<real>1</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per 1,000 points</string>
+								</array>
+							</dict>
+						</array>
+					</array>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -4356,15 +4417,32 @@
 								<true/>
 								<key>Name</key>
 								<string>Giant Wolves</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>claws and fangs</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Stats</key>
-								<string>M9•WS3•BS0•S3•T3•W1•I3•A1•Ld3</string>
+								<string>M9•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 							</dict>
 						</array>
 					</array>
 					<key>Name</key>
-					<string>Hobgoblin Wolf Raiders</string>
+					<string>Hobgoblin Wolf Riders</string>
 					<key>Points</key>
 					<real>12</real>
 					<key>Prerequisite</key>
@@ -4374,9 +4452,9 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Cavalry; Cowardly Despoilers; Fast Cavalry; Hobgoblin Animosity</string>
+					<string>Light cavalry; Backstab, Evasive, Fast Cavalry, Fire &amp; Flee, Levies, Open Order, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
-					<string>M4•WS3•BS3•S3•T3•W1•I2•A1•Ld6</string>
+					<string>M-•WS3•BS3•S3•T3•W1•I3•A1•Ld6</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4498,7 +4576,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hellhound</string>
+								<string>Hellbound</string>
 								<key>Points</key>
 								<real>30</real>
 							</dict>
@@ -4596,6 +4674,10 @@
 								<string>Doomfire</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Bombardment, Cumbersome, Move or Shoot, Multiple Wounds (D3), Notes (RH p76)</string>
+								<key>Stats</key>
+								<string>R12-60"•S5(10)•AP-2(-5)</string>
 							</dict>
 						</array>
 						<array>
@@ -4714,9 +4796,9 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS1•S6•T6•W6•I2•A*•Ld10</string>
+					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4789,7 +4871,7 @@
 					<key>Special Rules</key>
 					<string>Behemoth; Bonegrinder Giant Attacks, Close Order, Immune to Psychology, Large Target, Mercenaries, Stomp Attacks (D6+1), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS1•S7•T6•W8•I3•A*•Ld10</string>
+					<string>M6•WS3•BS1•S7•T7•W8•I3•A*•Ld10</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4835,7 +4917,25 @@
 	</array>
 	<key>System</key>
 	<string>TOW</string>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Army</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Legacy</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Renegades</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
