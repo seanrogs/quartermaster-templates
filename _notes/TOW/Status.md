@@ -4,7 +4,11 @@ Tracks each family through the process agreed on 2026-12-14. PR 10 stays a draft
 
 ## Process for each family
 
-1. **Source check.** Confirm the family’s rows in `tools/tow_sources.json`: the books, and the source of every unit and item (own, or borrowed from another template). Check each existing weapon profile against its own book. Missing profiles aren’t added.
+1. **Source check.** Confirm the family’s rows in `tools/tow_sources.json`: the books, and the source of every unit and item (own, or borrowed from another template). Check each existing weapon profile against its own book. Missing profiles aren’t added. Then:
+   - `python3 tools/tow_statcheck.py --family "<family>" --show-missing` compares every unit’s and option’s stats and points with the book’s table;
+   - `python3 tools/tow_statcheck.py --options --family "<family>" --show-missing` compares option, mount and magic item allowance costs;
+   - check by hand what either script can’t find, and each template’s composition (roles, limits, per-1,000-point limits) against its composition list.
+   Differences an erratum explains go in the allowlist with codes `STAT` and `STAT-OPT`. OCR’d books (River of Bones, March of Chaos) read across columns, so check a doubtful line on the page image.
 2. **Lint and triage.** Run `python3 tools/tow_lint.py --family "<family>" --warn`. Each finding is either:
    - fixed;
    - recorded in `tools/tow_lint_allow.json` with the Conventions entry or review note that settles it; or
@@ -52,12 +56,14 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Every Army of Infamy Special Rules difference is a vow or Crusader’s Zeal change the Journal explains; recorded in the allowlist.
   - Every existing profile matches Forces of Fantasy or the Journal.
   - Frontier Axe and Wyrmbreath Vial lose “Notes”: their notes only limit them to Bretonnian Exiles.
+- **Bretonnia stat check** (2026-12-15): every unit, option and mount profile and every option cost matches, after errata (Royal Pegasus +70). Lady Élisse’s unicorn renamed “Ariandor” → “Ariandir”, as the Journal prints it. All three compositions match their lists.
 - **Tomb Kings** (2026-12-15):
   - Mechanical fixes: S+N Strength, Extra Attacks (+D3), and free crew Counts (Skeletal Steeds, Tomb Guard Crew) in all four templates.
   - Barrow Kingdoms: the Tomb Guard’s archer detachments were labelled “Detachment for Skeleton Warriors”; now “Detachment for Tomb Guard”.
   - Necrolith Colossus: “great paired khopeshes” renamed “paired great khopeshes”, as the book prints it.
   - The Flail of Conquered Kings gains “Notes”: the book’s note limits its Strength bonus to the first round.
   - Every other existing profile matches Ravening Hordes or the Journal. The Ravening Hordes review’s Tomb Kings fixes were all found in the templates.
+  - Stat check: **Settra** had the wrong profile in the Grand Army, Royal Host and Barrow Kingdoms (M4•WS6•S5•W4•I4•A4); the Journal prints M-•WS7•BS3•S6•T5•W-•I3•A5•Ld10, as a chariot. The Royal Host’s **Master of Horse** had I2; the Journal prints I3. Every other profile and option cost matches, after errata (Tomb Guard Chariots 49 points). All four compositions match their lists.
 
 ## Open questions
 
