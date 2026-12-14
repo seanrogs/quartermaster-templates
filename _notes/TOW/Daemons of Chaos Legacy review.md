@@ -24,10 +24,10 @@ The Renegades list moves units between roles:
 Prerequisites added:
 
 - **Core** Bloodletters, Plaguebearers, Daemonettes, Pink Horrors: "Daemon of X General/Renegades".
-- **Special** Bloodletters, Plaguebearers, Daemonettes, Pink Horrors: "not Renegades".
+- **Special** Bloodletters, Plaguebearers, Daemonettes, Pink Horrors: "Legacy".
 - **Special** Bloodcrushers, Beasts of Nurgle, Fiends, Seeker Chariots, Flamers, Screamers: "Daemon of X General/Renegades".
-- **Special** Plague Drones, Hellflayers: "Daemon of X General, not Renegades".
-- **Rare** Bloodcrushers, Beasts of Nurgle, Fiends, Seeker Chariots, Flamers, Screamers: "not Renegades".
+- **Special** Plague Drones, Hellflayers: "Daemon of X General, Legacy".
+- **Rare** Bloodcrushers, Beasts of Nurgle, Fiends, Seeker Chariots, Flamers, Screamers: "Legacy".
 - **Greater Daemons:** Renegades allows 0-1 per 1,000 points and per unit with the same Daemonic Alignment. The Unit Limit can't depend on the trait, so it's a note on each Greater Daemon.
 
 The Renegades rules changes already in the template, as "(Renegades only)" in special rules: Greater Daemons' Close Order, Daemon Prince Regeneration (5+), Flesh Hounds' Swiftstride, Nurglings' Scouts, Blue Horrors' Skirmishers, and the Palanquin as monstrous infantry.
