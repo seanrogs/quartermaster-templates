@@ -40,11 +40,35 @@ MONSTER = {'Monstrous creature', 'Behemoth'}
 STAR_SINGLE = {'The Fires of Nan-Gau*', 'Seal of Xing Po*', 'Wizard’s Staff*', 'Scroll of Invocation*',
                'Mantle of Stone*', 'Horned One*', 'The Armour of Jet*'}
 
+# Conventions §6: the "*" convention covers magic items only, not Path to Glory abilities.
+MAGIC_ITEM_CATEGORIES = {'Magic Weapon', 'Magic Armour', 'Talisman', 'Enchanted Item', 'Arcane Item',
+                         'Magic Standard'}
+
 findings = []
 
 
-def add(level, code, tmpl, path, msg):
-    findings.append({'level': level, 'code': code, 'template': tmpl, 'path': path, 'msg': msg})
+def add(level, code, tmpl, path, msg, values=None):
+    findings.append({'level': level, 'code': code, 'template': tmpl, 'path': path, 'msg': msg,
+                     'values': values})
+
+
+def rule_set(sr):
+    """Split Special Rules into (troop type head, set of rules), splitting on commas outside brackets."""
+    if not isinstance(sr, str):
+        return None, set()
+    head, _, rest = sr.rpartition(';') if ';' in sr else ('', '', sr)
+    parts, depth, cur = [], 0, ''
+    for ch in rest:
+        depth += ch == '('
+        depth -= ch == ')'
+        if ch == ',' and depth == 0:
+            parts.append(cur.strip())
+            cur = ''
+        else:
+            cur += ch
+    if cur.strip():
+        parts.append(cur.strip())
+    return head.strip(), set(parts)
 
 
 # ---------------------------------------------------------------- loading
@@ -246,6 +270,19 @@ def check_unit(name, u, upath):
     if 'Prerequisite' in u and not isinstance(u['Prerequisite'], list):
         add('error', 'PREREQ-TYPE', name, where, 'unit Prerequisite is not an array')
     check_allowances(name, where, u.get('Magic Items', []))
+    # the same option in two groups is often deliberate (choose two, or alternatives with
+    # different prerequisites); an identical copy within one group is a bug
+    def dup_groups(groups, path):
+        for g in groups:
+            g = g if isinstance(g, list) else [g]
+            c = Counter(json.dumps(o, sort_keys=True, default=str) for o in g)
+            for o in g:
+                if c[json.dumps(o, sort_keys=True, default=str)] > 1:
+                    add('error', 'DUP-OPTION', name, ' > '.join(upath + path + [o.get('Name', '?')]),
+                        'identical option twice in one group')
+                dup_groups(o.get('Options', []), path + [o.get('Name', '?')])
+    for k in OPT_GROUPS:
+        dup_groups(u.get(k, []), [])
     tl = check_unit_strength(name, u, upath)
     check_mounts(name, u, upath, tl)
     for o, opath, key in walk_opts(u):
@@ -284,6 +321,8 @@ def check_items(name, t):
         where = 'Items > ' + n
         check_rules_text(name, where, i.get('Special Rules'))
         check_stats(name, where, i.get('Stats'))
+        if i.get('Category') not in MAGIC_ITEM_CATEGORIES:
+            continue  # runes, gifts, virtues and Path to Glory abilities: the "*" rule is for magic items
         if n.endswith('*') and not i.get('Multiple') and n not in STAR_SINGLE:
             add('error', 'ITEM-MULTIPLE', name, where, '"*" item without Multiple')
         if n in STAR_SINGLE and i.get('Multiple'):
@@ -301,10 +340,22 @@ def check_version(name, t, catalogue):
 # ---------------------------------------------------------------- source drift
 
 def unit_index(t):
+    """Name -> list of (unit, parent name or None), in template order."""
     idx = {}
     for u, p in all_units(t):
-        idx.setdefault(u['Name'], u)
+        idx.setdefault(u['Name'], []).append((u, p[-2] if len(p) > 1 else None))
     return idx
+
+
+def match_copy(copies, parent):
+    """The source copy to compare with: same parent, else same standalone-or-attached kind."""
+    for u, par in copies:
+        if par == parent:
+            return u
+    for u, par in copies:
+        if (par is None) == (parent is None):
+            return u
+    return None
 
 
 def opt_index(u):
@@ -318,18 +369,19 @@ def fmt(v):
     return json.dumps(v, ensure_ascii=False, default=str)
 
 
-def compare_units(level, code, name, u, src_name, s, show_missing):
-    where = u['Name']
+def compare_units(level, code, name, u, src_name, s, show_missing, parent=None):
+    where = f'{parent} > {u["Name"]}' if parent else u['Name']
     for k in UNIT_KEYS:
         if u.get(k) != s.get(k):
-            add(level, f'{code}-UNIT', name, f'{where} / {k}', f'{fmt(u.get(k))} | {src_name}: {fmt(s.get(k))}')
+            add(level, f'{code}-UNIT', name, f'{where} / {k}', f'{fmt(u.get(k))} | {src_name}: {fmt(s.get(k))}',
+                (u.get(k), s.get(k)))
     a, b = opt_index(u), opt_index(s)
     for p, o in a.items():
         if p in b:
             for k in OPT_KEYS:
                 if o.get(k) != b[p].get(k):
                     add(level, f'{code}-OPT', name, f'{where} > {p} / {k}',
-                        f'{fmt(o.get(k))} | {src_name}: {fmt(b[p].get(k))}')
+                        f'{fmt(o.get(k))} | {src_name}: {fmt(b[p].get(k))}', (o.get(k), b[p].get(k)))
     if show_missing:
         for p in b:
             if p not in a:
@@ -344,18 +396,20 @@ def check_drift(T, show_warn):
             add('error', 'MAP-STALE', name, '', 'template in the source map but not on disk')
             continue
         units = meta['units']
-        for un, u in idx[name].items():
+        for un, copies in idx[name].items():
             if un not in units:
                 add('error', 'MAP-UNMAPPED', name, un, 'unit missing from tools/tow_sources.json')
                 continue
             src = units[un]
             if src == 'own':
                 continue
-            s = idx.get(src, {}).get(un)
-            if s is None:
+            if un not in idx.get(src, {}):
                 add('error', 'MAP-SOURCE', name, un, f'source {src} has no such unit')
                 continue
-            compare_units('error', 'DRIFT', name, u, src, s, show_warn)
+            for u, parent in copies:
+                s = match_copy(idx[src][un], parent)
+                if s is not None:
+                    compare_units('error', 'DRIFT', name, u, src, s, show_warn, parent)
         for un in units:
             if un not in idx[name]:
                 add('error', 'MAP-STALE', name, un, 'unit in the source map but not in the template')
@@ -388,7 +442,8 @@ def check_drift(T, show_warn):
             ts = peer['templates']
             first = ts[0]
             for other in ts[1:]:
-                u, s = idx[other].get(peer['unit']), idx[first].get(peer['unit'])
+                a, b = idx[other].get(peer['unit']), idx[first].get(peer['unit'])
+                u, s = (a[0][0] if a else None), (b[0][0] if b else None)
                 if u and s:
                     compare_units('warn', 'PEER', other, u, first, s, False)
 
@@ -428,6 +483,13 @@ def allowed(f, allow):
             continue
         if 'contains' in a and a['contains'] not in f['msg']:
             continue
+        if 'rules_added' in a or 'rules_removed' in a:
+            # a Special Rules difference, allowed only if it is exactly these named rules
+            if not f['path'].endswith('/ Special Rules') or not f.get('values'):
+                continue
+            (ha, ra), (hb, rb) = rule_set(f['values'][0]), rule_set(f['values'][1])
+            if ha != hb or ra - rb != set(a.get('rules_added', [])) or rb - ra != set(a.get('rules_removed', [])):
+                continue
         return True
     return False
 

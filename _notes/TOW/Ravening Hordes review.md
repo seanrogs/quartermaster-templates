@@ -1,6 +1,6 @@
 # Ravening Hordes review
 
-Review of the four Grand Army templates (Orc & Goblin Tribes, Warriors of Chaos, Beastmen Brayherds, Tomb Kings of Khemri) against **Ravening Hordes 1.5.3** and the **Ravening Hordes FAQ & Errata 1.5.3** (July 2026). No template has been changed yet.
+Review of the four Grand Army templates (Orc & Goblin Tribes, Warriors of Chaos, Beastmen Brayherds, Tomb Kings of Khemri) against **Ravening Hordes 1.5.3** and the **Ravening Hordes FAQ & Errata 1.5.3** (July 2026). The Tomb Kings fixes below were found in the templates when the Tomb Kings family was checked on 2026-12-15. The other families are checked in their own passes (see `Status.md`).
 
 Units and items from other publications (named characters, Arcane Journal units, items, Chaotic Traits, Cults and so on) were not checked, except where an erratum touches them.
 

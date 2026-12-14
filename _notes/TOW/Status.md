@@ -18,18 +18,18 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
-| 1 | System | TOW.qmsystem | 19 | | | | | |
-| 2 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
-| 3 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 67 | | | | | |
-| 4 | Bretonnia | Kingdom of Bretonnia, Bretonnian Exiles, Errantry Crusade | 53 | | | | | |
-| 5 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | | | | | |
-| 6 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
-| 7 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | | | | | |
-| 8 | Tomb Kings | Tomb Kings of Khemri, Mortuary Cult, Nehekharan Royal Host, Barrow Kingdoms | 47 | | | | | |
+| 1 | Bretonnia | Kingdom of Bretonnia, Bretonnian Exiles, Errantry Crusade | 53 | done | done | done | to do | done |
+| 2 | Tomb Kings | Tomb Kings of Khemri, Mortuary Cult, Nehekharan Royal Host, Barrow Kingdoms | 47 | done | done | done | to do | done |
+| 3 | System | TOW.qmsystem | 19 | | | | | |
+| 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
+| 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 67 | | | | | |
+| 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | | | | | |
+| 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
+| 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | | | | | |
 | 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | | | | | |
 | 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | | | | | |
 | 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | | | | | |
@@ -44,6 +44,23 @@ Lint counts are errors at the start (2026-12-15, before triage), across the fami
 | 20 | Vampire Counts | Vampire Counts, Vampire Counts Renegades | 17 | | | | | |
 
 Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the Always Strikes First and Dogs of War sets, which are only checked for text problems.
+
+## Family notes
+
+- **Bretonnia** (2026-12-15):
+  - Mechanical fixes: S+N Strength, Extra Attacks (+D6) and Hatred (all enemies) in all three templates.
+  - Every Army of Infamy Special Rules difference is a vow or Crusader’s Zeal change the Journal explains; recorded in the allowlist.
+  - Every existing profile matches Forces of Fantasy or the Journal.
+- **Tomb Kings** (2026-12-15):
+  - Mechanical fixes: S+N Strength, Extra Attacks (+D3), and free crew Counts (Skeletal Steeds, Tomb Guard Crew) in all four templates.
+  - Barrow Kingdoms: the Tomb Guard’s archer detachments were labelled “Detachment for Skeleton Warriors”; now “Detachment for Tomb Guard”.
+  - Necrolith Colossus: “great paired khopeshes” renamed “paired great khopeshes”, as the book prints it.
+  - The Flail of Conquered Kings gains “Notes”: the book’s note limits its Strength bonus to the first round.
+  - Every other existing profile matches Ravening Hordes or the Journal. The Ravening Hordes review’s Tomb Kings fixes were all found in the templates.
+
+## Open questions
+
+- **“Notes” for restriction-only notes:** some book notes only say who may take a weapon (Serpent Staff: “Liche Priests only”; Crook & Flail of Radiance: “Monarchs of Nehekhara only”). Those profiles have no “Notes”, but the Frontier Axe and Wyrmbreath Vial, whose notes are also only restrictions, do. Should restriction-only notes get “Notes”?
 
 ## Before merging
 

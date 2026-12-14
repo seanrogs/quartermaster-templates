@@ -1,6 +1,167 @@
 {
  "about": "Findings tools/tow_lint.py should not report. Each entry matches code (a trailing * matches a prefix), and optionally template, path (prefix) and contains (text in the message). Every entry cites the Conventions.md entry or review note that settles it.",
  "allow": [
-  {"code": "US-UNIT", "path": "Orion, the King in the Woods", "reason": "Conventions §5: Orion is 5, monstrous infantry 3 plus two Hounds of Orion at 1 each (Wood Elf AJ review)."}
+  {
+   "code": "US-UNIT",
+   "path": "Orion, the King in the Woods",
+   "reason": "Conventions §5: Orion is 5, monstrous infantry 3 plus two Hounds of Orion at 1 each (Wood Elf AJ review)."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Knights of the Realm on Foot / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Mounted Knights of the Realm / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Knights Errant / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Pegasus Knights / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Bretonnian Exiles",
+   "path": "Baron > the Grail Vow",
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: Barons and Paladins can’t take the Grail Vow."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Bretonnian Exiles",
+   "path": "Paladin > the Grail Vow",
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: Barons and Paladins can’t take the Grail Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Baron / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Paladin / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Battle Pilgrims / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Questing Knights / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Grail Knights / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Mounted Yeomen / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Knights of the Realm on Foot / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Mounted Knights of the Realm / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Pegasus Knights / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Knights Errant / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal",
+    "Earn Your Spurs"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow. Knights Errant also gain Earn Your Spurs."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nehekharan Royal Host",
+   "path": "Skeleton Infantry Cohort > Skeleton Archers Detachment > Detachment for Skeleton Warriors",
+   "reason": "Tomb Kings of Khemri Arcane Journal review #27: the Cohort’s detachment is labelled “Detachment for Skeleton Infantry Cohort”."
+  }
  ]
 }
