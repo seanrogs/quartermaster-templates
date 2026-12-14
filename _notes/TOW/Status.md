@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire, Dwarfs and Wood Elves (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, and Warriors of Chaos with Beastmen (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -34,8 +34,8 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs and Wood Elves (user, 202
 | 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | done | done | done | to do | done |
 | 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
 | 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | done | done | done | to do | done |
-| 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | | | | | |
-| 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | | | | | |
+| 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | done | done | done | to do | done |
+| 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | done | done | done | to do | done |
 | 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | | | | | |
 | 12 | Cathay | Grand Cathay, Jade Fleet, Warriors of Wind & Field | 71 | | | | | |
 | 13 | Renegade Crowns | Renegade Crowns | 8 | | | | | |
@@ -92,6 +92,17 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Checked against Forces of Fantasy and its errata, the Wood Elf Journal (read as page images), River of Bones and Battle March: every profile, weapon, option cost and composition matches. Orion (T6, 405, no Fear) and Araloth (150) follow the Journal errata.
   - Re-checked against the full Journal (“Wood Elf Realms.pdf”, replacing a photographed copy): the Beast Keeper (11 points, Ld8), item costs and the Army of Infamy rule costs match.
   - **Host of Talsyn:** In Tune With Nature lets Wood Elf Mages, Treeman Ancients and Branchwraiths know the Lore of the Wilds. The Spellweaver, Spellsinger, Treeman Ancient and Branchwraith gain it as a lore choice.
+- **Warriors of Chaos and Beastmen** (2026-12-15):
+  - Mechanical fixes in all seven templates: S+N Strength (Daemonsword S+D3 included), Extra Attacks (+N) and free crew Counts.
+  - **Gorebeast Chariot** gains “Armour Value 3+” (Ravening Hordes), in Warriors of Chaos and Heralds of Darkness.
+  - **Hellcannon** 210 points, should be 215 (Ravening Hordes 1.5.3; the errata change only its base size). The Chaos Dwarf templates’ 210 is left for that family.
+  - **Dagger of the Dark Pantheon** AP -1, should be -2 (Warriors of Chaos Journal), in the four Warriors of Chaos templates.
+  - **Sons of Ghorros** 21 points, should be 19 (Centigors 17 by erratum, +2), and the Gorehoof gets the same +1 WS and Ld (WS5, Ld8), in the three Beastmen templates.
+  - Gigantic Spawn of Nurgle: “Regenerate (5+)” renamed “Regeneration (5+)”.
+  - **Hordes of Chaos:** the Exalted Champion loses the Battle Standard Bearer option; only an Aspiring Champion or Wargor may carry it (March of Chaos).
+  - Allowlisted, citing the books: Wolves of the Sea’s BSB and Sea-Born Raiders Ambushers; Minotaur Blood Herd’s Impetuous (Bloodshed & Butchery); Wild Herd’s Ambushers (Roaming Warbands) and Primal Magic (Ancient Sorcery); the Herdstone, a special feature with no troop type or Unit Strength; Preyton W5 (erratum).
+  - Checked against Ravening Hordes and its errata, the Warriors of Chaos and Beastmen Journals, March of Chaos (read as page images), Razing of Westerland and the Orc & Goblin Journal (Bonegrinder Giant): every other profile, weapon, option cost and composition matches. The Gigantic Spawn’s talons and maws match the Journal.
+  - Open questions for the user: the Marauder Tribe Huscarls’ rider M (Journal prints 4, the template has “-” as for other cavalry riders), and the Gigantic Spawn’s Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness and Beastmen Brayherds, which its entry doesn’t list.
 
 ## Open questions
 
@@ -116,6 +127,6 @@ From the consistency review (2026-12-14), still to fix in their families:
   - Daemons of Chaos Renegades: Disc of Tzeentch tally 1, should be 2.
 - **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type.
 - **Named characters without Upper Limit 1:** Kiknik Toofsnatcha (Orc & Goblin Tribes, Nomadic Waaagh!), Ogdruz Swampdigga (Orc & Goblin Tribes).
-- **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; Gorebeast Chariot has no Armour Value; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
+- **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
 - **Errata to check in their families:** Lion Guard 17 points and Merwyrms 200 points (War of Settra’s Fury errata, High Elves).
-- **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail, and the Beastmen Brayherds Gigantic Spawn talons and maws, both copied from Warriors of Chaos.
+- **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail (copied from Warriors of Chaos).
