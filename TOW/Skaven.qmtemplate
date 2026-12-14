@@ -322,7 +322,7 @@
 								<key>Name</key>
 								<string>shield</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 							</dict>
 						</array>
 						<array>
@@ -784,7 +784,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>throwing stars</string>
+								<string>throwing weapons</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -1015,7 +1015,7 @@
 								<key>Special Rules</key>
 								<string>Heavy chariot; Armour Value 4+; Dragged Along, Fear, Frenzy, Great Censer, Impact Hits (D3+1), Large Target, Magic Resistance (-1), Poisoned Attacks, Scurrying Masses, Stomp Attacks (D3+1)</string>
 								<key>Stats</key>
-								<string>M2•WS–•BS–•S5•T6•W5•I–•A–•Ld–</string>
+								<string>M2•WS–•BS–•S5•T6•W(+5)•I–•A–•Ld–</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1120,7 +1120,7 @@
 								<key>Name</key>
 								<string>shield</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 							</dict>
 						</array>
 						<array>
@@ -1723,10 +1723,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Limit Per Points</key>
-					<real>1000</real>
-					<key>Lower Limit</key>
-					<integer>1</integer>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -1741,7 +1737,7 @@
 						</dict>
 					</array>
 					<key>Maximum Size</key>
-					<integer>40</integer>
+					<integer>-1</integer>
 					<key>Minimum Size</key>
 					<integer>20</integer>
 					<key>Name</key>
@@ -1750,7 +1746,8 @@
 					<real>4</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>(Renegades unrestricted)</string>
+						<string>1+ per 1,000 points for Legacy</string>
+						<string>20-40 models for Legacy</string>
 					</array>
 					<key>Size</key>
 					<integer>20</integer>
@@ -1809,7 +1806,7 @@
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>2</real>
 							</dict>
 						</array>
 						<array>
@@ -2046,7 +2043,7 @@
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Close Order, Fight in Extra Rank, Horde, Scurry Away, Warband</string>
+					<string>War beasts; Close Order, Fight in Extra Rank, Horde, Scurry Away, Warband</string>
 					<key>Stats</key>
 					<string>M6•WS2•BS0•S2•T3•W1•I4•A1•Ld3</string>
 					<key>Tallies</key>
@@ -2144,6 +2141,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2188,7 +2187,7 @@
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>2</real>
 							</dict>
 						</array>
 					</array>
@@ -2222,14 +2221,15 @@
 					<real>7</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Renegades: 0-1 if army includes Plague Priest, or Stormvermin option</string>
+						<string>Renegades</string>
+						<string>instead of Stormvermin</string>
 					</array>
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Close Order, Frenzy, Horde, Scurry Away, Warband</string>
 					<key>Stats</key>
-					<string>M5•WS4•BS3•S3•T4•W1•I3•A1•Ld5</string>
+					<string>M5•WS3•BS3•S3•T4•W1•I3•A1•Ld5</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -2638,6 +2638,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2682,17 +2684,10 @@
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>2</real>
 							</dict>
 						</array>
 					</array>
-					<key>Link Requirement</key>
-					<dict>
-						<key>Names</key>
-						<array>
-							<string>Plague Priest</string>
-						</array>
-					</dict>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -2716,14 +2711,14 @@
 					<real>7</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>0-1 per Plague Priest (Renegades unrestricted)</string>
+						<string>0-1 per Plague Priest for Legacy</string>
 					</array>
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Close Order, Frenzy, Horde, Scurry Away, Warband</string>
 					<key>Stats</key>
-					<string>M5•WS4•BS3•S3•T4•W1•I3•A1•Ld5</string>
+					<string>M5•WS3•BS3•S3•T4•W1•I3•A1•Ld5</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -2737,23 +2732,6 @@
 					</array>
 				</dict>
 				<dict>
-					<key>Command</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Sharpshooter</string>
-								<key>Points</key>
-								<real>10</real>
-								<key>Stats</key>
-								<string>M5•WS3•BS4•S3•T3•W1•I3•A2•Ld5</string>
-							</dict>
-						</array>
-					</array>
 					<key>Equipment</key>
 					<array>
 						<array>
@@ -3780,7 +3758,25 @@
 	</array>
 	<key>System</key>
 	<string>TOW</string>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Army</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Legacy</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Renegades</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
