@@ -79,7 +79,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Mechanical fixes: S+N Strength, Extra Attacks (+1) (braces of drakefire pistols) and “Strollaz’ Rune” with a curly apostrophe, in all five templates.
   - Dwarf Cart gains “Armour Value 5+” in all five templates, as the Journal prints it.
   - Gyrocopters (1-6 models) set Use Size, in the Grand Army and Expeditionary Force.
-  - Prince Ulther’s Dragon Company is “Heavy infantry”, not a named character: it’s a unit, and its Upper Limit 1 keeps it unique. Its source isn’t in the books folder, so its profiles aren’t checked.
+  - Prince Ulther’s Dragon Company keeps “(named character)”, which is intentional (user). Its source isn’t in the books folder, so it isn’t checked and isn’t changed.
   - Carried across to the Empire and Renegade Crowns templates: The Empire of Man, City-state of Nuln and Renegade Crowns gain the Weapon Runes, Standard Runes and Runic Tattoos categories, so their Dwarf mercenaries’ rune allowances can be spent. The Empire of Man gains 0-3 Doomseekers as Mercenaries (Dwarfen Mountain Holds Journal, Dogs of War).
   - Allowlisted, citing the reviews: Royal Clan’s +25 Standard rune allowances (Riches & Heirlooms), and the Bugman’s-only carts in Royal Clan and Slayer Host. Goblin-Hewer crew W2 A2 is an erratum.
   - Stat check: every other profile, weapon, option cost and composition matches Forces of Fantasy, its errata, the Journal or Battle March. Slayer Host’s list and the Brotherhood of Grimnir match War of Settra’s Fury (read as page images).
