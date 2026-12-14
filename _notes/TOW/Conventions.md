@@ -47,6 +47,7 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
 - **Forms:** `R:Combat•S:S•AP-1`, `R18"•S4•AP-1` and `R:N/A•S2•AP-3`. AP with no value is `AP-`, and AP that doesn’t apply is `AP:N/A`.
 - **Strength modifiers** are written `S+1` and `S-1`, never `S:S+1` (2026-12-15). Unmodified Strength stays `S:S`.
 - **Notes:** when a weapon has notes, its Special Rules end with plain **“Notes”**. Never add a book reference such as “Notes (RH p76)”.
+- **Restriction-only notes** (user, 2026-12-15): a note that only says who may take the weapon, such as “Liche Priests only”, gets no “Notes”. The restriction becomes a prerequisite instead (`Liche Priest`, `cavalry/monster`). A note limiting an item to one Army of Infamy needs no prerequisite, because the item is only in that template. A note that also changes how the weapon works keeps “Notes”, and its restriction is still a prerequisite.
 - **Bracketed characteristics** in a weapon profile, such as `I(+1)`, raise the wielder’s own characteristic. The app supports this (System file review, Diestro’s Blade).
 - **Characteristic modifiers** are written one characteristic at a time: `•WS(+1)•I(+1)`, never `•(WS+1•I+1)` (2026-12-15).
 - **Option stat modifiers** of the form “WS=3” are deliberate.
