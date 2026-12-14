@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, and Warriors of Chaos with Beastmen (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, and High Elves (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, and Warriors
 | 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
 | 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 83 | done | done | done | to do | done |
 | 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | done | done | done | to do | done |
-| 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
+| 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | done | done | done | to do | done |
 | 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | done | done | done | to do | done |
 | 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | done | done | done | to do | done |
 | 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | done | done | done | to do | done |
@@ -104,6 +104,15 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Checked against Ravening Hordes and its errata, the Warriors of Chaos and Beastmen Journals, March of Chaos (read as page images), Razing of Westerland and the Orc & Goblin Journal (Bonegrinder Giant): every other profile, weapon, option cost and composition matches. The Gigantic Spawn’s talons and maws match the Journal.
   - **Gigantic Spawn of Chaos** loses its Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness and Beastmen Brayherds; its entry doesn’t list the rule (user). Wolves of the Sea keeps it (Favour of the Gods).
   - **Marauder Tribe Huscarls** and their First Sword have M4, as the Journal prints it, though cavalry riders are usually “-” (user).
+- **High Elves** (2026-12-15):
+  - Mechanical fixes in all three templates: S+N Strength and free crew Counts.
+  - **Tiranoc Chariot as a character mount:** the charioteers had WS3 BS3; Forces of Fantasy prints WS4 BS4, as the unit already had.
+  - **Chieftain’s Chariot** (Korhil Lionmane, Chracian Chieftain): the Charioteer’s Ld 8 is “-”, as the Journal prints it.
+  - **Ring of Fury*** and **Gem of Courage*** gain the “*” the Journal prints, so “Multiple” is right.
+  - **Bow of the Seafarer** gains “Notes” (counts as a Bow of Avelorn, shoots like a bolt thrower). The Woodsman’s Axe and Blade of Sea Gold lose theirs: the note only restricts them to the one Army of Infamy they’re in.
+  - **Chracian Warhost and Sea Guard Garrison** lose their empty Mercenaries and Allies roles; neither list allows them.
+  - Allowlisted, citing the Journal: the Elven Honours and mounts each Army of Infamy forbids (Chracian Pride, Armies of the Sea Lord), Sea Guard’s Regimental Unit (Pride of the Fleet), and the Lion Guard 17 and Merwyrm 200 errata, which the templates already had. The statcheck’s mount differences (War Lions on a Lion Chariot, Flamespyre Phoenix) compare the mount profile with the standalone unit.
+  - Checked against Forces of Fantasy, its errata and FAQ, and the High Elf Journal: every other profile, weapon, option cost, army list and Battle Standard Bearer matches.
 
 ## Open questions
 
@@ -129,5 +138,4 @@ From the consistency review (2026-12-14), still to fix in their families:
 - **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type.
 - **Named characters without Upper Limit 1:** Kiknik Toofsnatcha (Orc & Goblin Tribes, Nomadic Waaagh!), Ogdruz Swampdigga (Orc & Goblin Tribes).
 - **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
-- **Errata to check in their families:** Lion Guard 17 points and Merwyrms 200 points (War of Settra’s Fury errata, High Elves).
 - **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail (copied from Warriors of Chaos).
