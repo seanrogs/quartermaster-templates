@@ -342,7 +342,7 @@
 					<key>Category</key>
 					<string>Arcane Item</string>
 					<key>Name</key>
-					<string>Ord of Midsummer</string>
+					<string>Orb of Midsummer</string>
 					<key>Points</key>
 					<real>35</real>
 				</dict>
@@ -2605,9 +2605,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hawks Talon</string>
+								<string>Hawk’s Talon</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Multiple Shots (D3+1)</string>
+								<key>Stats</key>
+								<string>R30"•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2634,8 +2638,45 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Spear of Kurnous</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>ranged</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R18"•S:S+1•AP-2</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>combat</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+1•AP-2</string>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Notes</string>
 							</dict>
 						</array>
 					</array>
@@ -5476,6 +5517,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

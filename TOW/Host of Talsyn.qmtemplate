@@ -348,7 +348,7 @@
 					<key>Category</key>
 					<string>Arcane Item</string>
 					<key>Name</key>
-					<string>Ord of Midsummer</string>
+					<string>Orb of Midsummer</string>
 					<key>Points</key>
 					<real>35</real>
 				</dict>
@@ -669,7 +669,7 @@
 								<key>Name</key>
 								<string>arcane bodkins</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -677,7 +677,7 @@
 								<key>Name</key>
 								<string>hagbane tips</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -693,7 +693,7 @@
 								<key>Name</key>
 								<string>swiftshiver shards</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -942,7 +942,7 @@
 								<key>Special Rules</key>
 								<string>Behemoth; Close Order, Fly (10), Large Target, Stomp Attacks (D6), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS6•BS-•S7•T(+3)•W(+6)•I4•A4•Ld-</string>
+								<string>M6•WS6•BS-•S7•T(+3)•W(+6)•I4•A6•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1020,7 +1020,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire and Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
+					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire &amp; Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
 					<key>Stats</key>
 					<string>M5•WS7•BS7•S4•T3•W3•I6•A4•Ld10</string>
 					<key>Tallies</key>
@@ -1076,6 +1076,10 @@
 								<string>Spear of Talsyn</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1836,6 +1840,10 @@
 								<string>Asrai spear</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Fight in Extra Rank, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2318,7 +2326,7 @@
 								<key>Name</key>
 								<string>arcane bodkins</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2326,7 +2334,7 @@
 								<key>Name</key>
 								<string>hagbane tips</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2342,7 +2350,7 @@
 								<key>Name</key>
 								<string>swiftshiver shards</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2579,7 +2587,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire and Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
+					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire &amp; Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS6•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -3303,9 +3311,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hawks Talon</string>
+								<string>Hawk’s Talon</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Multiple Shots (D3+1)</string>
+								<key>Stats</key>
+								<string>R30"•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3332,8 +3344,45 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Spear of Kurnous</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>ranged</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R18"•S:S+1•AP-2</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>combat</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S+1•AP-2</string>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Notes</string>
 							</dict>
 						</array>
 					</array>
@@ -3662,26 +3711,22 @@
 					<array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
-								<string>hand weapon</string>
+								<string>hand weapons</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
 								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>sapwood flesh</string>
 								<key>Options</key>
@@ -3797,6 +3842,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4562,33 +4609,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic</key>
-					<array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Drilled</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Veteran</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
-							</dict>
-						</array>
-					</array>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -4867,7 +4887,7 @@
 								<key>Name</key>
 								<string>Handmaiden of the Thorn</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>8</real>
 								<key>Stats</key>
 								<string>M-•WS4•BS6•S3•T3•W1•I4•A1•Ld9</string>
 							</dict>
@@ -5282,7 +5302,7 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>50</real>
+										<real>25</real>
 										<key>Name</key>
 										<string>Magic Items</string>
 									</dict>
@@ -5396,7 +5416,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (Character), Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
+					<string>Regular infantry; Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS4•S4•T3•W1•I6•A2•Ld8</string>
 					<key>Tallies</key>
@@ -5501,6 +5521,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
