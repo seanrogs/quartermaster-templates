@@ -2394,7 +2394,7 @@
 								<key>Special Rules</key>
 								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
-								<string>M-•WS-•BS-•S5•T5•W4•I-•A-•Ld-</string>
+								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -2438,6 +2438,10 @@
 											<string>venomous tail</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Poisoned Attacks, Strike First, Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-</string>
 										</dict>
 									</array>
 								</array>
@@ -2774,7 +2778,7 @@
 								<key>Special Rules</key>
 								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
-								<string>M-•WS-•BS-•S5•T5•W4•I-•A-•Ld-</string>
+								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -3820,7 +3824,7 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>heavy armour</string>
+								<string>full plate armour</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -5656,7 +5660,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -5779,6 +5783,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5927,7 +5933,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Big ‘Uns</string>
+								<string>Big ’Uns</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -6029,6 +6035,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -6162,7 +6170,7 @@
 								<real>0</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1</string>
+									<string>0-1 per 1,000 points</string>
 								</array>
 							</dict>
 						</array>

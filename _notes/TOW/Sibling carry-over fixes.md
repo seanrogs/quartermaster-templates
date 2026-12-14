@@ -55,3 +55,43 @@ Checked and left alone:
     - “Regular Infantry” is now “Regular infantry” in High Elf Realms, Sea Guard Garrison and The Chracian Warhost.
     - “(Named character)” is now “(named character)” in Dwarfen Mountain Holds, Expeditionary Force, Guardians of the Underway, Royal Clan and Slayer Host.
     - “(Character)” is now “(character)” in Ogre Kingdoms and Ogre Kingdoms Renegades.
+
+## Third review
+
+A third review compared every same-named unit, option and item across all templates. Its findings are fixed as follows.
+
+### Carry-overs
+
+17. **Dwarf runes** in Guardians of the Underway and Slayer Host:
+    - Stalwart Rune 15 → **5** points.
+    - The restricted runes now have their prerequisites, as in Dwarfen Mountain Holds: Rune of Speed and Master Rune of Flight (hand weapon), Master Rune of Balance and Rune of Spellbreaking (Anvil of Doom / Runesmiths), Master Rune of Grungni (Battle Standard Bearer), Rune of Skewering (bolt thrower) and Master Rune of Immolation (cannon).
+18. **Armour of the Ages** in Barrow Kingdoms now needs infantry, cavalry or a chariot.
+19. **Pelt of Midnight** now needs infantry in Warriors of Chaos, Heralds of Darkness, Wolves of the Sea and Hordes of Chaos, as in the Beastmen lists.
+20. **Gor Herd** in Wolves of the Sea: the magic standard is now 0-1 per 1,000 points, and additional hand weapons are the default.
+21. **Centigor Herd** in Heralds of Darkness: the magic standard is now 0-1 per 1,000 points.
+22. **Veteran Abilities** are for infantry and cavalry only, not swarms or war beasts (Razing of Westerland). The allowance is removed from:
+    - The Chaos Giant in Beastmen Brayherds, Minotaur Blood Herd and Wild Herd.
+    - The Gigantic Spawn in Beastmen Brayherds.
+    - Giant Rats in Skaven and Skaven Renegades.
+23. **Sea Guard Garrison Commander’s Griffon** T(+1) → **T(+2)**.
+24. **Wild Riders**, Core copy in Orion’s Wild Hunt: unit size 5+ → **4+**.
+25. **Wyrmbreath Vial** in Renegade Crowns now has its profile.
+26. **Free Company Militia** in Vampire Counts Renegades 5 → **6** points.
+27. **Bonegrinder Giant** in Ogre Kingdoms Renegades T6 → **T7**.
+28. **Orc and Goblin units in Chaos Dwarfs Renegades**, matched to Orc & Goblin Tribes:
+    - The Boar Chariot mount is W(+4).
+    - The Wyvern’s venomous tail has its profile.
+    - The Black Orc Mob has full plate armour.
+    - Orc and Goblin Mob magic standards are 0-1 per 1,000 points.
+    - Goblin Mob Skirmishers are 0-1 per 1,000 points.
+    - The Big ’Uns option has the correct apostrophe.
+
+### Consistency and profiles
+
+29. **References:** weapon notes no longer carry book references: “Notes (RH p76)” is now just “Notes” everywhere, including Bloodline Entourage.
+30. **Chaos Giant:** “*Pick Up And…” now uses an ellipsis in Ogre Kingdoms, Ogre Kingdoms Renegades and Chaos Dwarfs Renegades.
+31. **High Elf Great Eagles** now have the serrated maw profile. Wicked claws are left without one.
+32. **Wood Elf Great Eagles:** the mount and unit are “Monstrous creature” with “Stomp Attacks (1)”, as printed. The Unicorn’s rule is “Armour Bane (2, Unicorn only)”.
+33. **Dark Elf Manticores** (Dark Elves and Dark Elves Renegades) now have the venomous tail profile from Warriors of Chaos.
+34. **Cockatrice** in Beastmen Brayherds and Wild Herd: petrifying gaze and acidic vomit now have their Ravening Hordes profiles.
+35. **Unit Strength:** the single-model Sea Guard Garrison and Chracian Warhost tallies now set “Use Size”, as in High Elf Realms. This doesn't change any total.
