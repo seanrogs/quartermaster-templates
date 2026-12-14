@@ -56,6 +56,10 @@
 					<string>Whip of Agony</string>
 					<key>Points</key>
 					<real>20</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>High Beastmaster</string>
+					</array>
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
@@ -180,6 +184,10 @@
 					<string>Hydra’s Tooth</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Special Rules</key>
+					<string>Magical Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
+					<key>Stats</key>
+					<string>R9"•S:S•AP-3</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -219,10 +227,16 @@
 				<dict>
 					<key>Category</key>
 					<string>Arcane Item</string>
+					<key>Multiple</key>
+					<true/>
 					<key>Name</key>
-					<string>Tome of Furion</string>
+					<string>Tome of Furion*</string>
 					<key>Points</key>
 					<real>15</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per model</string>
+					</array>
 				</dict>
 			</array>
 		</dict>
@@ -480,7 +494,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Counter Charge, Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -722,27 +736,9 @@
 											<real>15</real>
 										</dict>
 									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Renegades</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Prerequisite</key>
-											<array>
-												<string>Renegades</string>
-											</array>
-											<key>Stats</key>
-											<string>T+1</string>
-										</dict>
-									</array>
 								</array>
 								<key>Points</key>
-								<real>150</real>
+								<real>130</real>
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror, Wilful Beast</string>
 								<key>Stats</key>
@@ -781,10 +777,6 @@
 								</array>
 								<key>Points</key>
 								<real>35</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Renegades</string>
-								</array>
 								<key>Special Rules</key>
 								<string>Monstrous cavalry; Armour Bane (1, Dark Pegasus only), Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
@@ -1011,7 +1003,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Counter Charge, Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -1417,7 +1409,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Counter Charge, Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -1548,10 +1540,6 @@
 								</array>
 								<key>Points</key>
 								<real>35</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Renegades</string>
-								</array>
 								<key>Special Rules</key>
 								<string>Monstrous cavalry; Armour Bane (1, Dark Pegasus only), Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
@@ -1778,7 +1766,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Counter Charge, Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -1866,6 +1854,20 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>hand weapon</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>whip</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -1992,7 +1994,7 @@
 											<key>Points</key>
 											<real>0</real>
 											<key>Special Rules</key>
-											<string>Cumbersome, Multiple Wounds (D3), Ponderous, Notes</string>
+											<string>Cumbersome, Multiple Wounds (D3), Notes</string>
 											<key>Stats</key>
 											<string>R24"•S6•AP-3</string>
 										</dict>
@@ -2131,7 +2133,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>150</real>
+								<real>130</real>
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror, Wilful Beast</string>
 								<key>Stats</key>
@@ -2254,7 +2256,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3113,8 +3115,6 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
-								<key>Special Rules</key>
-								<string>Fast Cavalry; Murderous Prowess</string>
 								<key>Stats</key>
 								<string>M9•WS3•BS-•S3•T-•W-•I4•A1•Ld-</string>
 							</dict>
@@ -3233,7 +3233,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>10</integer>
+					<integer>5</integer>
 					<key>Name</key>
 					<string>Witch Elves</string>
 					<key>Points</key>
@@ -3243,9 +3243,9 @@
 						<string>Death Hag</string>
 					</array>
 					<key>Size</key>
-					<integer>10</integer>
+					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Close Order, Elven Reflexes, Frenzy, Hatred (High Elves), Horde, Loner, Murderous, Poisoned Attacks</string>
+					<string>Regular infantry; Close Order, Frenzy, Hatred (High Elves), Horde, Loner, Murderous, Poisoned Attacks, Strike First, Warband</string>
 					<key>Stats</key>
 					<string>M5•WS4•BS4•S3•T3•W1•I5•A1•Ld8</string>
 					<key>Tallies</key>
@@ -3391,7 +3391,7 @@
 								<key>Special Rules</key>
 								<string>Cleaving Blow, Requires Two Hands</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-1</string>
+								<string>R:Combat•S:S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3981,7 +3981,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M-•WS4•BS4•S4•T4•W1•I5•A2•Ld9</string>
+								<string>M-•WS5•BS4•S4•T4•W1•I5•A2•Ld9</string>
 							</dict>
 						</array>
 						<array>
@@ -4137,7 +4137,7 @@
 					<key>Special Rules</key>
 					<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Close Order, Counter Charge, Elven Reflexes, Fear, First Charge, Hatred (High Elves), Stupidity, Swiftstride</string>
 					<key>Stats</key>
-					<string>M-•WS4•BS4•S4•T4•W1•I5•A1•Ld9</string>
+					<string>M-•WS5•BS4•S4•T4•W1•I5•A1•Ld9</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4224,7 +4224,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Cumbersome, Multiple Wounds (D3), Ponderous, Notes</string>
+								<string>Cumbersome, Multiple Wounds (D3), Notes</string>
 								<key>Stats</key>
 								<string>R24"•S6•AP-3</string>
 							</dict>
@@ -4489,22 +4489,6 @@
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-</string>
 							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>serrated maws</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Renegades</string>
-								</array>
-								<key>Special Rules</key>
-								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
-								<key>Stats</key>
-								<string>R:Combat•S:S•AP-1</string>
-							</dict>
 						</array>
 						<array>
 							<dict>
@@ -4623,6 +4607,10 @@
 								<string>cavernous maw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Killing Blow, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4637,6 +4625,10 @@
 								<string>writhing tentacles</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 					</array>
@@ -4799,15 +4791,15 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>10</integer>
+					<integer>5</integer>
 					<key>Name</key>
 					<string>Sisters of Slaughter</string>
 					<key>Points</key>
 					<real>14</real>
 					<key>Size</key>
-					<integer>10</integer>
+					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Dance of Death, Hatred (High Elves), Impetuous, Loner, Murderous, Open Order, Strike First, Skirmishers, Warband, First to the Fray</string>
+					<string>Regular infantry; Dance of Death, Hatred (High Elves), Murderous, Open Order, Strike First, Skirmishers, Warband, First to the Fray</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS4•S3•T3•W1•I6•A2•Ld9</string>
 					<key>Tallies</key>
@@ -4895,7 +4887,7 @@
 											<key>Points</key>
 											<real>0</real>
 											<key>Special Rules</key>
-											<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
+											<string>Magical Attacks, Multiple Shots (D3), Multiple Wounds (D3), Notes</string>
 											<key>Stats</key>
 											<string>R18"•S2•AP:N/A</string>
 										</dict>
@@ -4919,7 +4911,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value 4+; Close Order, Dragged Along, Elven Reflexes, Frenzy, Hatred (High Elves), Impact Hits (D6+1), Impetuous, Large Target, Magic Resistance (-1), Murderous, Poisoned Attacks, Stony Stare, Terror</string>
+					<string>Heavy chariot; Armour Value 4+; Close Order, Will of the Gods, Elven Reflexes, Hatred (High Elves), Impact Hits (D6+1), Impetuous, Large Target, Magic Resistance (-1), Murderous, Poisoned Attacks, Stony Stare, Terror</string>
 					<key>Stats</key>
 					<string>M7•WS-•BS-•S5•T5•W5•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -5007,6 +4999,10 @@
 								<string>serrated maws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
 						<array>
@@ -5021,6 +5017,10 @@
 								<string>fiery breath</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon, Flaming Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:N/A•S*•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -5290,6 +5290,18 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>halberd</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
 								<key>Count</key>
 								<integer>1</integer>
 								<key>Default</key>
@@ -5301,7 +5313,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
+								<string>Magical Attacks, Multiple Shots (D3), Multiple Wounds (D3), Notes</string>
 								<key>Stats</key>
 								<string>R18"•S2•AP:N/A</string>
 							</dict>
@@ -5435,8 +5447,6 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
-								<key>Special Rules</key>
-								<string>Fast Cavalry; Murderous Prowess</string>
 								<key>Stats</key>
 								<string>M9•WS3•BS-•S3•T-•W-•I4•A1•Ld-</string>
 							</dict>
@@ -5599,6 +5609,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
