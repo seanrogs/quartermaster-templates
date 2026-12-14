@@ -21,7 +21,7 @@ Each Hordes of Chaos unit was compared in full with the same unit in the Warrior
 2. **Chosen Chaos Knights:** 0-1 may be taken as Special only if the General is a Chaos Lord, Exalted Champion or Daemon Prince. The template has the 0-1 but not the General condition (the Core Chosen Chaos Warriors have it).
 3. **Daemon Prince:** the Level 2 Wizard option's "no Mark of Khorne" limit is stored as special rules rather than a prerequisite, so it isn't enforced.
 4. **Exalted Champion and Sorcerer Lord:** the Chaos Dragon's and Manticore's Unit Strength tallies are 9 and 7. The Grand Army has 8 and 6, the rider's 3 Wounds plus the monster's.
-5. **Chosen Chaos Warriors and Chosen Chaos Knights** have the Chaotic Trait group twice.
+5. **Chosen Chaos Warriors and Chosen Chaos Knights** have the Chaotic Trait group twice. (Wrong: they may take two Chaotic Traits, so the second group was restored in the Razing of Westerland fixes.)
 6. **Gor Herd:**
    - The magic standard is missing its '0-1 per 1,000 points' limit.
    - The additional hand weapons are an option instead of fixed equipment.
