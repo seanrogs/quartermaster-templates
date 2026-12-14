@@ -1,6 +1,6 @@
 # Forces of Fantasy review
 
-Review of the five Grand Army templates (Dwarfen Mountain Holds, Kingdom of Bretonnia, The Empire of Man, Wood Elf Realms, High Elf Realms) against **Forces of Fantasy 1.5.3** and the **Forces of Fantasy FAQ & Errata 1.5.3** (July 2026). No template has been changed yet.
+Review of the five Grand Army templates (Dwarfen Mountain Holds, Kingdom of Bretonnia, The Empire of Man, Wood Elf Realms, High Elf Realms) against **Forces of Fantasy 1.5.3** and the **Forces of Fantasy FAQ & Errata 1.5.3** (July 2026). The fixes below have been made in these templates and carried into the Armies of Infamy and Arcane Journal lists that share their units (see “Sibling carry-over fixes”).
 
 Units and items from other publications (named characters, Arcane Journal units and items, Runic Tattoos and so on) were not checked, except where an Arcane Journal erratum touches them.
 
