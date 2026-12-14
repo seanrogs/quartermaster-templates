@@ -85,7 +85,7 @@
 					<key>Points</key>
 					<real>35</real>
 					<key>Special Rules</key>
-					<string>Extra Attacks (D3), Magical Attacks, Requires Two Hands, Notes</string>
+					<string>Extra Attacks (+D3), Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S•AP-1</string>
 				</dict>
@@ -1370,7 +1370,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Killing Blow, Magical Attacks, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+1•AP-1</string>
+								<string>R:Combat•S+1•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1476,6 +1476,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1681,7 +1683,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -4118,7 +4120,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>6</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -4254,7 +4256,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -10383,6 +10385,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261214</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

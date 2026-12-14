@@ -85,7 +85,7 @@
 					<key>Points</key>
 					<real>35</real>
 					<key>Special Rules</key>
-					<string>Extra Attacks (D3), Magical Attacks, Requires Two Hands, Notes</string>
+					<string>Extra Attacks (+D3), Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S•AP-1</string>
 				</dict>
@@ -96,10 +96,6 @@
 					<string>Von Trickschotte’s Wondrous Arquebus</string>
 					<key>Points</key>
 					<real>25</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>City-state of Nuln</string>
-					</array>
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Multiple Wounds (D3), Notes</string>
 					<key>Stats</key>
@@ -267,10 +263,6 @@
 					<string>The Banner of the Free State of Nuln</string>
 					<key>Points</key>
 					<real>20</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>City-state of Nuln</string>
-					</array>
 				</dict>
 			</array>
 		</dict>
@@ -311,13 +303,9 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Squintsoffen’s Marvellous Magnifier</string>
+					<string>Squintsoffen’s Marvellous Magnifier*</string>
 					<key>Points</key>
 					<real>35</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>City-state of Nuln</string>
-					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -1210,7 +1198,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2578,7 +2566,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>6</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2714,7 +2702,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -5343,8 +5331,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Limit Per Points</key>
-					<real>1000</real>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -5402,8 +5388,6 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
-					<key>Upper Limit</key>
-					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -5637,6 +5621,7 @@
 					<array>
 						<string>Helblaster Volley Gun</string>
 						<string>Helstorm Rocket Battery</string>
+						<string>Steam Tank</string>
 					</array>
 					<key>Upper Limit</key>
 					<integer>2</integer>
@@ -6633,6 +6618,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261214</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>
