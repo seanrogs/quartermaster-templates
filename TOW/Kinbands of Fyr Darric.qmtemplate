@@ -650,6 +650,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -1339,7 +1341,7 @@
 								<key>Name</key>
 								<string>arcane bodkins</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1347,7 +1349,7 @@
 								<key>Name</key>
 								<string>hagbane tips</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1363,7 +1365,7 @@
 								<key>Name</key>
 								<string>swiftshiver shards</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1600,7 +1602,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire and Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
+					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire &amp; Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS6•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -1639,7 +1641,7 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>50</real>
+										<real>25</real>
 										<key>Name</key>
 										<string>Magic Items</string>
 									</dict>
@@ -1770,7 +1772,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (Character), Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
+					<string>Regular infantry; Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS4•S4•T3•W1•I6•A2•Ld8</string>
 					<key>Tallies</key>
@@ -1792,6 +1794,17 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>25</real>
+										<key>Name</key>
+										<string>Magic Items</string>
+									</dict>
+								</array>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -1812,9 +1825,11 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>25</real>
+										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -1963,6 +1978,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -1973,6 +1990,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -2023,7 +2042,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Mount</key>
 					<array>
 						<array>
@@ -2092,7 +2111,7 @@
 					<key>Points</key>
 					<real>17</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Special Rules</key>
 					<string>Light cavalry; Elven Reflexes, Fast Cavalry, Fire &amp; Flee, Open Order, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
@@ -2250,6 +2269,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -2260,6 +2281,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -2358,7 +2381,7 @@
 								<key>Points</key>
 								<real>8</real>
 								<key>Stats</key>
-								<string>M-•WS4•BS4•S3•T4•W2•I4•A2•Ld8</string>
+								<string>M-•WS4•BS5•S3•T4•W2•I4•A2•Ld8</string>
 							</dict>
 						</array>
 					</array>
@@ -2493,7 +2516,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Evasive, Fear, Feigned Flight, Fire &amp; Flee, Fly (10), Skirmishers, Swiftstride</string>
+					<string>Monstrous cavalry; Elven Reflexes, Evasive, Fear, Feigned Flight, Fire &amp; Flee, Fly (10), Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS4•BS4•S3•T4•W2•I4•A1•Ld8</string>
 					<key>Tallies</key>
@@ -2910,26 +2933,6 @@
 			<key>Upper Limit</key>
 			<real>0.25</real>
 		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Mercenaries</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
-		</dict>
 	</array>
 	<key>Role Comparisons</key>
 	<array>
@@ -2950,6 +2953,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261213</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>
