@@ -102,7 +102,8 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - **Hordes of Chaos:** the Exalted Champion loses the Battle Standard Bearer option; only an Aspiring Champion or Wargor may carry it (March of Chaos).
   - Allowlisted, citing the books: Wolves of the Sea’s BSB and Sea-Born Raiders Ambushers; Minotaur Blood Herd’s Impetuous (Bloodshed & Butchery); Wild Herd’s Ambushers (Roaming Warbands) and Primal Magic (Ancient Sorcery); the Herdstone, a special feature with no troop type or Unit Strength; Preyton W5 (erratum).
   - Checked against Ravening Hordes and its errata, the Warriors of Chaos and Beastmen Journals, March of Chaos (read as page images), Razing of Westerland and the Orc & Goblin Journal (Bonegrinder Giant): every other profile, weapon, option cost and composition matches. The Gigantic Spawn’s talons and maws match the Journal.
-  - Open questions for the user: the Marauder Tribe Huscarls’ rider M (Journal prints 4, the template has “-” as for other cavalry riders), and the Gigantic Spawn’s Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness and Beastmen Brayherds, which its entry doesn’t list.
+  - **Gigantic Spawn of Chaos** loses its Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness and Beastmen Brayherds; its entry doesn’t list the rule (user). Wolves of the Sea keeps it (Favour of the Gods).
+  - **Marauder Tribe Huscarls** and their First Sword have M4, as the Journal prints it, though cavalry riders are usually “-” (user).
 
 ## Open questions
 
