@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire and Dwarfs (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Bretonnia and Tomb Kings go first, then Empire (user, 2026-12-15). The order aft
 | 3 | System | TOW.qmsystem | 19 | | | | | |
 | 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
 | 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 83 | done | done | done | to do | done |
-| 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | | | | | |
+| 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | done | done | done | to do | done |
 | 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | | | | | |
 | 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | | | | | |
 | 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | | | | | |
@@ -74,6 +74,14 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Allowlisted, citing the reviews: Knightly Order’s order options and trait prerequisites, its mercenary White Wolf knights, Nuln’s handgun-only missile detachments, and Witchfinders’ Crusade’s Pious Fury rules.
   - Stat check: every profile and option cost matches Forces of Fantasy, its errata or the Journal (read as page images where OCR failed). Imperial Dwarf Mercenaries come from the Dwarfen Mountain Holds Journal and are checked with Dwarfs.
   - Von Trickschotte’s Wondrous Arquebus has Magical Attacks, which the Journal’s profile omits; kept, since attacks made with a magic weapon are magical.
+- **Dwarfs** (2026-12-15):
+  - Mechanical fixes: S+N Strength, Extra Attacks (+1) (braces of drakefire pistols) and “Strollaz’ Rune” with a curly apostrophe, in all five templates.
+  - Dwarf Cart gains “Armour Value 5+” in all five templates, as the Journal prints it.
+  - Gyrocopters (1-6 models) set Use Size, in the Grand Army and Expeditionary Force.
+  - Prince Ulther’s Dragon Company is “Heavy infantry”, not a named character: it’s a unit, and its Upper Limit 1 keeps it unique. Its source isn’t in the books folder, so its profiles aren’t checked.
+  - Carried across to the Empire and Renegade Crowns templates: The Empire of Man, City-state of Nuln and Renegade Crowns gain the Weapon Runes, Standard Runes and Runic Tattoos categories, so their Dwarf mercenaries’ rune allowances can be spent. The Empire of Man gains 0-3 Doomseekers as Mercenaries (Dwarfen Mountain Holds Journal, Dogs of War).
+  - Allowlisted, citing the reviews: Royal Clan’s +25 Standard rune allowances (Riches & Heirlooms), and the Bugman’s-only carts in Royal Clan and Slayer Host. Goblin-Hewer crew W2 A2 is an erratum.
+  - Stat check: every other profile, weapon, option cost and composition matches Forces of Fantasy, its errata, the Journal or Battle March. Slayer Host’s book (War of Settra’s Fury) isn’t in the books folder; its list rests on the earlier review.
 
 ## Open questions
 
@@ -90,15 +98,13 @@ None.
 
 From the consistency review (2026-12-14), still to fix in their families:
 
-- **Rune allowances with no rune categories:** City-state of Nuln, Renegade Crowns and The Empire of Man.
 - **Unit Strength:**
   - Vampire Counts Renegades: Crypt Horrors 1, should be 3; the Acolyte’s Corpse Cart mount tally 3, should be 4.
   - Jade Warriors detachments have no tally.
-  - Gyrocopter has no Use Size.
   - Miao Ying has no tally.
   - Exalted Seeker Chariot mount tally 5, should be 4.
   - Daemons of Chaos Renegades: Disc of Tzeentch tally 1, should be 2.
-- **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type; Prince Ulther’s Dragon Company is marked as a named character.
-- **Named characters without Upper Limit 1:** Kiknik Toofsnatcha (Orc & Goblin Tribes, Nomadic Waaagh!), Ogdruz Swampdigga (Orc & Goblin Tribes), Harald Gemunsen (The Empire of Man).
+- **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type.
+- **Named characters without Upper Limit 1:** Kiknik Toofsnatcha (Orc & Goblin Tribes, Nomadic Waaagh!), Ogdruz Swampdigga (Orc & Goblin Tribes).
 - **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; Gorebeast Chariot has no Armour Value; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
 - **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail, and the Beastmen Brayherds Gigantic Spawn talons and maws, both copied from Warriors of Chaos.
