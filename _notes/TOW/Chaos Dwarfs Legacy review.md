@@ -14,7 +14,7 @@ The template marks Renegades content with prerequisites such as "Renegades", "no
 The template now has an **Army** trait with **Legacy** and **Renegades** variants, so the plain ones are enforced:
 
 - "Renegades" options: full plate armour and Tauruses for the commanders, K'daai Born of Fire, the Rare Taur'ruk, Chaos Giant and Bonegrinder Giant.
-- The "no Renegades" Character Taur'ruk.
+- The Character Taur’ruk, now "Legacy" instead of "no Renegades".
 - Core Infernal Ironsworn.
 
 The changed role limits (0-2 Special war machines and unrestricted Dreadquake Mortars and Hellcannons with Renegades) are Unit Limits, which can't depend on a trait. Those stay as notes.
