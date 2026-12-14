@@ -129,6 +129,10 @@
 					<string>The Armour of the Warbird</string>
 					<key>Points</key>
 					<real>45</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -153,8 +157,10 @@
 					<string>The Mantle of Heaven</string>
 					<key>Points</key>
 					<real>20</real>
-					<key>Special Rules</key>
-					<string>infantry/cavalry</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry/cavalry</string>
+					</array>
 				</dict>
 			</array>
 		</dict>
@@ -481,7 +487,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Flaming Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
 								<key>Stats</key>
-								<string>R9"•S4•AP-1</string>
+								<string>R9"•S3•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1610,7 +1616,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Flaming Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
 								<key>Stats</key>
-								<string>R9"•S4•AP-1</string>
+								<string>R9"•S3•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1639,145 +1645,6 @@
 					<integer>1</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
-					<key>Mount</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Sky Lantern</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>4</real>
-											<key>Name</key>
-											<string>Lantern Gunner</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>M-•WS3•BS4•S-•T-•W-•I3•A1•Ld8</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Commander</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>M-•WS3•BS5•S-•T-•W-•I3•A2•Ld8</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Sky Lantern Crane Guns</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Special Rules</key>
-											<string>Armour Bane (2), Cumbersome</string>
-											<key>Stats</key>
-											<string>R36"•S6•AP-2</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>iron hail guns</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Special Rules</key>
-											<string>Move &amp; Shoot, Multiple Shots (D3), Notes</string>
-											<key>Stats</key>
-											<string>R12"•S3•AP-1</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>gunpowder bombs</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Prerequisite</key>
-											<array>
-												<string>iron hail guns</string>
-											</array>
-											<key>Special Rules</key>
-											<string>Armour Bane (1), Move &amp; Shoot, Quick Shot, Notes</string>
-											<key>Stats</key>
-											<string>R9"•S3•AP-</string>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>dragon fire bombs</string>
-											<key>Points</key>
-											<real>20</real>
-											<key>Prerequisite</key>
-											<array>
-												<string>iron hail guns</string>
-											</array>
-											<key>Special Rules</key>
-											<string>Armour Bane (1), Flaming Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
-											<key>Stats</key>
-											<string>R9"•S3•AP-1</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Sky Lantern bombs</string>
-											<key>Points</key>
-											<real>15</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>135</real>
-								<key>Special Rules</key>
-								<string>Heavy chariot; Close Order, Disengage, Eye of the Dragon, Feigned Flight, Fire &amp; Flee, Flammable, Fly (8), Heavenly Beacon, Impact Hits (D3+1, Sky Lantern only), Large Target, Reserve Move, Scouts</string>
-								<key>Stats</key>
-								<string>M1•WS-•BS-•S5•T4•W(+7)•I-•A-•Ld-</string>
-								<key>Tallies</key>
-								<array>
-									<dict>
-										<key>Count</key>
-										<real>4</real>
-										<key>Name</key>
-										<string>Unit Strength</string>
-									</dict>
-								</array>
-							</dict>
-						</array>
-					</array>
 					<key>Name</key>
 					<string>Strategist</string>
 					<key>Points</key>
@@ -2399,22 +2266,6 @@
 										</array>
 									</dict>
 								</array>
-								<array>
-									<dict>
-										<key>Name</key>
-										<string>Celestial Dragon Guard</string>
-										<key>Points</key>
-										<real>1</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Miao Ying, 0-1</string>
-										</array>
-										<key>Special Rules</key>
-										<string>Celestial Armour (6+)</string>
-										<key>Stats</key>
-										<string>WS+1•Ld+1</string>
-									</dict>
-								</array>
 							</array>
 							<key>Magic Items</key>
 							<array>
@@ -2587,22 +2438,6 @@
 								</array>
 							</dict>
 						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Celestial Dragon Guard</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Miao Ying, 0-1</string>
-								</array>
-								<key>Special Rules</key>
-								<string>Celestial Armour (6+)</string>
-								<key>Stats</key>
-								<string>WS+1•Ld+1</string>
-							</dict>
-						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -2745,22 +2580,6 @@
 										<array>
 											<string>0-1 per 1,000 points</string>
 										</array>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Name</key>
-										<string>Celestial Dragon Guard</string>
-										<key>Points</key>
-										<real>1</real>
-										<key>Prerequisite</key>
-										<array>
-											<string>Miao Ying, 0-1</string>
-										</array>
-										<key>Special Rules</key>
-										<string>Celestial Armour (6+)</string>
-										<key>Stats</key>
-										<string>WS+1•Ld+1</string>
 									</dict>
 								</array>
 							</array>
@@ -2927,22 +2746,6 @@
 								<array>
 									<string>0-1 per 1,000 points</string>
 								</array>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Celestial Dragon Guard</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Miao Ying, 0-1</string>
-								</array>
-								<key>Special Rules</key>
-								<string>Celestial Armour (6+)</string>
-								<key>Stats</key>
-								<string>WS+1•Ld+1</string>
 							</dict>
 						</array>
 					</array>
@@ -3194,7 +2997,7 @@
 											<key>Special Rules</key>
 											<string>Armour Bane (1), Flaming Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
 											<key>Stats</key>
-											<string>R9"•S4•AP-1</string>
+											<string>R9"•S3•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -3747,22 +3550,6 @@
 								</array>
 							</dict>
 						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Celestial Dragon Guard</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Miao Ying, 0-1</string>
-								</array>
-								<key>Special Rules</key>
-								<string>Celestial Armour (6+)</string>
-								<key>Stats</key>
-								<string>WS+1•Ld+1</string>
-							</dict>
-						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -3971,22 +3758,6 @@
 								<array>
 									<string>0-1 per 1,000 points</string>
 								</array>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Celestial Dragon Guard</string>
-								<key>Points</key>
-								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Miao Ying, 0-1</string>
-								</array>
-								<key>Special Rules</key>
-								<string>Celestial Armour (6+)</string>
-								<key>Stats</key>
-								<string>WS+1•Ld+1</string>
 							</dict>
 						</array>
 					</array>
@@ -4368,16 +4139,6 @@
 			</array>
 			<key>Upper Limit</key>
 			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
 		</dict>
 	</array>
 	<key>Role Comparisons</key>
