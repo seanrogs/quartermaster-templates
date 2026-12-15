@@ -21,7 +21,7 @@ done = set()
 def rec(x):
     if isinstance(x, dict):
         key = x.get('filename') or x.get('name')
-        if key in names and 'version' in x:
+        if key in names and 'version' in x and str(x.get('id', '')).startswith('TOW-'):
             x['version'] = date
             done.add(key)
         for v in x.values():
