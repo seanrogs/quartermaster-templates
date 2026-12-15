@@ -11,7 +11,7 @@ Tracks each family through the process agreed on 2026-12-14. PR 10 stays a draft
    Differences an erratum explains go in the allowlist with codes `STAT` and `STAT-OPT`. OCR’d books (River of Bones, March of Chaos) read across columns, so check a doubtful line on the page image.
 2. **Lint and triage.** Run `python3 tools/tow_lint.py --family "<family>" --warn`. Each finding is either:
    - fixed;
-   - recorded in `tools/tow_lint_allow.json` with the Conventions entry or review note that settles it; or
+   - recorded in `tools/tow_lint_allow.json` with the Conventions entry that settles it; or
    - batched as a question for the user.
 3. **Fix the source first, then propagate.** Fix the Grand Army (or the unit’s source template), then carry the fix to every template that borrows the unit, by script.
 4. **Re-lint to zero** errors for the family, and zero for every family that borrows from it.
@@ -161,11 +161,19 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
 
 None.
 
+## Not checked
+
+Left from the per-book reviews (folded in 2026-12-15):
+
+- **Champion of Ruin** and **Chieftain of Ruin** (Warriors of Chaos and Beastmen templates) come from a later Journal and haven’t been checked against it.
+- **Ungrim Ironfist:** Royal Clan lets Slayers be Core and Doomseekers Special with Ungrim; the Journal’s wording on which armies he may lead isn’t checked.
+- **Journal item notes:** Beastmen and Tomb Kings Journal items match in name, points and category; their notes aren’t recorded in the templates.
+
 ## Before merging
 
 - [ ] Every family row complete (Legacy and Renegades rows 14–20: crossover check only).
 - [ ] `python3 tools/tow_lint.py` reports 0 errors outside the Legacy and Renegades templates.
-- [ ] One final independent review, given `Conventions.md`, `tools/tow_sources.json` and this file.
+- [x] One final independent review, given `Conventions.md`, `tools/tow_sources.json` and this file (2026-12-15; findings fixed, see Final review).
 - [ ] PR 10 marked ready for review.
 
 ## Known findings carried into the family passes
@@ -179,5 +187,5 @@ From the consistency review (2026-12-14), still to fix in their families:
   - Exalted Seeker Chariot mount tally 5, should be 4.
   - Daemons of Chaos Renegades: Disc of Tzeentch tally 1, should be 2.
 - **Troop types:** Miao Ying has no unit troop type (each form carries its own; allowlisted).
-- **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
+- **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type. (The Tomb King Warsphinx’s Tomb Guard Crew was fixed in the final review.)
 - **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail (copied from Warriors of Chaos).

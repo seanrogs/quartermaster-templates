@@ -7,7 +7,7 @@ The single reference for how the Warhammer: The Old World templates are written,
 - The lint script `tools/tow_lint.py` encodes the rules below. Its allowed exceptions, in `tools/tow_lint_allow.json`, each cite an entry here.
 - The source map `tools/tow_sources.json` names each template’s books, and the source of every unit and item: its own book, or the template it’s borrowed from. A borrowed unit must match its source unless an allowed exception says why not.
 - Progress through the families is tracked in `Status.md`.
-- A new decision is added here when it’s made, with its date. The per-book review notes stay as the record of how each fix was found.
+- A new decision is added here when it’s made, with its date. The per-book review notes were folded into this file and `Status.md` on 2026-12-15; how each fix was found is in the git history. Allowlist reasons that cite a “review” refer to those notes.
 
 Status: **agreed 2026-12-15.** The open questions were answered on that date; their answers are the entries marked (2026-12-15). The templates are brought into line family by family, so until a family is done some of its files still differ from these entries.
 
@@ -39,10 +39,11 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
 - **Bigger, Choppier Axe** keeps “Strikes Last”, as the Orc & Goblin Journal prints it (user, 2026-12-15).
 - **Rider Movement:** cavalry riders have M “-”, except the Marauder Tribe Huscarls, which keep the Journal’s M4 (user, 2026-12-15).
 - **Named rules only:** Special Rules list only named rules, never summaries or paraphrases. A constraint that can’t be modelled becomes a structural limit or is left out. It never goes into Special Rules.
-- **Army-wide rules** (Mercenaries, the army’s own special rules) aren’t added to each unit (Empire AJ review #17; Bretonnia AJ review).
-- **Items don’t list the rules they grant.** Rulebook and Battle March items such as Banner of Iron Resolve leave out the rule they give (System file review).
+- **Army-wide rules** (Mercenaries, the army’s own special rules) aren’t added to each unit (Empire and Bretonnia Arcane Journals).
+- **Items don’t list the rules they grant.** Rulebook and Battle March items such as Banner of Iron Resolve leave out the rule they give (rulebook and Battle March General’s Companion).
 - **Rule names and parameters follow the book’s spelling.** For example: “Move through Cover”, “Regeneration (5+)”, “Magic Resistance (-1)”, “Hatred (all enemies)”, “Stomp Attacks (1)” and “Armour Bane (2, Unicorn only)”.
 - **Hatred** is “(all enemies)” in lower case, as the book prints it, never “(All Enemies)” (2026-12-15).
+- **Printed oddities kept:** the Cathayan Sentinel’s Warpstone upgrade reads “Magic Attacks”, as the book prints it. The Fires of Nan-Gau\* keeps “Single Use; Breath Weapon, …” (user, 2026-12-15).
 - **Extra Attacks** carry the “+”, as the book prints them: “Extra Attacks (+1)”, “Extra Attacks (+D3)” (2026-12-15).
 
 ## 4. Weapon profiles
@@ -51,7 +52,7 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
 - **Strength modifiers** are written `S+1` and `S-1`, never `S:S+1` (2026-12-15). Unmodified Strength stays `S:S`.
 - **Notes:** when a weapon has notes, its Special Rules end with plain **“Notes”**. Never add a book reference such as “Notes (RH p76)”.
 - **Restriction-only notes** (user, 2026-12-15): a note that only says who may take the weapon, such as “Liche Priests only”, gets no “Notes”. The restriction becomes a prerequisite instead (`Liche Priest`, `cavalry/monster`). A note limiting an item to one Army of Infamy needs no prerequisite, because the item is only in that template. A note that also changes how the weapon works keeps “Notes”, and its restriction is still a prerequisite.
-- **Bracketed characteristics** in a weapon profile, such as `I(+1)`, raise the wielder’s own characteristic. The app supports this (System file review, Diestro’s Blade).
+- **Bracketed characteristics** in a weapon profile, such as `I(+1)`, raise the wielder’s own characteristic. The app supports this (Diestro’s Blade).
 - **Characteristic modifiers** are written one characteristic at a time: `•WS(+1)•I(+1)`, never `•(WS+1•I+1)` (2026-12-15).
 - **Option stat modifiers** of the form “WS=3” are deliberate.
 - **Which weapons have profiles** (user, 2026-12-14):
@@ -88,27 +89,31 @@ These follow the rulebook troop-type table:
   - On a chariot mount, the total equals the chariot’s Unit Strength (heavy 5, light 3), so the mount tally is 4 or 2.
   - On a cavalry mount, the total is the cavalry value: 2 for light or heavy cavalry, 3 for monstrous cavalry.
 - **Settled cases:**
-  - Orion is 5: monstrous infantry 3 plus two Hounds of Orion at 1 each (Wood Elf AJ review).
-  - Carnosaur: 6 for the Oldblood and 5 for the Scar-Veteran (Lizardmen Legacy review).
+  - Orion is 5: monstrous infantry 3 plus two Hounds of Orion at 1 each (Wood Elf Arcane Journal).
+  - Carnosaur: 6 for the Oldblood and 5 for the Scar-Veteran (Lizardmen Legacy).
+  - The Bear of Loren is a war beast, so it stays at 1 despite its 2 Wounds.
 
 ## 6. Prerequisites, traits and limits
 
 - **Character names in prerequisites are singular**, such as “Anvil of Doom / Runesmith” and “Goblin Boss / Night Goblin Boss” (user, 2026-12-15). Unit names that are plural in the book (Flagellants, Knights Panther) and equipment (lances) stay as written.
 - **Matching:**
   - Only trait variant names are enforced: `X`, `no X`, `not X`, `!X`, and `A / B` alternatives.
-  - The app splits a prerequisite on “,” (AND) and “/” (OR).
+  - The app splits a prerequisite on “,” (AND) and “/” (OR). Alternatives may name variants of different traits: “Daemon of Khorne General/Renegades” passes when either is chosen.
   - Anything else, such as a unit, an option or “0-1 per 1,000 points”, is shown as a note and always passes.
   - Note-style wording is kept as written; it isn’t reworded to “make it match”.
 - **Limit notes** read “0-1 per 1,000 points”.
 - **Advisory notes are flexible.** A note restating a restriction the app can’t enforce (such as “0-1 per 1,000 points”) is fine where it makes the list easier to refer to. Existing notes aren’t flagged or removed for being advisory, and adding one is a judgement call.
 - **Army variants** use a Trait (`Army`, or a set name such as `Host of Men` or `Clan`). A difference affecting only one unit stays a plain requirement.
-- **Unit Limits** scale with game size through `Per Points`.
-- **The General option** exists only in the Orc & Goblin and Vampire Counts templates. That is not a bug (O&G AJ review).
+- **Unit Limits** scale with game size through `Per Points`. A Unit Limit can’t depend on a trait, so a limit that differs by army variant is a note.
+- **Settled prerequisites:**
+  - Core Boar Boyz need an Orc Warboss or Orc Bigboss General. The FAQ’s “only … Orc Warboss” answers a question about a Black Orc Warboss, so the Bigboss stays (agreed).
+  - The Renegade Prince’s and Captain’s lance prerequisite reads “mounted” where Grand Cathay uses “mount”. Both are notes, so neither is enforced.
+- **The General option** exists only in the Orc & Goblin and Vampire Counts templates. That is not a bug (Orc & Goblin Arcane Journal).
 - **Path to Glory:**
   - Seasoned Commander is the characters’ allowance. Veteran Abilities is the units’, and only for infantry or cavalry, not swarms or war beasts (Razing of Westerland).
   - Their “Path to Glory” prerequisite is a note.
 - **Items marked “\*”** can be taken more than once, and normally set `Multiple`, which lets one model take the item more than once. Items the book limits to one per model don’t (2026-12-15):
-  - The Fires of Nan-Gau\* and Seal of Xing Po\* (Grand Cathay AJ review).
+  - The Fires of Nan-Gau\* and Seal of Xing Po\* (Grand Cathay Arcane Journal).
   - Wizard’s Staff\*: “0-1 per Wizard” (Forces of Fantasy 1.5 errata).
   - Scroll of Invocation\*: “0-1 per Wizard” (The March of Chaos).
   - Mantle of Stone\*: “0-1 per model” (Renegades).
@@ -127,16 +132,22 @@ These follow the rulebook troop-type table:
   - A detachment’s minimum size is 5 where its parent’s is 10.
 - **Allies:** Armies of Infamy have no Allies role. Grand Armies keep theirs.
 - **Named characters** in an Army of Infamy are allowed or not by the wording of their own entry, not by the composition list. Orion stays in Spirits of the Forest.
-- **Army of Infamy differences** (limits, roles, granted or removed rules) are listed as “differences … which are right” in each Arcane Journal review note, and are settled. Examples:
+- **Army of Infamy differences** (limits, roles, granted or removed rules) that the Journal explains are settled, and those the lint sees are recorded with their reasons in `tools/tow_lint_allow.json`. Examples:
   - Wolves of the Sea Marauders take Ambushers with no limit.
   - Wild Herd has its own Ambushers structure.
   - Minotaur Blood Herd units are Impetuous.
   - Knightly Order’s trait prerequisites.
   - Royal Clan’s +25 rune allowances.
   - Nomadic Waaagh! characters are mounted by default.
-- **Badlands Ogre Bulls** are only in Orc & Goblin Tribes and the lists that name them, not in every Grand Army (O&G AJ review).
+  - Royal Clan Warriors’ standard runes are 75 and the Rangers’ 50, Riches & Heirlooms included; the Warriors’ standard has no “0-1 per 1,000 points” note.
+  - Jade Fleet keeps Miao Ying’s “0-1 per 1,000 points”, though its list omits it (she’s unique), and its Empire mercenaries have no Veteran State Troop to attach detachments to.
+  - Bretonnian Exiles keeps Anointed Armour and the Grail Pendant in its item list, though no Exile can take the Grail Vow. They’re harmless.
+  - Hordes of Chaos takes magic items from two armies; each item is marked with its own army’s name as a note, which the app can’t enforce.
+- **Chaotic Traits** (Razing of Westerland): Battle Hunger is infantry only. Unnatural Fortitude and Longstriders are left off models in heavy or full plate armour.
+- **Common items live in the system file:** the rulebook and Battle March items, Corrupted Magic Items, Relics of Ancient Barrows and Artefacts of the Shadowlands. Champions of Nehekhara is a Battle March rule and isn’t in a template.
+- **Badlands Ogre Bulls** are only in Orc & Goblin Tribes and the lists that name them, not in every Grand Army (Orc & Goblin Arcane Journal).
 - **Mount crew and beast sub-options** that cost nothing set Count equal to their Maximum, so the crew shows as present (2026-12-15). For example, a Tuskgor Chariot’s Tuskgors.
-- **Mercenary units borrowed by an Army of Infamy** take their values from the source army’s template. Only the AoI’s own rules change them. They don’t gain the Mercenaries rule (Bretonnia AJ review).
+- **Mercenary units borrowed by an Army of Infamy** take their values from the source army’s template. Only the AoI’s own rules change them. They don’t gain the Mercenaries rule (Bretonnia Arcane Journal).
 
 ## 8. Legacy and Renegades
 
@@ -153,6 +164,9 @@ These follow the rulebook troop-type table:
   - Pyrocaster keeps its usual spelling.
   - The Bloodthirster’s weapon group has no default.
   - The Lizardmen Renegades Slann Mage-Priest is “Monstrous infantry” without “(character)”, as the draft prints it.
+  - Lizardmen Saurus Warriors have one entry with no minimum and the note “1+ for Legacy” (user).
+  - Chaos Dwarfs Renegades war machines: the draft strikes out “0-1 war machine per 1,000 points”, leaving Magma Cannons and Dreadquake Mortars unrestricted and Deathshriekers 0-2 per 1,000 points.
+  - The Ogre Kingdoms Renegades Hunter’s Ambushers and Scouts options sit in its mount group, so they can’t be taken while mounted.
 
 ## 9. Sources
 
