@@ -147,6 +147,7 @@ These follow the rulebook troop-type table:
 - **Common items live in the system file:** the rulebook and Battle March items, Corrupted Magic Items, Relics of Ancient Barrows and Artefacts of the Shadowlands. Champions of Nehekhara is a Battle March rule and isn’t in a template.
 - **Badlands Ogre Bulls** are only in Orc & Goblin Tribes and the lists that name them, not in every Grand Army (Orc & Goblin Arcane Journal).
 - **Mount crew and beast sub-options** that cost nothing set Count equal to their Maximum, so the crew shows as present (2026-12-15). For example, a Tuskgor Chariot’s Tuskgors.
+- **Options nest one level under a mount at most:** the app doesn’t show deeper options. A mount’s crew gear goes in sibling options after the crew, not under it, as on the Tomb King’s Khemrian Warsphinx (user, 2026-12-15).
 - **Mercenary units borrowed by an Army of Infamy** take their values from the source army’s template. Only the AoI’s own rules change them. They don’t gain the Mercenaries rule (Bretonnia Arcane Journal).
 
 ## 8. Legacy and Renegades
