@@ -29,7 +29,7 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of 
 | 1 | Bretonnia | Kingdom of Bretonnia, Bretonnian Exiles, Errantry Crusade | 53 | done | done | done | to do | done |
 | 2 | Tomb Kings | Tomb Kings of Khemri, Mortuary Cult, Nehekharan Royal Host, Barrow Kingdoms | 47 | done | done | done | to do | done |
 | 3 | System | TOW.qmsystem | 19 | done | done | done | to do | done |
-| 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
+| 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | done | done | done | to do | done |
 | 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 83 | done | done | done | to do | done |
 | 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | done | done | done | to do | done |
 | 7 | High Elves | High Elf Realms, The Chracian Warhost, Sea Guard Garrison | 69 | done | done | done | to do | done |
@@ -46,6 +46,8 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of 
 | 18 | Ogre Kingdoms | Ogre Kingdoms, Ogre Kingdoms Renegades | 10 | | | | | |
 | 19 | Skaven | Skaven, Skaven Renegades | 17 | | | | | |
 | 20 | Vampire Counts | Vampire Counts, Vampire Counts Renegades | 17 | | | | | |
+
+Legacy and Renegades (rows 14–20) stay as they are, apart from the crossover check; their remaining lint findings aren’t pursued (user, 2026-12-15).
 
 Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the Always Strikes First and Dogs of War sets, which are only checked for text problems.
 
@@ -121,7 +123,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - **Troll Hag** gets the Journal’s condition as a prerequisite: the Grand Army must include a Troll Mob.
   - Allowlisted, citing the Journal: Nomadic Waaagh!’s On Da Move (mounts by default), Hit ’em Fast and Hit ’em ’Ard!, Hunting Packs and Solitary Fighters, and the Grand Army’s General option, which the Armies of Infamy leave out (Orc & Goblin Journal review).
   - Checked against Ravening Hordes and its errata (read as page images) and the Journal (epub, read by hand because the scripts can’t open it): every other profile, weapon, option cost, army list and Battle Standard Bearer matches, with the Troll Hag WS3, Crusher +7 and Bonegrinder T7 errata.
-  - Chaos Dwarfs Renegades’ borrowed Black Orc Bosses still need the same mechanical fixes; left for the Chaos Dwarfs family.
+  - Chaos Dwarfs Renegades’ borrowed Black Orc Bosses got the same Boar Chariot fixes in the crossover check.
   - The Bigger, Choppier Axe keeps the Journal’s “Strikes Last” (user).
 - **Cathay** (2026-12-15):
   - Mechanical fixes in all three templates: S+N Strength, Extra Attacks (+N), free crew Counts, and “War machine; Skirmishers”.
@@ -143,14 +145,21 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - **The Briar Bow** is now “The Briar-bow”, as The River of Bones prints it.
   - Checked against the rulebook 1.5.3 (Core Rulebook 15.pdf), the Battle March General’s Companion, The River of Bones, The March of Chaos and The Razing of Westerland (Journals read as images): every other item cost, profile, limit and Path to Glory ability matches.
 
+- **Crossovers** (2026-12-15):
+  - Every unit a template borrows from another family matches its source, and the lint guards each one through `tools/tow_sources.json`.
+  - Newly mapped as borrowed, because their books take them from another list: in Chaos Dwarfs, the Black Orc Warboss, Bigboss and Mob (Orc & Goblin Tribes) and the Hellcannon (Warriors of Chaos); in Chaos Dwarfs Renegades, the Hellcannon and Bonegrinder Giant; in Dark Elves Renegades, the Merwyrm (High Elf Realms, through Arcane Journal – High Elves).
+  - Fixed to match their sources: the Black Orc Bosses’ Boar Chariot (“Armour Value 4+”, crew counts) in both Chaos Dwarfs templates; the Hellcannon 210 → 215 in both; the Merwyrm 225 → 200 (the High Elves erratum) and its serpentine tail S+2.
+  - Allowlisted: the Black Orc Bosses’ General option, which only the Orc & Goblin Grand Army has; the Chaos Dwarfs Renegades Hellcannon’s Hellbound, which the draft gives any Hellcannon in a Chaos Dwarf army.
+  - Same-name units each book prints for itself stay as printed: the Ogre Kingdoms Giant (T6 in both Ogre books, T7 in Ravening Hordes), the Daemons of Chaos Daemon Prince (a different unit from the Warriors of Chaos one), and the Chaos Giant, Bonegrinder Giant and Harpies, which already match.
+
 ## Open questions
 
 None.
 
 ## Before merging
 
-- [ ] Every family row complete.
-- [ ] `python3 tools/tow_lint.py` reports 0 errors.
+- [ ] Every family row complete (Legacy and Renegades rows 14–20: crossover check only).
+- [ ] `python3 tools/tow_lint.py` reports 0 errors outside the Legacy and Renegades templates.
 - [ ] One final independent review, given `Conventions.md`, `tools/tow_sources.json` and this file.
 - [ ] PR 10 marked ready for review.
 
