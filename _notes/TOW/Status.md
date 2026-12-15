@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, and High Elves (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, High Elves, and Orcs & Goblins (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of 
 | 8 | Wood Elves | Wood Elf Realms, Orion’s Wild Hunt, Host of Talsyn, Spirits of the Forest, Kinbands of Fyr Darric | 49 | done | done | done | to do | done |
 | 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | done | done | done | to do | done |
 | 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | done | done | done | to do | done |
-| 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | | | | | |
+| 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | done | done | done | to do | done |
 | 12 | Cathay | Grand Cathay, Jade Fleet, Warriors of Wind & Field | 71 | | | | | |
 | 13 | Renegade Crowns | Renegade Crowns | 8 | | | | | |
 | 14 | Chaos Dwarfs | Chaos Dwarfs, Chaos Dwarfs Renegades | 36 | | | | | |
@@ -113,6 +113,16 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - **Chracian Warhost and Sea Guard Garrison** lose their empty Mercenaries and Allies roles; neither list allows them.
   - Allowlisted, citing the Journal: the Elven Honours and mounts each Army of Infamy forbids (Chracian Pride, Armies of the Sea Lord), Sea Guard’s Regimental Unit (Pride of the Fleet), and the Lion Guard 17 and Merwyrm 200 errata, which the templates already had. The statcheck’s mount differences (War Lions on a Lion Chariot, Flamespyre Phoenix) compare the mount profile with the standalone unit.
   - Checked against Forces of Fantasy, its errata and FAQ, and the High Elf Journal: every other profile, weapon, option cost, army list and Battle Standard Bearer matches.
+- **Orcs & Goblins** (2026-12-15):
+  - Mechanical fixes in all three templates: S+N Strength, Armour Value and free crew Counts; Martog’s Best Basha’s modifier is written WS(+1)•I(+1).
+  - **Kiknik Toofsnatcha** and **Ogdruz Swampdigga** get Upper Limit 1 (the known finding).
+  - **Grand Army Battle Standard Bearers** (Black Orc, Orc, Goblin and Night Goblin Bigbosses) get Maximum 1, as the Armies of Infamy have.
+  - **Black Orc Mob** loses the Special 0-1 limit: Ravening Hordes limits it only as a Core choice.
+  - **Troll Hag** gets the Journal’s condition as a prerequisite: the Grand Army must include a Troll Mob.
+  - Allowlisted, citing the Journal: Nomadic Waaagh!’s On Da Move (mounts by default), Hit ’em Fast and Hit ’em ’Ard!, Hunting Packs and Solitary Fighters, and the Grand Army’s General option, which the Armies of Infamy leave out (Orc & Goblin Journal review).
+  - Checked against Ravening Hordes and its errata (read as page images) and the Journal (epub, read by hand because the scripts can’t open it): every other profile, weapon, option cost, army list and Battle Standard Bearer matches, with the Troll Hag WS3, Crusher +7 and Bonegrinder T7 errata.
+  - Chaos Dwarfs Renegades’ borrowed Black Orc Bosses still need the same mechanical fixes; left for the Chaos Dwarfs family.
+  - Open question for the user: the Bigger, Choppier Axe’s “Strikes Last”, as the Journal prints it, where the rule is “Strike Last” elsewhere.
 
 ## Open questions
 
@@ -136,6 +146,5 @@ From the consistency review (2026-12-14), still to fix in their families:
   - Exalted Seeker Chariot mount tally 5, should be 4.
   - Daemons of Chaos Renegades: Disc of Tzeentch tally 1, should be 2.
 - **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type.
-- **Named characters without Upper Limit 1:** Kiknik Toofsnatcha (Orc & Goblin Tribes, Nomadic Waaagh!), Ogdruz Swampdigga (Orc & Goblin Tribes).
 - **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
 - **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail (copied from Warriors of Chaos).
