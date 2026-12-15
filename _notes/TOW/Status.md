@@ -155,7 +155,7 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Character names in prerequisites made singular; ’Eadbuttin’ ’At\* no longer Multiple (errata: 0-1 per model).
   - Text fixes everywhere, Always Strikes First and Dogs of War included: “Move through Cover”, “Magic Resistance (-2)”, “Lore of Saphery”, “0-1 per 1,000 points”, Points as reals.
   - Renegade Crowns: “Hold the Line!” as Forces of Fantasy prints it; Frontier Axe and Wyrmbreath Vial lose “Notes”, as in Bretonnian Exiles.
-  - The Tomb King’s Khemrian Warsphinx crew now matches the stand-alone Warsphinx (gear as options, additional crew with a profile).
+  - The Tomb King’s Khemrian Warsphinx crew: its weapons move out of Special Rules into sibling options after the crew; the additional crew has no profile or weapons of its own (user).
 
 ## Open questions
 
