@@ -22,7 +22,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, High Elves, and Orcs & Goblins (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, High Elves, Orcs & Goblins, and Cathay (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of 
 | 9 | Warriors of Chaos | Warriors of Chaos, Heralds of Darkness, Wolves of the Sea, Hordes of Chaos | 116 | done | done | done | to do | done |
 | 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | done | done | done | to do | done |
 | 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | done | done | done | to do | done |
-| 12 | Cathay | Grand Cathay, Jade Fleet, Warriors of Wind & Field | 71 | | | | | |
+| 12 | Cathay | Grand Cathay, Jade Fleet, Warriors of Wind & Field | 71 | done | done | done | to do | done |
 | 13 | Renegade Crowns | Renegade Crowns | 8 | | | | | |
 | 14 | Chaos Dwarfs | Chaos Dwarfs, Chaos Dwarfs Renegades | 36 | | | | | |
 | 15 | Daemons of Chaos | Daemons of Chaos, Daemons of Chaos Renegades | 38 | | | | | |
@@ -122,7 +122,15 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Allowlisted, citing the Journal: Nomadic Waaagh!’s On Da Move (mounts by default), Hit ’em Fast and Hit ’em ’Ard!, Hunting Packs and Solitary Fighters, and the Grand Army’s General option, which the Armies of Infamy leave out (Orc & Goblin Journal review).
   - Checked against Ravening Hordes and its errata (read as page images) and the Journal (epub, read by hand because the scripts can’t open it): every other profile, weapon, option cost, army list and Battle Standard Bearer matches, with the Troll Hag WS3, Crusher +7 and Bonegrinder T7 errata.
   - Chaos Dwarfs Renegades’ borrowed Black Orc Bosses still need the same mechanical fixes; left for the Chaos Dwarfs family.
-  - Open question for the user: the Bigger, Choppier Axe’s “Strikes Last”, as the Journal prints it, where the rule is “Strike Last” elsewhere.
+  - The Bigger, Choppier Axe keeps the Journal’s “Strikes Last” (user).
+- **Cathay** (2026-12-15):
+  - Mechanical fixes in all three templates: S+N Strength, Extra Attacks (+N), free crew Counts, and “War machine; Skirmishers”.
+  - **Sky Lantern** (unit and Lord Magistrate mount) gains “Armour Value 4+”, and its Lantern Gunners and Commander have S3, as Armies of Grand Cathay prints them (they had “-”).
+  - **Granite Sentinel** +30, should be +35.
+  - **Jade Warriors (Detachment)** gets a Unit Strength tally.
+  - **Jade Fleet:** the borrowed Captain of the Empire loses the Battle Standard Bearer option; only a Gate Keeper may carry it.
+  - Allowlisted: Miao Ying’s troop type, which is on each form option; and the Celestial Dragon Guard option, which Warriors of Wind & Field can’t have without Miao Ying.
+  - Checked against Armies of Grand Cathay and Dawn of the Storm Dragon (scans, read as page images), the Breaching of the Great Bastion and the FAQ & Errata 1.5.3 (read as images): every other profile, option cost, item and army list matches, errata included. The Fires of Nan-Gau\* and Seal of Xing Po\* stay non-Multiple (0-1 per model).
 
 ## Open questions
 
@@ -145,6 +153,6 @@ From the consistency review (2026-12-14), still to fix in their families:
   - Miao Ying has no tally.
   - Exalted Seeker Chariot mount tally 5, should be 4.
   - Daemons of Chaos Renegades: Disc of Tzeentch tally 1, should be 2.
-- **Troop types:** Cathay “War machine, Skirmishers” (6 units) has no “;”; Miao Ying has no troop type.
+- **Troop types:** Miao Ying has no unit troop type (each form carries its own; allowlisted).
 - **Values that disagree:** Dark Elves and Dark Elves Renegades War Hydra serrated maws AP; Palanquin of Nurgle troop type; the Tomb King Warsphinx’s Tomb Guard Crew modelling.
 - **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail (copied from Warriors of Chaos).
