@@ -22,13 +22,13 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Families
 
-Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, High Elves, Orcs & Goblins, and Cathay (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
+Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of Chaos with Beastmen, High Elves, Orcs & Goblins, Cathay, and Renegade Crowns with the system file (user, 2026-12-15). The order after that isn’t decided. Lint counts are errors at the start (2026-12-15, before triage), across the family’s templates.
 
 | # | Family | Templates | Lint | Source | Triage | Fixed | App | Committed |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Bretonnia | Kingdom of Bretonnia, Bretonnian Exiles, Errantry Crusade | 53 | done | done | done | to do | done |
 | 2 | Tomb Kings | Tomb Kings of Khemri, Mortuary Cult, Nehekharan Royal Host, Barrow Kingdoms | 47 | done | done | done | to do | done |
-| 3 | System | TOW.qmsystem | 19 | | | | | |
+| 3 | System | TOW.qmsystem | 19 | done | done | done | to do | done |
 | 4 | Crossovers | units borrowed across families (see `tools/tow_sources.json`) | in their templates | | | | | |
 | 5 | Empire | The Empire of Man, City-state of Nuln, Knightly Order, Witchfinders’ Crusade | 83 | done | done | done | to do | done |
 | 6 | Dwarfs | Dwarfen Mountain Holds, Royal Clan, Expeditionary Force, Guardians of the Underway, Slayer Host | 39 | done | done | done | to do | done |
@@ -38,7 +38,7 @@ Bretonnia and Tomb Kings go first, then Empire, Dwarfs, Wood Elves, Warriors of 
 | 10 | Beastmen | Beastmen Brayherds, Minotaur Blood Herd, Wild Herd | 39 | done | done | done | to do | done |
 | 11 | Orcs & Goblins | Orc & Goblin Tribes, Nomadic Waaagh!, Troll Horde | 142 | done | done | done | to do | done |
 | 12 | Cathay | Grand Cathay, Jade Fleet, Warriors of Wind & Field | 71 | done | done | done | to do | done |
-| 13 | Renegade Crowns | Renegade Crowns | 8 | | | | | |
+| 13 | Renegade Crowns | Renegade Crowns | 8 | done | done | done | to do | done |
 | 14 | Chaos Dwarfs | Chaos Dwarfs, Chaos Dwarfs Renegades | 36 | | | | | |
 | 15 | Daemons of Chaos | Daemons of Chaos, Daemons of Chaos Renegades | 38 | | | | | |
 | 16 | Dark Elves | Dark Elves, Dark Elves Renegades | 19 | | | | | |
@@ -131,6 +131,17 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - **Jade Fleet:** the borrowed Captain of the Empire loses the Battle Standard Bearer option; only a Gate Keeper may carry it.
   - Allowlisted: Miao Ying’s troop type, which is on each form option; and the Celestial Dragon Guard option, which Warriors of Wind & Field can’t have without Miao Ying.
   - Checked against Armies of Grand Cathay and Dawn of the Storm Dragon (scans, read as page images), the Breaching of the Great Bastion and the FAQ & Errata 1.5.3 (read as images): every other profile, option cost, item and army list matches, errata included. The Fires of Nan-Gau\* and Seal of Xing Po\* stay non-Multiple (0-1 per model).
+
+- **Renegade Crowns** (2026-12-15):
+  - Mechanical fixes only: S+N Strength and Extra Attacks (+N).
+  - Checked against The War of Settra’s Fury (pages 36–43, read as images) and its errata in the Forces of Fantasy FAQ & Errata 1.5.3 (read as an image): the composition list, Battle Standard Bearer, Infamous Origins, every profile and option cost match, and the three errata (Warhorse troop type and Toughness, Feint & Dodge) are in. The Outcast Wizard, Brigands and Bombard come from the Bretonnia Journal, checked in the Bretonnia pass.
+- **System** (2026-12-15):
+  - Mechanical fixes: S+N Strength on seven Journal weapons, and The Axe of Abandon’s Extra Attacks (+D3). The Baggage Train Destroyed condition label loses a leading space.
+  - **The Tome of Oppression** gets its “infantry/cavalry” limit (The River of Bones).
+  - **Barrow-dirt** gets its breath-weapon profile (R:N/A•S3•AP-3; Breath Weapon, Magical Attacks, Multiple Wounds (2), Notes), as the Wyrmbreath Vial has.
+  - **Iron-rimmed Shield** gets A+1: a lasting characteristic change, like the Scale of False Promise’s T+1•W+1.
+  - **The Briar Bow** is now “The Briar-bow”, as The River of Bones prints it.
+  - Checked against the rulebook 1.5.3 (Core Rulebook 15.pdf), the Battle March General’s Companion, The River of Bones, The March of Chaos and The Razing of Westerland (Journals read as images): every other item cost, profile, limit and Path to Glory ability matches.
 
 ## Open questions
 

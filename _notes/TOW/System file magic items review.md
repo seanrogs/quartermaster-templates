@@ -31,6 +31,6 @@ The Artefacts of the Shadowlands are covered in the Razing of Westerland review.
 
 ## Not bugs
 
-- **Strength notation:** the rulebook weapons write Strength as "S+1", while the later items use "S:S+1". The templates use both forms.
+- **Strength notation:** every item now writes Strength as "S+1"; the later items' "S:S+1" was changed in the bug bash (2026-12-15).
 - **Diestro's Blade:** the "I(+1)" in its profile is right. A bracketed adjustment in a weapon profile raises the wielder's own characteristic. The app added this in "Bracket profile adjustments in weapon profile" (6b25860).
 - **Scroll of Invocation*** isn't Multiple, as it's 0-1 per Wizard.
