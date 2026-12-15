@@ -151,6 +151,11 @@ Out of scope: The Doom of Lord Carrard (the user’s manual pass first), and the
   - Fixed to match their sources: the Black Orc Bosses’ Boar Chariot (“Armour Value 4+”, crew counts) in both Chaos Dwarfs templates; the Hellcannon 210 → 215 in both; the Merwyrm 225 → 200 (the High Elves erratum) and its serpentine tail S+2.
   - Allowlisted: the Black Orc Bosses’ General option, which only the Orc & Goblin Grand Army has; the Chaos Dwarfs Renegades Hellcannon’s Hellbound, which the draft gives any Hellcannon in a Chaos Dwarf army.
   - Same-name units each book prints for itself stay as printed: the Ogre Kingdoms Giant (T6 in both Ogre books, T7 in Ravening Hordes), the Daemons of Chaos Daemon Prince (a different unit from the Warriors of Chaos one), and the Chaos Giant, Bonegrinder Giant and Harpies, which already match.
+- **Final review** (2026-12-15), from the user’s PR comments and the independent review:
+  - Character names in prerequisites made singular; ’Eadbuttin’ ’At\* no longer Multiple (errata: 0-1 per model).
+  - Text fixes everywhere, Always Strikes First and Dogs of War included: “Move through Cover”, “Magic Resistance (-2)”, “Lore of Saphery”, “0-1 per 1,000 points”, Points as reals.
+  - Renegade Crowns: “Hold the Line!” as Forces of Fantasy prints it; Frontier Axe and Wyrmbreath Vial lose “Notes”, as in Bretonnian Exiles.
+  - The Tomb King’s Khemrian Warsphinx crew now matches the stand-alone Warsphinx (gear as options, additional crew with a profile).
 
 ## Open questions
 
