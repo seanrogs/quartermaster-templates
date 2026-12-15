@@ -38,7 +38,7 @@ CHARIOT = {'Light chariot': 3, 'Heavy chariot': 5}
 MONSTER = {'Monstrous creature', 'Behemoth'}
 # Conventions §6: "*" items the book limits to one per model, so no Multiple.
 STAR_SINGLE = {'The Fires of Nan-Gau*', 'Seal of Xing Po*', 'Wizard’s Staff*', 'Scroll of Invocation*',
-               'Mantle of Stone*', 'Horned One*', 'The Armour of Jet*'}
+               'Mantle of Stone*', 'Horned One*', 'The Armour of Jet*', '’Eadbuttin’ ’At*'}
 
 # Conventions §6: the "*" convention covers magic items only, not Path to Glory abilities.
 MAGIC_ITEM_CATEGORIES = {'Magic Weapon', 'Magic Armour', 'Talisman', 'Enchanted Item', 'Arcane Item',

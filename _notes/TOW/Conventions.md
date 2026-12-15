@@ -93,6 +93,7 @@ These follow the rulebook troop-type table:
 
 ## 6. Prerequisites, traits and limits
 
+- **Character names in prerequisites are singular**, such as “Anvil of Doom / Runesmith” and “Goblin Boss / Night Goblin Boss” (user, 2026-12-15). Unit names that are plural in the book (Flagellants, Knights Panther) and equipment (lances) stay as written.
 - **Matching:**
   - Only trait variant names are enforced: `X`, `no X`, `not X`, `!X`, and `A / B` alternatives.
   - The app splits a prerequisite on “,” (AND) and “/” (OR).
@@ -113,6 +114,7 @@ These follow the rulebook troop-type table:
   - Mantle of Stone\*: “0-1 per model” (Renegades).
   - Horned One\*: one per Saurus Hero on a Cold One, by its own wording.
   - The Armour of Jet\* (The River of Bones): it’s a suit of armour, and a model wears one.
+  - ’Eadbuttin’ ’At\*: “0-1 per model” (Ravening Hordes errata; user, 2026-12-15).
   - Scroll of Binding\* has no such limit, so it sets `Multiple` in both Chaos Dwarfs templates.
 - **The “\*” rule is for magic items only.** Path to Glory abilities (Veteran Abilities, Seasoned Commander) are veteran skills, not magic items, so they may set `Multiple` without a “\*” (user, 2026-12-15).
 - **Battle Standard Bearer** (2026-12-15): the option is named “Battle Standard Bearer” in every template, with Maximum 1. A “0-1” prerequisite on it is an advisory note and may stay.
