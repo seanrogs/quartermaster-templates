@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Sea Guard Garrison</string>
+	<key>Group</key>
+	<string>High Elf Realms</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -27,7 +29,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Monster Slayer, Requires Two Hands, Strike Last</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP-2</string>
+					<string>R:Combat•S+3•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -51,7 +53,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R30"•S:S+1•AP-</string>
+					<string>R30"•S+1•AP-</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -73,7 +75,7 @@
 					<key>Points</key>
 					<real>50</real>
 					<key>Special Rules</key>
-					<string>Cumbersome, Magical Attacks, Multiple Wounds (D3), Through &amp; Through</string>
+					<string>Cumbersome, Magical Attacks, Multiple Wounds (D3), Through &amp; Through, Notes</string>
 					<key>Stats</key>
 					<string>R30"•S5•AP-3</string>
 				</dict>
@@ -91,7 +93,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Strike First, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP-4</string>
+					<string>R:Combat•S+3•AP-4</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -103,7 +105,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Multiple Wounds (D3)</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -184,6 +186,10 @@
 					<string>Circlet of Atrazar</string>
 					<key>Points</key>
 					<real>55</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>not infantry, not cavalry</string>
+					</array>
 					<key>Stats</key>
 					<string>W+1</string>
 				</dict>
@@ -331,7 +337,7 @@
 					<key>Multiple</key>
 					<true/>
 					<key>Name</key>
-					<string>Ring of Fury</string>
+					<string>Ring of Fury*</string>
 					<key>Points</key>
 					<real>25</real>
 				</dict>
@@ -416,7 +422,6 @@
 						<string>Dragon Mage</string>
 						<string>High Elf Noble</string>
 						<string>Mage</string>
-						<string>Ishaya Vess</string>
 					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
@@ -592,7 +597,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -644,7 +649,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -655,20 +660,6 @@
 											<real>0</real>
 											<key>Stats</key>
 											<string>M2•WS5•BS-•S4•T-•W-•I4•A2•Ld-</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -720,20 +711,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
@@ -763,7 +740,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -781,20 +758,6 @@
 								<string>Great Eagle</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -839,7 +802,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular Infantry (character); Accomplished Archers, Ithilmar Weapons, Naval Discipline, Strike First*, Valour of Ages</string>
+					<string>Regular infantry (character); Accomplished Archers, Ithilmar Weapons, Naval Discipline, Strike First*, Valour of Ages</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS7•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -897,7 +860,7 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Level 2 Wizard</string>
+								<string>Level 3 Wizard</string>
 								<key>Points</key>
 								<real>60</real>
 							</dict>
@@ -1012,7 +975,7 @@
 								<key>Points</key>
 								<real>35</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Armour Bane (2); Armoured Hide (1); Beguiling Aura; Counter Charge; Magical Attacks; Stomp Attacks (1); Swiftstride</string>
+								<string>Monstrous cavalry; Armour Bane (2, Unicorn only), Armoured Hide (1), Beguiling Aura, Counter Charge, Magical Attacks, Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M10•WS4•BS-•S4•T-•W(+1)•I5•A2•Ld-</string>
 								<key>Tallies</key>
@@ -1096,7 +1059,7 @@
 								<key>Name</key>
 								<string>Level 2 Wizard</string>
 								<key>Points</key>
-								<real>35</real>
+								<real>30</real>
 							</dict>
 						</array>
 						<array>
@@ -1178,20 +1141,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>dragon fire</string>
 											<key>Points</key>
 											<real>0</real>
@@ -1224,7 +1173,7 @@
 					<key>Name</key>
 					<string>Dragon Mage</string>
 					<key>Points</key>
-					<real>350</real>
+					<real>275</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -1354,9 +1303,13 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>spear</string>
+								<string>cavalry spear</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1381,6 +1334,10 @@
 								<string>lance</string>
 								<key>Points</key>
 								<real>4</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>mounted</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1720,7 +1677,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1730,7 +1687,7 @@
 											<key>Points</key>
 											<real>0</real>
 											<key>Stats</key>
-											<string>M-•WS3•BS3•S3•T-•W-•I4•A1•Ld8</string>
+											<string>M-•WS4•BS4•S3•T-•W-•I4•A1•Ld8</string>
 										</dict>
 									</array>
 									<array>
@@ -1772,7 +1729,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1818,20 +1775,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
@@ -1861,7 +1804,7 @@
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS5•BS-•S5•T(+1)•W(+3)•I5•A4•Ld-</string>
+								<string>M6•WS5•BS-•S5•T(+2)•W(+3)•I5•A4•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1879,20 +1822,6 @@
 								<string>Great Eagle</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -1954,7 +1883,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2006,7 +1935,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2017,20 +1946,6 @@
 											<real>0</real>
 											<key>Stats</key>
 											<string>M2•WS5•BS-•S4•T-•W-•I4•A2•Ld-</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2079,7 +1994,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular Infantry (character); Ithilmar Weapons, Strike First*, Valour of Ages</string>
+					<string>Regular infantry (character); Ithilmar Weapons, Strike First*, Valour of Ages</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS6•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -2258,10 +2173,6 @@
 								<string>Level 1 Wizard</string>
 								<key>Points</key>
 								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Loremaster</string>
-								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2459,23 +2370,13 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Multiple Wounds (2), Notes</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-</string>
 										</dict>
 									</array>
 								</array>
@@ -2521,7 +2422,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2573,7 +2474,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2584,20 +2485,6 @@
 											<real>0</real>
 											<key>Stats</key>
 											<string>M2•WS5•BS-•S4•T-•W-•I4•A2•Ld-</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -2646,7 +2533,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular Infantry (character); Elven Reflexes, Ithilmar Weapons, Lileath’s Blessing, Lore of Saphery, Valour of Ages</string>
+					<string>Regular infantry (character); Elven Reflexes, Ithilmar Weapons, Lileath’s Blessing, Lore of Saphery, Valour of Ages</string>
 					<key>Stats</key>
 					<string>M5•WS4•BS4•S3•T3•W2•I4•A1•Ld8</string>
 					<key>Tallies</key>
@@ -2719,7 +2606,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Magical Attacks, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+1•AP-2</string>
+								<string>R:Combat•S+1•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -2784,7 +2671,7 @@
 			<key>Class</key>
 			<string>Core</string>
 			<key>Lower Limit</key>
-			<real>0.25</real>
+			<real>0.33</real>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -2828,6 +2715,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2903,10 +2792,6 @@
 						</array>
 						<array>
 							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
@@ -2979,7 +2864,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Close Order, Elven Reflexes, Martial Prowess, Naval Discipline</string>
+					<string>Regular infantry; Close Order, Elven Reflexes, Martial Prowess, Naval Discipline, Regimental Unit</string>
 					<key>Stats</key>
 					<string>M5•WS4•BS4•S3•T3•W1•I4•A1•Ld8</string>
 					<key>Tallies</key>
@@ -3457,23 +3342,6 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Swiftfeather Roc</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Stats</key>
@@ -3498,6 +3366,8 @@
 							<real>5</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 				</dict>
@@ -3513,23 +3383,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>serrated maw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Multiple Wounds (2), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -3556,6 +3416,8 @@
 							<real>3</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 					<key>Upper Limit</key>
@@ -3716,6 +3578,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3900,20 +3764,6 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>blazing plumage</string>
 								<key>Points</key>
 								<real>0</real>
@@ -3941,26 +3791,14 @@
 							<real>5</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -3997,6 +3835,8 @@
 							<real>5</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 				</dict>
@@ -4036,7 +3876,7 @@
 								<key>Special Rules</key>
 								<string>Strike Last, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-2</string>
+								<string>R:Combat•S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4110,32 +3950,14 @@
 							<real>6</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
-			<real>0.25</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Mercenaries</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
+			<real>0.33</real>
 		</dict>
 	</array>
 	<key>Role Comparisons</key>
@@ -4157,6 +3979,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

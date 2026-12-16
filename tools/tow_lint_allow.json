@@ -1,0 +1,1001 @@
+{
+ "about": "Findings tools/tow_lint.py should not report. Each entry matches code (a trailing * matches a prefix), and optionally template, path (prefix) and contains (text in the message). Every entry cites the Conventions.md entry or review note that settles it.",
+ "allow": [
+  {
+   "code": "US-UNIT",
+   "path": "Orion, the King in the Woods",
+   "reason": "Conventions §5: Orion is 5, monstrous infantry 3 plus two Hounds of Orion at 1 each (Wood Elf AJ review)."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Knights of the Realm on Foot / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Mounted Knights of the Realm / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Knights Errant / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Bretonnian Exiles",
+   "path": "Pegasus Knights / Special Rules",
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: the Knight’s Vow is an option here, with the Exile’s Vow as the alternative."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Bretonnian Exiles",
+   "path": "Baron > the Grail Vow",
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: Barons and Paladins can’t take the Grail Vow."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Bretonnian Exiles",
+   "path": "Paladin > the Grail Vow",
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right: Barons and Paladins can’t take the Grail Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Baron / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Paladin / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Battle Pilgrims / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Questing Knights / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Grail Knights / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Mounted Yeomen / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Knights of the Realm on Foot / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Mounted Knights of the Realm / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Pegasus Knights / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Errantry Crusade",
+   "path": "Knights Errant / Special Rules",
+   "rules_added": [
+    "Crusader’s Zeal",
+    "Earn Your Spurs"
+   ],
+   "rules_removed": [
+    "the Knight’s Vow"
+   ],
+   "reason": "Kingdom of Bretonnia Arcane Journal review, differences which are right; Arcane Journal – Kingdom of Bretonnia, Crusading Knights: these gain Crusader’s Zeal, and the Knight’s Vow becomes an option alongside the Crusader’s Vow. Knights Errant also gain Earn Your Spurs."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nehekharan Royal Host",
+   "path": "Skeleton Infantry Cohort > Skeleton Archers Detachment > Detachment for Skeleton Warriors",
+   "reason": "Tomb Kings of Khemri Arcane Journal review #27: the Cohort’s detachment is labelled “Detachment for Skeleton Infantry Cohort”."
+  },
+  {
+   "code": "STAT",
+   "template": "Nehekharan Royal Host",
+   "path": "Tomb Guard Chariots",
+   "contains": "Points: 49 | book 53",
+   "reason": "Ravening Hordes FAQ & Errata 1.5.3, Arcane Journal – Tomb Kings of Khemri p45: Tomb Guard Chariots cost 49 points."
+  },
+  {
+   "code": "STAT-OPT",
+   "contains": "book 60 (Royal Pegasus",
+   "reason": "Forces of Fantasy FAQ & Errata 1.5.3: the Royal Pegasus costs +70 points (Forces of Fantasy review)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Grand Master > Knightly Order",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Chapter Master > Knightly Order",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Inner Circle Knights > Knightly Order",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Empire Knights > Knightly Order",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Demigryph Knights > Knightly Order",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Grand Master > wolf hammer",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Knightly Order",
+   "path": "Chapter Master > wolf hammer",
+   "reason": "Empire of Man Arcane Journal review #22, #24, #27: in a Knightly Order army every Grand Master, Chapter Master and knight unit belongs to the General’s order, so the Knightly Order group is selected by default and each order option requires its trait variant (wolf hammers require Knights of the White Wolf). The Grand Army’s “0-1 …” notes don’t apply."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Knightly Order",
+   "path": "Inner Circle Knights >",
+   "reason": "Empire of Man Arcane Journal review #24 and “differences which are right”: the Knights Panther’s mercenary White Wolf knights take only the White Wolf order, so they have no lances or other orders."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Knightly Order",
+   "path": "Empire Knights >",
+   "reason": "Empire of Man Arcane Journal review, “differences which are right”: the Knights Panther’s mercenary White Wolf knights take only the White Wolf order, so they have no lances or other orders."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Knightly Order",
+   "path": "Detachments >",
+   "reason": "Knightly Order has no Veteran State Troops (Arcane Journal – Empire of Man composition list)."
+  },
+  {
+   "code": "DRIFT-ITEM",
+   "template": "Knightly Order",
+   "path": "Items > Banner of the Knights Panther",
+   "reason": "Empire of Man Arcane Journal review #28: in Knightly Order the banner requires the Knights Panther trait and a Battle Standard Bearer; elsewhere the restriction is a note."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "City-state of Nuln",
+   "path": "Nuln State Troop > State Missile Troop > handguns",
+   "reason": "Arcane Journal – Empire of Man, Nuln State Troops: each detachment of State Missile Troops must be equipped with handguns."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "City-state of Nuln",
+   "path": "Nuln Veteran State Troop > State Missile Troop > handguns",
+   "reason": "Arcane Journal – Empire of Man, Nuln State Troops: each detachment of State Missile Troops must be equipped with handguns."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "City-state of Nuln",
+   "path": "Nuln State Troop > State Missile Troop",
+   "reason": "Arcane Journal – Empire of Man, Nuln State Troops: missile detachments must have handguns (no crossbows), and belong to their Nuln regiment."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "City-state of Nuln",
+   "path": "Nuln Veteran State Troop > State Missile Troop",
+   "reason": "Arcane Journal – Empire of Man, Nuln State Troops: missile detachments must have handguns (no crossbows), and belong to their Nuln regiment."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Witchfinders’ Crusade",
+   "path": "Free Company Militia / Special Rules",
+   "rules_added": [
+    "Hatred (all enemies)",
+    "Magic Resistance (-1)"
+   ],
+   "reason": "Battle March Armies of Infamy review #7: Pious Fury gives Free Company Militia Hatred (all enemies) and Magic Resistance (-1)."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Witchfinders’ Crusade",
+   "path": "Road Wardens / Special Rules",
+   "rules_added": [
+    "Hatred (all enemies)",
+    "Magic Resistance (-1)"
+   ],
+   "reason": "Battle March Armies of Infamy review #7: Pious Fury gives Empire Road Wardens Hatred (all enemies) and Magic Resistance (-1)."
+  },
+  {
+   "code": "STAT",
+   "template": "The Empire of Man",
+   "path": "Harald Gemunsen",
+   "reason": "OCR misreads the Journal row; checked on the page image (Arcane Journal – Empire of Man, Harald Gemunsen): M- WS7 BS3 S4 T4 W3 I6 A4 Ld9, 185 points, as the template has."
+  },
+  {
+   "code": "STAT",
+   "template": "The Empire of Man",
+   "path": "Teutogen Guard > First Knight",
+   "reason": "The script matched the Empire Knights’ First Knight; the Journal’s Teutogen Guard First Knight is M4 WS5 BS3 S3 T4 W1 I3 A2 Ld8, +8 points, as the template has (checked on the page image)."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Royal Clan",
+   "path": "Dwarf Cart > Miner’s Cart",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Dwarf Carts are Bugman’s Carts only."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Slayer Host",
+   "path": "Dwarf Cart > Miner’s Cart",
+   "reason": "The War of Settra’s Fury Arcane Journal review, Slayer Host: the Dwarf Cart has no Miner’s Cart option."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Longbeards > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Slayers > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Hammerers > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Rangers > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Ironbreakers > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Irondrakes > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Royal Clan",
+   "path": "Imperial Dwarf Mercenaries > standard bearer / Magic Items",
+   "reason": "Dwarfen Mountain Holds Arcane Journal review, Royal Clan: Riches & Heirlooms gives units +25 points of Standard runes."
+  },
+  {
+   "code": "STAT",
+   "template": "Dwarfen Mountain Holds",
+   "path": "Goblin-Hewer > Slayer Crew",
+   "reason": "Forces of Fantasy FAQ & Errata 1.5.3, Arcane Journal – Dwarfen Mountain Holds: Goblin-Hewer crew Wounds and Attacks are 2."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Kinbands of Fyr Darric",
+   "path": "Shadowdancer",
+   "rules_added": [
+    "Dances of Loec"
+   ],
+   "reason": "Battle March, differences which are right: Servants of Loec: Shadowdancers in a Kinband of Fyr Darric gain the Dances of Loec special rule (Battle March)."
+  },
+  {
+   "code": "STAT",
+   "template": "Wood Elf Realms",
+   "path": "Araloth, Lord of Talsyn",
+   "reason": "Forces of Fantasy FAQ & Errata, Arcane Journal Wood Elf Realms errata: Araloth 150 points."
+  },
+  {
+   "code": "STAT",
+   "template": "Wood Elf Realms",
+   "path": "Orion, the King in the Woods",
+   "reason": "Forces of Fantasy FAQ & Errata, Arcane Journal Wood Elf Realms errata: Orion T6, 405 points, no Fear."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Wolves of the Sea",
+   "path": "Exalted Champion > Battle Standard Bearer",
+   "reason": "Arcane Journal – Warriors of Chaos, Wolves of the Sea: only an Aspiring Champion or Marauder Tribe Chieftain may be the Battle Standard Bearer."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wolves of the Sea",
+   "path": "Chaos Marauders > Ambushers",
+   "reason": "Arcane Journal – Warriors of Chaos, Wolves of the Sea: Sea-Born Raiders lets any number of Chaos Marauders and Marauder Horsemen units have Ambushers."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wolves of the Sea",
+   "path": "Marauder Horsemen > Ambushers",
+   "reason": "Arcane Journal – Warriors of Chaos, Wolves of the Sea: Sea-Born Raiders lets any number of Chaos Marauders and Marauder Horsemen units have Ambushers."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Minotaur Blood Herd",
+   "path": "Doombull",
+   "rules_added": [
+    "Impetuous"
+   ],
+   "reason": "Arcane Journal – Beastmen Brayherds, Minotaur Blood Herd: Bloodshed & Butchery gives Doombulls, Gorebulls, Minotaur Herds and Gor Herds Impetuous."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Minotaur Blood Herd",
+   "path": "Gorebull",
+   "rules_added": [
+    "Impetuous"
+   ],
+   "reason": "Arcane Journal – Beastmen Brayherds, Minotaur Blood Herd: Bloodshed & Butchery gives Doombulls, Gorebulls, Minotaur Herds and Gor Herds Impetuous."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Minotaur Blood Herd",
+   "path": "Minotaur Herd",
+   "rules_added": [
+    "Impetuous"
+   ],
+   "reason": "Arcane Journal – Beastmen Brayherds, Minotaur Blood Herd: Bloodshed & Butchery gives Doombulls, Gorebulls, Minotaur Herds and Gor Herds Impetuous."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Minotaur Blood Herd",
+   "path": "Gor Herd",
+   "rules_added": [
+    "Impetuous"
+   ],
+   "reason": "Arcane Journal – Beastmen Brayherds, Minotaur Blood Herd: Bloodshed & Butchery gives Doombulls, Gorebulls, Minotaur Herds and Gor Herds Impetuous."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Great Bray-Shaman > Primal Magic",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Ancient Sorcery lets Beastmen Shamans know the Lore of Primal Magic without a Goretooth."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Bray-Shaman > Primal Magic",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Ancient Sorcery lets Beastmen Shamans know the Lore of Primal Magic without a Goretooth."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Centigor Chieftain > Ambushers",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Roaming Warbands lets any number of Gor, Ungor, Primal War and Centigor Herds (Sons of Ghorros are upgraded Centigor Herds) and Centigor Chieftains have Ambushers."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Centigor Herd > Ambushers",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Roaming Warbands lets any number of Gor, Ungor, Primal War and Centigor Herds (Sons of Ghorros are upgraded Centigor Herds) and Centigor Chieftains have Ambushers."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Sons of Ghorros > Ambushers",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Roaming Warbands lets any number of Gor, Ungor, Primal War and Centigor Herds (Sons of Ghorros are upgraded Centigor Herds) and Centigor Chieftains have Ambushers."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Gor Herd > Ambushers",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Roaming Warbands lets any number of Gor, Ungor, Primal War and Centigor Herds (Sons of Ghorros are upgraded Centigor Herds) and Centigor Chieftains have Ambushers."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Wild Herd",
+   "path": "Ungor Herd > Ambushers",
+   "reason": "Arcane Journal – Beastmen Brayherds, Wild Herd: Roaming Warbands lets any number of Gor, Ungor, Primal War and Centigor Herds (Sons of Ghorros are upgraded Centigor Herds) and Centigor Chieftains have Ambushers."
+  },
+  {
+   "code": "TROOP-TYPE",
+   "template": "Beastmen Brayherds",
+   "path": "Herdstone",
+   "reason": "Arcane Journal – Beastmen Brayherds, Herdstones: a Herdstone is a special feature (impassable terrain), with no troop type or Unit Strength."
+  },
+  {
+   "code": "US-MISSING",
+   "template": "Beastmen Brayherds",
+   "path": "Herdstone",
+   "reason": "Arcane Journal – Beastmen Brayherds, Herdstones: a Herdstone is a special feature (impassable terrain), with no troop type or Unit Strength."
+  },
+  {
+   "code": "TROOP-TYPE",
+   "template": "Minotaur Blood Herd",
+   "path": "Herdstone",
+   "reason": "Arcane Journal – Beastmen Brayherds, Herdstones: a Herdstone is a special feature (impassable terrain), with no troop type or Unit Strength."
+  },
+  {
+   "code": "US-MISSING",
+   "template": "Minotaur Blood Herd",
+   "path": "Herdstone",
+   "reason": "Arcane Journal – Beastmen Brayherds, Herdstones: a Herdstone is a special feature (impassable terrain), with no troop type or Unit Strength."
+  },
+  {
+   "code": "TROOP-TYPE",
+   "template": "Wild Herd",
+   "path": "Herdstone",
+   "reason": "Arcane Journal – Beastmen Brayherds, Herdstones: a Herdstone is a special feature (impassable terrain), with no troop type or Unit Strength."
+  },
+  {
+   "code": "US-MISSING",
+   "template": "Wild Herd",
+   "path": "Herdstone",
+   "reason": "Arcane Journal – Beastmen Brayherds, Herdstones: a Herdstone is a special feature (impassable terrain), with no troop type or Unit Strength."
+  },
+  {
+   "code": "STAT",
+   "template": "Beastmen Brayherds",
+   "path": "Preyton",
+   "reason": "Ravening Hordes FAQ & Errata 1.5.3, Arcane Journal – Beastmen Brayherds: Preyton W5."
+  },
+  {
+   "code": "STAT",
+   "template": "Beastmen Brayherds",
+   "path": "Sons of Ghorros > Gorehoof",
+   "reason": "Arcane Journal – Beastmen Brayherds, The Sons of Ghorros: +1 Weapon Skill and Leadership for every model, the Gorehoof included."
+  },
+  {
+   "code": "STAT",
+   "template": "Minotaur Blood Herd",
+   "path": "Sons of Ghorros > Gorehoof",
+   "reason": "Arcane Journal – Beastmen Brayherds, The Sons of Ghorros: +1 Weapon Skill and Leadership for every model, the Gorehoof included."
+  },
+  {
+   "code": "STAT",
+   "template": "Wild Herd",
+   "path": "Sons of Ghorros > Gorehoof",
+   "reason": "Arcane Journal – Beastmen Brayherds, The Sons of Ghorros: +1 Weapon Skill and Leadership for every model, the Gorehoof included."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Hordes of Chaos",
+   "path": "Exalted Champion > Battle Standard Bearer",
+   "reason": "Arcane Journal – The March of Chaos, Hordes of Chaos: only an Aspiring Champion or Wargor may be the Battle Standard Bearer."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "The Chracian Warhost",
+   "path": "High Elf Prince > ",
+   "reason": "Arcane Journal – High Elf Realms, Chracian Warhost, Chracian Pride: characters may only take the Shadow Stalker, Chracian Hunter or Pure of Heart Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lothern Skycutter) go too."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "The Chracian Warhost",
+   "path": "High Elf Noble > ",
+   "reason": "Arcane Journal – High Elf Realms, Chracian Warhost, Chracian Pride: characters may only take the Shadow Stalker, Chracian Hunter or Pure of Heart Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lothern Skycutter) go too."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "The Chracian Warhost",
+   "path": "Archmage > ",
+   "reason": "Arcane Journal – High Elf Realms, Chracian Warhost, Chracian Pride: characters may only take the Shadow Stalker, Chracian Hunter or Pure of Heart Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lothern Skycutter) go too."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Sea Guard Garrison",
+   "path": "High Elf Noble > ",
+   "reason": "Arcane Journal – High Elf Realms, Sea Guard Garrison, Armies of the Sea Lord: characters may only take the Shadow Stalker, Pure of Heart or Sea Guard Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lion Chariot) go too."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Sea Guard Garrison",
+   "path": "Mage > ",
+   "reason": "Arcane Journal – High Elf Realms, Sea Guard Garrison, Armies of the Sea Lord: characters may only take the Shadow Stalker, Pure of Heart or Sea Guard Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lion Chariot) go too."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "The Chracian Warhost",
+   "path": "High Elf Prince > Elven Honour > Shadow Stalker",
+   "reason": "Arcane Journal – High Elf Realms, Chracian Warhost, Chracian Pride: characters may only take the Shadow Stalker, Chracian Hunter or Pure of Heart Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lothern Skycutter) go too. Shadow Stalker is now the first choice in the group, so it carries the Maximum."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "The Chracian Warhost",
+   "path": "High Elf Noble > Elven Honour > Shadow Stalker",
+   "reason": "Arcane Journal – High Elf Realms, Chracian Warhost, Chracian Pride: characters may only take the Shadow Stalker, Chracian Hunter or Pure of Heart Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lothern Skycutter) go too. Shadow Stalker is now the first choice in the group, so it carries the Maximum."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Sea Guard Garrison",
+   "path": "High Elf Noble > Elven Honour > Shadow Stalker",
+   "reason": "Arcane Journal – High Elf Realms, Sea Guard Garrison, Armies of the Sea Lord: characters may only take the Shadow Stalker, Pure of Heart or Sea Guard Elven Honours, so mounts that need another honour (Sun Dragon, Phoenixes, Lion Chariot) go too. Shadow Stalker is now the first choice in the group, so it carries the Maximum."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Sea Guard Garrison",
+   "path": "Lothern Sea Guard",
+   "rules_added": [
+    "Regimental Unit"
+   ],
+   "reason": "Arcane Journal – High Elf Realms, Sea Guard Garrison, Pride of the Fleet: units of Sea Guard gain Regimental Unit."
+  },
+  {
+   "code": "STAT",
+   "template": "The Chracian Warhost",
+   "path": "Lion Guard",
+   "reason": "Forces of Fantasy FAQ & Errata, Arcane Journal High Elf Realms errata: Lion Guard 17 points."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "Merwyrm",
+   "reason": "Forces of Fantasy FAQ & Errata, Arcane Journal High Elf Realms errata: Merwyrms 200 points."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "High Elf Prince > Lion Chariot > War Lions",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "High Elf Prince > Flamespyre Phoenix",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "Archmage > Lion Chariot > War Lions",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "Archmage > Flamespyre Phoenix",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "High Elf Noble > Lion Chariot > War Lions",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "High Elf Noble > Flamespyre Phoenix",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "Mage > Lion Chariot > War Lions",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "STAT",
+   "template": "High Elf Realms",
+   "path": "Mage > Flamespyre Phoenix",
+   "reason": "The character-mount profile (Forces of Fantasy / Arcane Journal – High Elf Realms) differs from the standalone unit; the template matches the mount profile."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Black Orc Warboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Black Orc Bigboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Warboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Weirdnob > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Bigboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Weirdboy > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Warboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Kiknik Toofsnatcha > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Bigboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Oddnob > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Oddgit > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Nomadic Waaagh!",
+   "path": "Ogdruz Swampdigga > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Black Orc Warboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Black Orc Bigboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Orc Warboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Orc Weirdnob > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Orc Bigboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Orc Weirdboy > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Goblin Warboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Kiknik Toofsnatcha > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Goblin Bigboss > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Goblin Oddnob > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Goblin Oddgit > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Troll Horde",
+   "path": "Ogdruz Swampdigga > General",
+   "reason": "Orc & Goblin Tribes Arcane Journal review: the Grand Army’s General option isn’t carried into the Armies of Infamy; not a bug."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Black Orc Warboss > War Boar",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move (all characters must be mounted, so the mount is the default) and Hit ’em Fast and Hit ’em ’Ard! (Orcs on War Boars)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Black Orc Bigboss > War Boar",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move (all characters must be mounted, so the mount is the default) and Hit ’em Fast and Hit ’em ’Ard! (Orcs on War Boars)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Warboss > War Boar",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move (all characters must be mounted, so the mount is the default) and Hit ’em Fast and Hit ’em ’Ard! (Orcs on War Boars)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Weirdnob > War Boar",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move (all characters must be mounted, so the mount is the default) and Hit ’em Fast and Hit ’em ’Ard! (Orcs on War Boars)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Bigboss > War Boar",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move (all characters must be mounted, so the mount is the default) and Hit ’em Fast and Hit ’em ’Ard! (Orcs on War Boars)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Weirdboy > War Boar",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move (all characters must be mounted, so the mount is the default) and Hit ’em Fast and Hit ’em ’Ard! (Orcs on War Boars)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Warboss > Giant Wolf",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move: all characters must be mounted, so the mount is the default."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Bigboss > Giant Wolf",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move: all characters must be mounted, so the mount is the default."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Oddnob > Giant Wolf",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move: all characters must be mounted, so the mount is the default."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Oddgit > Giant Wolf",
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, On Da Move: all characters must be mounted, so the mount is the default."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Nomadic Waaagh!",
+   "path": "Black Orc Warboss",
+   "rules_removed": [
+    "Da Boyz",
+    "Quell Impetuosity"
+   ],
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, Solitary Fighters: Black Orc Bosses aren’t subject to Da Boyz or Quell Impetuosity."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Nomadic Waaagh!",
+   "path": "Black Orc Bigboss",
+   "rules_removed": [
+    "Da Boyz",
+    "Quell Impetuosity"
+   ],
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, Solitary Fighters: Black Orc Bosses aren’t subject to Da Boyz or Quell Impetuosity."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Nomadic Waaagh!",
+   "path": "Goblin Wolf Rider Mob",
+   "rules_removed": [
+    "Open Order",
+    "Skirmishers"
+   ],
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, Hunting Packs: Open Order and Skirmishers become a choice with Close Order and Horde."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Nomadic Waaagh!",
+   "path": "Orc Boar Boy Mob",
+   "rules_added": [
+    "Hit ’em Fast and Hit ’em ’Ard!"
+   ],
+   "reason": "Arcane Journal – Orc & Goblin Tribes, Nomadic Waaagh!, Hit ’em Fast and Hit ’em ’Ard!"
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Warriors of Wind & Field",
+   "path": "Jade Warriors > Celestial Dragon Guard",
+   "reason": "Armies of Grand Cathay FAQ & Errata: Celestial Dragon Guard comes from Miao Ying’s Supreme Matriarch of Nan-Gau, and the Warriors of Wind & Field list (Breaching of the Great Bastion) can’t include her."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Warriors of Wind & Field",
+   "path": "Jade Warriors > Jade Warriors (Detachment) > Celestial Dragon Guard",
+   "reason": "Armies of Grand Cathay FAQ & Errata: Celestial Dragon Guard comes from Miao Ying’s Supreme Matriarch of Nan-Gau, and the Warriors of Wind & Field list (Breaching of the Great Bastion) can’t include her."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Warriors of Wind & Field",
+   "path": "Jade Lancers > Celestial Dragon Guard",
+   "reason": "Armies of Grand Cathay FAQ & Errata: Celestial Dragon Guard comes from Miao Ying’s Supreme Matriarch of Nan-Gau, and the Warriors of Wind & Field list (Breaching of the Great Bastion) can’t include her."
+  },
+  {
+   "code": "TROOP-FORMAT",
+   "template": "Grand Cathay",
+   "path": "Miao Ying, the Storm Dragon",
+   "reason": "Arcane Journal – Armies of Grand Cathay: her troop type depends on her form (heavy infantry or behemoth, named character), so each form option carries it."
+  },
+  {
+   "code": "TROOP-FORMAT",
+   "template": "Jade Fleet",
+   "path": "Miao Ying, the Storm Dragon",
+   "reason": "Arcane Journal – Armies of Grand Cathay: her troop type depends on her form (heavy infantry or behemoth, named character), so each form option carries it."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Jade Fleet",
+   "path": "Captain of the Empire > Battle Standard Bearer",
+   "reason": "Arcane Journal – Dawn of the Storm Dragon, Jade Fleet: only a Gate Keeper may be the Battle Standard Bearer."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Chaos Dwarfs",
+   "path": "Black Orc Warboss > General",
+   "reason": "Crossover check: the Orc & Goblin Grand Army’s General option isn’t carried into other armies’ Black Orc Bosses; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Chaos Dwarfs",
+   "path": "Black Orc Bigboss > General",
+   "reason": "Crossover check: the Orc & Goblin Grand Army’s General option isn’t carried into other armies’ Black Orc Bosses; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Chaos Dwarfs Renegades",
+   "path": "Black Orc Warboss > General",
+   "reason": "Crossover check: the Orc & Goblin Grand Army’s General option isn’t carried into other armies’ Black Orc Bosses; not a bug."
+  },
+  {
+   "code": "OPT-MISSING",
+   "template": "Chaos Dwarfs Renegades",
+   "path": "Black Orc Bigboss > General",
+   "reason": "Crossover check: the Orc & Goblin Grand Army’s General option isn’t carried into other armies’ Black Orc Bosses; not a bug."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "template": "Chaos Dwarfs Renegades",
+   "path": "Hellcannon / Special Rules",
+   "rules_added": [
+    "Hellbound"
+   ],
+   "reason": "Chaos Dwarfs Renegades DRAFT 1.5.2.2: any Hellcannon taken in a Chaos Dwarf Grand Army gains Hellbound."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Questing Host",
+   "path": "Baron > the Questing Vow",
+   "reason": "The Doom of Lord Carrard, Questing Heroes: in a Questing Host any character with a Chivalrous Vow may swear a Noble Pledge of Honour, so the allowance sits on the unit rather than under the Questing Vow (user, 2026-12-16)."
+  },
+  {
+   "code": "DRIFT-OPT",
+   "template": "Questing Host",
+   "path": "Paladin > the Questing Vow",
+   "reason": "The Doom of Lord Carrard, Questing Heroes: in a Questing Host any character with a Chivalrous Vow may swear a Noble Pledge of Honour, so the allowance sits on the unit rather than under the Questing Vow (user, 2026-12-16)."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "path": "Tomb King / Special Rules",
+   "rules_removed": [
+    "[Dynasty]"
+   ],
+   "reason": "The Doom of Lord Carrard: “[Dynasty]” applies the Dynasty trait, which only Tomb Kings of Khemri and Nehekharan Royal Host have. Armies without the trait (Barrow Kingdoms, Mortuary Cult) leave it out (user, 2026-12-16)."
+  },
+  {
+   "code": "DRIFT-UNIT",
+   "path": "Tomb Prince / Special Rules",
+   "rules_removed": [
+    "[Dynasty]"
+   ],
+   "reason": "The Doom of Lord Carrard: “[Dynasty]” applies the Dynasty trait, which only Tomb Kings of Khemri and Nehekharan Royal Host have. Armies without the trait (Barrow Kingdoms, Mortuary Cult) leave it out (user, 2026-12-16)."
+  }
+ ]
+}

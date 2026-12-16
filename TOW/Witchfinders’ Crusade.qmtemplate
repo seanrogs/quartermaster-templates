@@ -87,7 +87,7 @@
 					<key>Points</key>
 					<real>35</real>
 					<key>Special Rules</key>
-					<string>Extra Attacks (D3), Magical Attacks, Requires Two Hands, Notes</string>
+					<string>Extra Attacks (+D3), Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S•AP-1</string>
 				</dict>
@@ -361,8 +361,41 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>Magic Standard</string>
+									</dict>
+								</array>
 								<key>Maximum</key>
 								<real>1</real>
+								<key>Name</key>
+								<string>Battle Standard Bearer</string>
+								<key>Points</key>
+								<real>25</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Suffer Not…</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
 								<key>Name</key>
 								<string>Suffer Not The Witch</string>
 								<key>Points</key>
@@ -588,7 +621,7 @@
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Counter Charge; First Charge; Fly (10); Swiftstride</string>
+								<string>Monstrous cavalry; Counter Charge, First Charge, Fly (10), Swiftstride</string>
 								<key>Stats</key>
 								<string>M8•WS3•BS-•S4•T-•W(+1)•I4•A2•Ld-</string>
 								<key>Tallies</key>
@@ -610,7 +643,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Immune to Psychology, Killing Blow, Suffer Not</string>
+					<string>Regular infantry (character); Immune to Psychology, Killing Blow, Suffer Not…</string>
 					<key>Stats</key>
 					<string>M4•WS4•BS4•S4•T4•W2•I5•A2•Ld8</string>
 					<key>Tallies</key>
@@ -1032,11 +1065,11 @@
 					<key>Plural Name</key>
 					<string>Free Company Militia Fighters</string>
 					<key>Points</key>
-					<real>5</real>
+					<real>6</real>
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Detachment, Furious Charge, Horde, Impetuous, Levies, Open Order, Warband</string>
+					<string>Regular infantry; Detachment, Furious Charge, Hatred (all enemies), Horde, Impetuous, Levies, Magic Resistance (-1), Open Order, Warband</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S3•T3•W1•I3•A1•Ld6</string>
 					<key>Tallies</key>
@@ -1463,22 +1496,6 @@
 			<string>Rare</string>
 			<key>Lower Limit</key>
 			<real>0</real>
-			<key>Unit Limits</key>
-			<array>
-				<dict>
-					<key>Name</key>
-					<string>Rare war machines</string>
-					<key>Per Points</key>
-					<real>1000</real>
-					<key>Units</key>
-					<array>
-						<string>Helblaster Volley Gun</string>
-						<string>Helstorm Rocket Battery</string>
-					</array>
-					<key>Upper Limit</key>
-					<integer>1</integer>
-				</dict>
-			</array>
 			<key>Units</key>
 			<array>
 				<dict>
@@ -1501,17 +1518,13 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>grenade launching blunderbuss</string>
+											<string>brace of pistols</string>
 											<key>Points</key>
-											<real>5</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>repeater handgun</string>
-											<key>Points</key>
-											<real>5</real>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>crossbows</string>
+											</array>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1519,7 +1532,11 @@
 											<key>Name</key>
 											<string>repeater pistol</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>2</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>crossbows</string>
+											</array>
 										</dict>
 									</array>
 								</array>
@@ -1678,7 +1695,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>Light cavalry; Fast Cavalry, Fire &amp; Flee, Open Order, Skirmishers, Swiftstride</string>
+					<string>Light cavalry; Fast Cavalry, Fire &amp; Flee, Hatred (all enemies), Magic Resistance (-1), Open Order, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS3•BS4•S3•T3•W1•I3•A1•Ld7</string>
 					<key>Tallies</key>
@@ -1720,7 +1737,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M6•WS3•BS2•S4•T4•W3•I2•A4•Ld7</string>
+								<string>M6•WS3•BS4•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
 						</array>
 					</array>
@@ -1827,7 +1844,7 @@
 					<key>Special Rules</key>
 					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Impact Hits (1), Mercenaries, Motley Crew, Ogre Charge</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS2•S4•T4•W3•I2•A3•Ld7</string>
+					<string>M6•WS3•BS3•S4•T4•W3•I2•A3•Ld7</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -1864,6 +1881,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261213</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

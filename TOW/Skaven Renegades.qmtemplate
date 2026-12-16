@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Skaven Renegades</string>
+	<key>Group</key>
+	<string>Renegades</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -27,7 +29,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Multiple Wounds (D3), Poisoned Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP*</string>
+					<string>R:Combat•S:S+3•AP:N/A</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -65,7 +67,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Move &amp; Shoot, Quick Shot, Poisoned Wind, Notes</string>
 					<key>Stats</key>
-					<string>R9"•S*•AP*</string>
+					<string>R9"•S2•AP:N/A</string>
 				</dict>
 			</array>
 			<key>Single Selection</key>
@@ -216,7 +218,7 @@
 					<real>20</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Skaven Warlords / Skaven Chieftains</string>
+						<string>Skaven Warlord / Skaven Chieftain</string>
 					</array>
 				</dict>
 			</array>
@@ -332,7 +334,7 @@
 								<key>Name</key>
 								<string>shield</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 							</dict>
 						</array>
 						<array>
@@ -633,7 +635,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -752,8 +754,12 @@
 								<real>35</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1</string>
+									<string>0-1 per army</string>
 								</array>
+								<key>Special Rules</key>
+								<string>Bombardment, Multiple Wounds (D3+1), Notes</string>
+								<key>Stats</key>
+								<string>R36"•S5(10)•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -1008,7 +1014,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1036,16 +1042,16 @@
 											<key>Special Rules</key>
 											<string>Breath Weapon, Magical Attacks, Notes</string>
 											<key>Stats</key>
-											<string>R:N/A•S2•AP:N/A</string>
+											<string>R:N/A•S:N/A•AP:N/A</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
 								<real>170</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value 4+; Dragged Along, Fear, Frenzy, Great Censer, Impact Hits (D6+1), Large Target, Magic Resistance (-1), Poisoned Attacks, Pushed Into Battle, Scurrying Masses, Stomp Attacks (D3+1), Terror</string>
+								<string>Heavy chariot; Armour Value 4+; Fear, Frenzy, Great Censer, Impact Hits (D6+1), Large Target, Magic Resistance (-1), Poisoned Attacks, Pushed Into Battle, Scurrying Masses, Stomp Attacks (D3+1), Terror</string>
 								<key>Stats</key>
-								<string>M5•WS–•BS–•S5•T6•W5•I–•A–•Ld–</string>
+								<string>M5•WS–•BS–•S5•T6•W(+5)•I–•A–•Ld–</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1146,7 +1152,7 @@
 								<key>Name</key>
 								<string>shield</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 							</dict>
 						</array>
 						<array>
@@ -1572,6 +1578,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -1616,7 +1624,7 @@
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>2</real>
 							</dict>
 						</array>
 					</array>
@@ -1657,7 +1665,7 @@
 					<key>Special Rules</key>
 					<string>Regular infantry; Close Order, Frenzy, Horde, Regimental Unit, Scurry Away, Warband</string>
 					<key>Stats</key>
-					<string>M5•WS4•BS3•S3•T4•W1•I3•A1•Ld5</string>
+					<string>M5•WS3•BS3•S3•T4•W1•I3•A1•Ld5</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -1837,7 +1845,7 @@
 										<key>Name</key>
 										<string>Magic Standard</string>
 										<key>Prerequisite</key>
-										<string>0-1</string>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -1932,7 +1940,7 @@
 					<key>Size</key>
 					<integer>20</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Close Order, Horde, Scurry Away, Warband, Warpstone Weapons, Regimental Unit</string>
+					<string>Regular infantry; Close Order, Horde, Scurry Away, Warband, Regimental Unit</string>
 					<key>Stats</key>
 					<string>M5•WS3•BS3•S3•T3•W1•I4•A1•Ld4</string>
 					<key>Tallies</key>
@@ -2307,19 +2315,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic Items</key>
-					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>-1</real>
-							<key>Name</key>
-							<string>Veteran Abilities</string>
-							<key>Prerequisite</key>
-							<string>Path to Glory</string>
-						</dict>
-					</array>
 					<key>Maximum Size</key>
 					<integer>30</integer>
 					<key>Minimum Size</key>
@@ -2331,7 +2326,7 @@
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Fight in Extra Rank, Horde, Motley Crew, Open Order, Scurry Away, Warband</string>
+					<string>War beasts; Fight in Extra Rank, Horde, Motley Crew, Open Order, Scurry Away, Warband</string>
 					<key>Stats</key>
 					<string>M6•WS2•BS0•S3•T3•W1•I4•A1•Ld3</string>
 					<key>Tallies</key>
@@ -2453,7 +2448,7 @@
 								<key>Points</key>
 								<real>5</real>
 								<key>Special Rules</key>
-								<string>Regular infantry; Close Order, Horde, Leader of the Pack, Motley Crew, Scurry Away, Warband</string>
+								<string>Regular infantry; Close Order, Horde, Levies, Leader of the Pack, Motley Crew, Scurry Away, Expendable</string>
 								<key>Stats</key>
 								<string>M6•WS3•BS3•S3•T3•W1•I4•A1•Ld6</string>
 								<key>Tallies</key>
@@ -2538,7 +2533,7 @@
 								<key>Points</key>
 								<real>20</real>
 								<key>Special Rules</key>
-								<string>Regular infantry; Close Order, Horde, Leader of the Pack, Motley Crew, Scurry Away, Warband, Verminous Valour</string>
+								<string>Regular infantry; Close Order, Horde, Levies, Leader of the Pack, Motley Crew, Scurry Away, Expendable, Verminous Valour</string>
 								<key>Stats</key>
 								<string>M6•WS5•BS3•S4•T4•W2•I5•A2•Ld7</string>
 								<key>Tallies</key>
@@ -3062,6 +3057,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3106,7 +3103,7 @@
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
-								<real>1</real>
+								<real>2</real>
 							</dict>
 						</array>
 					</array>
@@ -3136,7 +3133,7 @@
 					<key>Special Rules</key>
 					<string>Regular infantry; Close Order, Frenzy, Horde, Regimental Unit, Scurry Away, Warband</string>
 					<key>Stats</key>
-					<string>M5•WS4•BS3•S3•T4•W1•I3•A1•Ld5</string>
+					<string>M5•WS3•BS3•S3•T4•W1•I3•A1•Ld5</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -3515,6 +3512,10 @@
 								<string>Reserve Move</string>
 								<key>Points</key>
 								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per 1,000 points</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -3723,27 +3724,6 @@
 					</array>
 					<key>Limit Per Points</key>
 					<real>1000</real>
-					<key>Magic</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Renegades</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Renegades</string>
-								</array>
-								<key>Stats</key>
-								<string>T=6</string>
-							</dict>
-						</array>
-					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -3757,7 +3737,7 @@
 					<key>Special Rules</key>
 					<string>Behemoth; Abominable Attacks, Close Order, Immune to Psychology, Large Target, Magic Resistance (-1), Random Attacks, Random Movement, Regeneration (5+), Stomp Attacks (D3+1), Terror, Timmm-berrr!, Too Horrible to Die, Unbreakable, Impact Hits (D3+1), Warpstone Spikes</string>
 					<key>Stats</key>
-					<string>M3D6•WS3•BS1•S6•T5•W6•I4•AD6+1•Ld8</string>
+					<string>M3D6•WS3•BS1•S6•T6•W6•I4•AD6+1•Ld8</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -3837,6 +3817,27 @@
 								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS2•BS0•S2•T-•W-•I4•A2D6•Ld5</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Warp Lightning Bolt</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Zzzzap!, Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R18"•S:N/A•AP-3</string>
 							</dict>
 						</array>
 					</array>
@@ -4302,6 +4303,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

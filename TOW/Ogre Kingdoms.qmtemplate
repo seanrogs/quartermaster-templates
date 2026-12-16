@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Ogre Kingdoms</string>
+	<key>Group</key>
+	<string>Legacy</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -611,7 +613,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (Character); Armour Bane (1)**, Bull Charge**, Fear, Impact Hits (2), Ogre Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1)**, Bull Charge**, Fear, Impact Hits (2), Ogre Charge</string>
 					<key>Stats</key>
 					<string>M6•WS6•BS4•S5•T5•W5•I5•A5•Ld9</string>
 					<key>Tallies</key>
@@ -861,7 +863,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (Character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Charge</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS3•S4•T5•W5•I3•A4•Ld8</string>
 					<key>Tallies</key>
@@ -1252,7 +1254,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (Character); Armour Bane (1)**, Bull Charge**, Fear, Impact Hits (2), Ogre Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1)**, Bull Charge**, Fear, Impact Hits (2), Ogre Charge</string>
 					<key>Stats</key>
 					<string>M6•WS5•BS3•S5•T5•W4•I4•A4•Ld8</string>
 					<key>Tallies</key>
@@ -1502,7 +1504,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (Character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Charge</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS2•S4•T5•W4•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -1684,6 +1686,49 @@
 								<string>harpoon launcher</string>
 								<key>Points</key>
 								<real>10</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Ambushers</string>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>unless mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Scouts</string>
+								<key>Points</key>
+								<real>5</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>unless mounted</string>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Vanguard</string>
+								<key>Points</key>
+								<real>3</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>unless mounted</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -1876,11 +1921,11 @@
 					<key>Name</key>
 					<string>Hunter</string>
 					<key>Points</key>
-					<real>110</real>
+					<real>115</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (Character); Armour Bane (1)**, Fear, Impact Hits (1), Loner, Move Through Cover**, Ogre Charge, Running with the Pack</string>
+					<string>Monstrous infantry (character); Armour Bane (1)**, Fear, Impact Hits (1), Loner, Move through Cover**, Ogre Charge, Running with the Pack</string>
 					<key>Stats</key>
 					<string>M6•WS5•BS4•S5•T5•W4•I3•A4•Ld9</string>
 					<key>Tallies</key>
@@ -2030,7 +2075,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (Character); Armour Bane (1), Blessings of the Volcano God, Fear, Flaming Attacks, Impact Hits (1), Ogre Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1), Blessings of the Volcano God, Fear, Flaming Attacks, Impact Hits (1), Ogre Charge</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS2•S4•T5•W4•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -2084,6 +2129,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2159,8 +2206,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Lower Limit</key>
-					<integer>1</integer>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -2186,7 +2231,7 @@
 					<real>31</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>(Renegades unrestricted)</string>
+						<string>1+ for Legacy</string>
 					</array>
 					<key>Size</key>
 					<integer>3</integer>
@@ -2593,16 +2638,12 @@
 								<key>Points</key>
 								<real>3</real>
 							</dict>
-						</array>
-						<array>
 							<dict>
 								<key>Name</key>
 								<string>Scouts</string>
 								<key>Points</key>
 								<real>2</real>
 							</dict>
-						</array>
-						<array>
 							<dict>
 								<key>Name</key>
 								<string>Vanguard</string>
@@ -2624,7 +2665,7 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>War beasts; Armour Bane (1), Fear, Impetuous, Loner, Move Through Cover, Open Order, Skirmishers, Swiftstride</string>
+					<string>War beasts; Armour Bane (1), Fear, Impetuous, Loner, Move through Cover, Open Order, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M8•WS4•BS0•S4•T4•W2•I4•A2•Ld6</string>
 					<key>Tallies</key>
@@ -2678,7 +2719,7 @@
 								<key>Name</key>
 								<string>Thunderfist</string>
 								<key>Points</key>
-								<real>5</real>
+								<real>8</real>
 								<key>Stats</key>
 								<string>M6•WS3•BS4•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
@@ -2755,6 +2796,10 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Legacy</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -2915,13 +2960,11 @@
 									<string>0-1 per 1,000 points</string>
 								</array>
 							</dict>
-						</array>
-						<array>
 							<dict>
 								<key>Name</key>
 								<string>Vanguard</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>0-1 per 1,000 points</string>
@@ -3009,6 +3052,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3250,7 +3295,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M6•WS3•BS2•S4•T4•W3•I2•A4•Ld7</string>
+								<string>M-•WS3•BS2•S4•T4•W4•I2•A4•Ld7</string>
 							</dict>
 						</array>
 						<array>
@@ -3266,6 +3311,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4106,20 +4153,6 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>distensible jaw</string>
 								<key>Points</key>
 								<real>0</real>
@@ -4171,6 +4204,10 @@
 					<string>Gorger</string>
 					<key>Points</key>
 					<real>90</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-3 for Legacy</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -4186,8 +4223,6 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
-					<key>Upper Limit</key>
-					<integer>3</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -4232,7 +4267,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T6•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -4305,7 +4340,7 @@
 					<key>Special Rules</key>
 					<string>Behemoth; Bonegrinder Giant Attacks, Close Order, Immune to Psychology, Large Target, Mercenaries, Stomp Attacks (D6+1), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS1•S7•T6•W8•I3•A*•Ld10</string>
+					<string>M6•WS3•BS1•S7•T7•W8•I3•A*•Ld10</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4351,7 +4386,25 @@
 	</array>
 	<key>System</key>
 	<string>TOW</string>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Army</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Legacy</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Renegades</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

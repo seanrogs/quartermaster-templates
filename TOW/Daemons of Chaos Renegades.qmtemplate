@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Daemons of Chaos Renegades</string>
+	<key>Group</key>
+	<string>Renegades</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -30,7 +32,7 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemonic Herald regular infantry</string>
+						<string>Daemonic Herald infantry</string>
 					</array>
 				</dict>
 				<dict>
@@ -60,10 +62,16 @@
 				<dict>
 					<key>Category</key>
 					<string>Daemonic Gift</string>
+					<key>Multiple</key>
+					<true/>
 					<key>Name</key>
 					<string>Chromatic Tome*</string>
 					<key>Points</key>
 					<real>20</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per Wizard</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -102,6 +110,10 @@
 					<array>
 						<string>Khorne</string>
 					</array>
+					<key>Special Rules</key>
+					<string>Killing Blow, Requires Two Hands</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S+1•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -180,6 +192,10 @@
 					<array>
 						<string>Nurgle</string>
 					</array>
+					<key>Special Rules</key>
+					<string>Breath Weapon, Magical Attacks</string>
+					<key>Stats</key>
+					<string>R:N/A•S3•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -202,7 +218,7 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Herald of Slaanesh infantry</string>
+						<string>Herald of Slaanesh</string>
 					</array>
 				</dict>
 				<dict>
@@ -320,7 +336,7 @@
 					<real>30</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Tzeentch</string>
+						<string>Lord of Change</string>
 					</array>
 				</dict>
 			</array>
@@ -339,6 +355,10 @@
 					<string>Exalted Locus</string>
 					<key>Points</key>
 					<real>60</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Daemonic Locus</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -367,10 +387,6 @@
 					<string>Standard of Chaotic Glory</string>
 					<key>Points</key>
 					<real>15</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>Daemonic Locus</string>
-					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -475,6 +491,10 @@
 					<string>Icon of the Eternal Dance</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Slaanesh</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -482,7 +502,7 @@
 					<key>Name</key>
 					<string>Siren Standard</string>
 					<key>Points</key>
-					<real>25</real>
+					<real>15</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Slaanesh</string>
@@ -585,14 +605,22 @@
 								<string>Lash of Khorne</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Extra Attacks (1), Strike First</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
-								<string>Bloodfail</string>
+								<string>Bloodflail</string>
 								<key>Points</key>
 								<real>20</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-2</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -601,6 +629,10 @@
 								<string>great axe</string>
 								<key>Points</key>
 								<real>35</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Killing Blow, Monster Slayer, Requires Two Hands, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -642,8 +674,8 @@
 							<string>Bloodletters of Khorne</string>
 							<string>Flesh Hounds of Khorne</string>
 							<string>Bloodcrushers of Khorne</string>
-							<string>Skullcannon of Khorne</string>
-							<string>Soulgrinder</string>
+							<string>Skull Cannon of Khorne</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic Items</key>
@@ -730,6 +762,10 @@
 								<string>Bilesword</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Strike Last, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -738,6 +774,10 @@
 								<string>Plagueflail</string>
 								<key>Points</key>
 								<real>25</real>
+								<key>Special Rules</key>
+								<string>Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S+2•AP-3</string>
 							</dict>
 						</array>
 					</array>
@@ -749,7 +789,7 @@
 							<string>Nurglings</string>
 							<string>Beasts of Nurgle</string>
 							<string>Plague Drones of Nurgle</string>
-							<string>Soulgrinder</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic</key>
@@ -853,7 +893,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth (character); Close Order, Daemonic, Daemon of Nurgle, Infernal Favour (2), Large Target, Lore of Daemons, Poisoned Attacks, Regeneration (5+), Singular Essence, Stomp Attacks (D3+1), Terror, Close Order (Renegades only)</string>
+					<string>Behemoth (character); Close Order, Daemonic, Daemon of Nurgle, Infernal Favour (2), Large Target, Lore of Daemons, Poisoned Attacks, Regeneration (5+), Singular Essence, Stomp Attacks (D3+1), Terror</string>
 					<key>Stats</key>
 					<string>M6•WS6•BS3•S6•T7•W7•I4•A5•Ld9</string>
 					<key>Tallies</key>
@@ -895,6 +935,10 @@
 								<string>impaling claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow, Strike First</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 					</array>
@@ -907,7 +951,7 @@
 							<string>Fiends of Slaanesh</string>
 							<string>Seeker Chariot of Slaanesh</string>
 							<string>Hellflayer of Slaanesh</string>
-							<string>Soulgrinder</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic</key>
@@ -1019,7 +1063,7 @@
 					<key>Name</key>
 					<string>Keeper of Secrets</string>
 					<key>Points</key>
-					<real>375</real>
+					<real>330</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>0-1 per unit with the same Daemonic Alignment</string>
@@ -1081,6 +1125,10 @@
 								<string>Tzeentchian wand</string>
 								<key>Points</key>
 								<real>20</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Multiple Shots (D3+1), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S4•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1094,7 +1142,7 @@
 							<string>Screamers of Tzeentch</string>
 							<string>Flamers of Tzeentch</string>
 							<string>Burning Chariot of Tzeentch</string>
-							<string>Soulgrinder</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic</key>
@@ -1270,6 +1318,10 @@
 								<string>hellblade</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Cleaving Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1311,8 +1363,8 @@
 							<string>Bloodletters of Khorne</string>
 							<string>Flesh Hounds of Khorne</string>
 							<string>Bloodcrushers of Khorne</string>
-							<string>Skullcannon of Khorne</string>
-							<string>Soulgrinder</string>
+							<string>Skull Cannon of Khorne</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic Items</key>
@@ -1364,6 +1416,8 @@
 											<string>brass bound hooves</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-2</string>
 										</dict>
 									</array>
 									<array>
@@ -1444,6 +1498,10 @@
 											<string>hellblades</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Cleaving Blow</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -1476,7 +1534,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Daemonic, Daemon of Khorne, Furious Charge*, Impetuous, Infernal Favour (1), Magic Resistance (-2), Locus of Wrath</string>
+					<string>Heavy infantry (character); Daemonic, Daemon of Khorne, Impetuous, Infernal Favour (1), Magic Resistance (-2), Locus of Wrath</string>
 					<key>Stats</key>
 					<string>M5•WS7•BS4•S5•T4•W2•I6•A3•Ld8</string>
 					<key>Tallies</key>
@@ -1532,6 +1590,10 @@
 								<string>plaguesword</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1544,6 +1606,10 @@
 								<string>death’s heads</string>
 								<key>Points</key>
 								<real>10</real>
+								<key>Special Rules</key>
+								<string>Move &amp; Shoot, Multiple Wounds (D3)</string>
+								<key>Stats</key>
+								<string>R12"•S:S+1•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1555,7 +1621,7 @@
 							<string>Nurglings</string>
 							<string>Beasts of Nurgle</string>
 							<string>Plague Drones of Nurgle</string>
-							<string>Soulgrinder</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic</key>
@@ -1704,7 +1770,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Daemonic, Daemon of Nurgle, Infernal Favour (1), Locus of Fecundity, Lore of Daemons, Poisoned Attacks, Regeneration (6+)</string>
+					<string>Heavy infantry (character); Daemonic, Daemon of Nurgle, Infernal Favour (1), Locus of Fecundity, Lore of Daemons, Poisoned Attacks</string>
 					<key>Stats</key>
 					<string>M4•WS5•BS5•S5•T5•W2•I4•A3•Ld8</string>
 					<key>Tallies</key>
@@ -1760,6 +1826,10 @@
 								<string>piercing claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1772,7 +1842,7 @@
 							<string>Fiends of Slaanesh</string>
 							<string>Seeker Chariot of Slaanesh</string>
 							<string>Hellflayer of Slaanesh</string>
-							<string>Soulgrinder</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic</key>
@@ -1780,7 +1850,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -1939,6 +2011,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 									<array>
@@ -2007,6 +2083,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 									<array>
@@ -2055,9 +2135,9 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Daemonic, Daemon of Slaanesh, Infernal Favour (1), Lore of Daemons</string>
+					<string>Regular infantry (character); Daemonic, Daemon of Slaanesh, Infernal Favour (1), Locus of Swiftness, Lore of Daemons</string>
 					<key>Stats</key>
-					<string>M6•WS6•BS6•S4•T3•W2•I6•A3•Ld8</string>
+					<string>M6•WS6•BS4•S4•T3•W2•I6•A3•Ld8</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -2125,6 +2205,10 @@
 								<string>flames of Tzeentch</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Multiple Shots (2), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S3•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -2138,7 +2222,7 @@
 							<string>Screamers of Tzeentch</string>
 							<string>Flamers of Tzeentch</string>
 							<string>Burning Chariot of Tzeentch</string>
-							<string>Soulgrinder</string>
+							<string>Soul Grinder</string>
 						</array>
 					</dict>
 					<key>Magic</key>
@@ -2333,191 +2417,17 @@
 											<string>lamprey’s bite</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
 								<real>90</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Slashing Attack</string>
-								<key>Stats</key>
-								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
-								<key>Tallies</key>
-								<array>
-									<dict>
-										<key>Count</key>
-										<real>4</real>
-										<key>Name</key>
-										<string>Unit Strength</string>
-									</dict>
-								</array>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Burning Chariot of Tzeentch</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Exalted Flamer</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>M-•WS2•BS5•S4•T-•W-•I4•A2•Ld7</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>hand weapon and warpflame</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Level 1 Wizard</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Level 2 Wizard</string>
-											<key>Points</key>
-											<real>30</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Level 3 Wizard</string>
-											<key>Points</key>
-											<real>60</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>Daemonology</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Dark Magic</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Elementalism</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Illusion</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>3</real>
-											<key>Name</key>
-											<string>Blue Horror Crew</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>M-•WS2•BS3•S3•T-•W-•I4•A1•Ld7</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>hand weapons and flames of Tzeentch</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>2</real>
-											<key>Name</key>
-											<string>Screamer</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>M1•WS3•BS-•S4•T-•W-•I4•A2•Ld-</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>lamprey’s bite</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>190</real>
-								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
+								<string>Heavy chariot; Armour Value 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Slashing Attack</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -2624,6 +2534,8 @@
 								<string>ensorcelled weapon</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2793,7 +2705,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Chaos Armour, Daemonic, Infernal Favour (2), Lore of Daemons, Regeneration (5+), Singular Essence</string>
+					<string>Monstrous infantry (character); Chaos Armour, Daemonic, Infernal Favour (2), Lore of Daemons, Regeneration (5+), Singular Essence</string>
 					<key>Stats</key>
 					<string>M6•WS7•BS5•S6•T5•W4•I7•A5•Ld9</string>
 					<key>Tallies</key>
@@ -2895,6 +2807,10 @@
 								<string>hellblades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Cleaving Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3040,6 +2956,10 @@
 								<string>plagueswords</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -3107,7 +3027,7 @@
 								<key>Points</key>
 								<real>6</real>
 								<key>Stats</key>
-								<string>M5•WS4•BS3•S3•T3•W1•I5•A2•Ld7</string>
+								<string>M6•WS4•BS3•S3•T3•W1•I5•A2•Ld7</string>
 							</dict>
 						</array>
 						<array>
@@ -3158,6 +3078,10 @@
 								<string>piercing claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -3288,6 +3212,10 @@
 								<string>flames of Tzeentch</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Multiple Shots (2), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S3•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -3372,6 +3300,8 @@
 								<string>daemonic talons</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -3427,6 +3357,8 @@
 								<string>daemonic talons</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3530,6 +3462,21 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -3545,7 +3492,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Swarms; Daemonic, Daemons of Nurgle, Loner, Poisoned Attacks, Random Attacks, Regeneration (6+), Skirmishers, Scouts (Renegades only)</string>
+					<string>Swarms; Daemonic, Daemons of Nurgle, Loner, Poisoned Attacks, Random Attacks, Regeneration (6+), Skirmishers, Scouts</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS0•S2•T3•W7•I2•AD3+1•Ld5</string>
 					<key>Tallies</key>
@@ -3636,6 +3583,10 @@
 								<string>piercing claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -3756,6 +3707,10 @@
 								<string>flames of Tzeentch</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Multiple Shots (2), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S3•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -3787,7 +3742,7 @@
 					<key>Size</key>
 					<integer>9</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Daemonic, Daemons of Tzeentch, Move through Cover, Open Order, Skirmishers (Renegades only)</string>
+					<string>Regular infantry; Daemonic, Daemons of Tzeentch, Move through Cover, Open Order, Skirmishers</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS3•S3•T3•W1•I3•A1•Ld7</string>
 					<key>Tallies</key>
@@ -3803,10 +3758,25 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Brimstone Horrors of Tzeentch</string>
 					<key>Points</key>
@@ -3816,7 +3786,7 @@
 						<string>Daemon of Tzeentch General</string>
 					</array>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Swarms; Daemonic, Daemons of Tzeentch, Flaming Attacks, Loner, Skirmishers</string>
 					<key>Stats</key>
@@ -3857,6 +3827,8 @@
 								<string>daemonic talons</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3970,13 +3942,13 @@
 										<key>Limit</key>
 										<real>25</real>
 										<key>Name</key>
-										<string>Magic Items</string>
+										<string>Daemonic Gifts</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Bloodhunter</string>
+								<string>Bloodreaper</string>
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
@@ -4031,6 +4003,10 @@
 								<string>hellblades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Cleaving Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4104,6 +4080,8 @@
 											<string>brass bound hooves</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-2</string>
 										</dict>
 									</array>
 									<array>
@@ -4149,6 +4127,21 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -4160,7 +4153,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Swarms; Daemonic, Daemons of Nurgle, Loner, Poisoned Attacks, Random Attacks, Regeneration (6+), Skirmishers, Scouts (Renegades only)</string>
+					<string>Swarms; Daemonic, Daemons of Nurgle, Loner, Poisoned Attacks, Random Attacks, Regeneration (6+), Skirmishers, Scouts</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS0•S2•T3•W7•I2•AD3+1•Ld5</string>
 					<key>Tallies</key>
@@ -4200,6 +4193,10 @@
 								<string>writhing tentacles</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1)</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -4318,6 +4315,10 @@
 								<string>piercing claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -4407,6 +4408,10 @@
 								<string>piercing claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4419,6 +4424,10 @@
 								<string>venomous tails</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks, Strike First, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -4486,6 +4495,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -4602,6 +4615,10 @@
 								<string>flames of Tzeentch</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Multiple Shots (2), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S3•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -4629,7 +4646,7 @@
 					<key>Size</key>
 					<integer>9</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Daemonic, Daemons of Tzeentch, Move through Cover, Open Order, Skirmishers (Renegades only)</string>
+					<string>Regular infantry; Daemonic, Daemons of Tzeentch, Move through Cover, Open Order, Skirmishers</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS3•S3•T3•W1•I3•A1•Ld7</string>
 					<key>Tallies</key>
@@ -4645,16 +4662,31 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Brimstone Horrors of Tzeentch</string>
 					<key>Points</key>
 					<real>38</real>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Swarms; Daemonic, Daemons of Tzeentch, Flaming Attacks, Loner, Skirmishers</string>
 					<key>Stats</key>
@@ -4684,6 +4716,10 @@
 								<string>lamprey’s bite</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Multiple Wounds (D3)</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -4718,7 +4754,7 @@
 					<array>
 						<dict>
 							<key>Count</key>
-							<real>1</real>
+							<real>3</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
 							<key>Use Size</key>
@@ -4840,11 +4876,11 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>47</real>
+								<real>37</real>
 								<key>Special Rules</key>
 								<string>Infernal Favour (1), Lore of Daemons</string>
 								<key>Stats</key>
-								<string>M6•WS2•BS5•S4•T4•W3•I4•A2•Ld7</string>
+								<string>M6•WS2•BS5•S4•T4•W2•I4•A2•Ld7</string>
 							</dict>
 						</array>
 					</array>
@@ -4872,6 +4908,10 @@
 								<string>warpflame</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Move &amp; Shoot, Multiple Shots (D3+1), Quick Shot</string>
+								<key>Stats</key>
+								<string>R18"•S4•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -4958,6 +4998,10 @@
 								<string>iron claw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -4967,9 +5011,13 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>harvest cannon</string>
+								<string>harvester cannon</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Cumbersome, Needs More Nails, Notes</string>
+								<key>Stats</key>
+								<string>R12"•S4•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4984,6 +5032,10 @@
 								<string>baleful torrent</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Column of Fire, Cumbersome, Notes</string>
+								<key>Stats</key>
+								<string>R12"•S5•AP-1</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -4992,6 +5044,10 @@
 								<string>warp gaze</string>
 								<key>Points</key>
 								<real>30</real>
+								<key>Special Rules</key>
+								<string>Cumbersome, Multiple Wounds (2), Through &amp; Through</string>
+								<key>Stats</key>
+								<string>R48"•S6•AP-3</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -5000,6 +5056,10 @@
 								<string>phlegm bombardment</string>
 								<key>Points</key>
 								<real>30</real>
+								<key>Special Rules</key>
+								<string>Bombardment, Cumbersome, Flaming Attacks, Multiple Wounds (D3+1), Notes</string>
+								<key>Stats</key>
+								<string>R6-24"•S4(8)•AP-1(-3)</string>
 							</dict>
 						</array>
 						<array>
@@ -5039,7 +5099,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Soulgrinder</string>
+					<string>Soul Grinder</string>
 					<key>Points</key>
 					<real>240</real>
 					<key>Prerequisite</key>
@@ -5140,6 +5200,10 @@
 								<string>plagueswords</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -5149,9 +5213,13 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>death's heads</string>
+								<string>death’s heads</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Move &amp; Shoot, Multiple Wounds (D3)</string>
+								<key>Stats</key>
+								<string>R12"•S:S+1•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -5208,6 +5276,10 @@
 											<string>venom sting</string>
 											<key>Points</key>
 											<real>2</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5273,6 +5345,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5304,6 +5380,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5432,6 +5512,10 @@
 											<string>warpflame</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Flaming Attacks, Move &amp; Shoot, Multiple Shots (D3+1), Quick Shot</string>
+											<key>Stats</key>
+											<string>R18"•S4•AP-1</string>
 										</dict>
 									</array>
 									<array>
@@ -5553,6 +5637,10 @@
 											<string>flames of Tzeentch</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Flaming Attacks, Multiple Shots (2), Quick Shot</string>
+											<key>Stats</key>
+											<string>R18"•S3•AP-</string>
 										</dict>
 									</array>
 								</array>
@@ -5591,6 +5679,10 @@
 											<string>lamprey’s bite</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5612,7 +5704,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
+					<string>Heavy chariot; Armour Value 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -5663,6 +5755,10 @@
 											<string>hellblades</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Cleaving Blow</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5699,6 +5795,41 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>cannon of Khorne</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>solid shot</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Cannon Fire, Cumbersome, Multiple Wounds (D3), Notes</string>
+											<key>Stats</key>
+											<string>R36"•S8•AP-2</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>scatter shot</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Cumbersome, Needs More Nails, Notes</string>
+											<key>Stats</key>
+											<string>R12"•S4•AP-1</string>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -5711,7 +5842,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Skullcannon of Khorne</string>
+					<string>Skull Cannon of Khorne</string>
 					<key>Points</key>
 					<real>185</real>
 					<key>Size</key>
@@ -5808,6 +5939,10 @@
 								<string>plagueswords</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -5817,9 +5952,13 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>death's heads</string>
+								<string>death’s heads</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Move &amp; Shoot, Multiple Wounds (D3)</string>
+								<key>Stats</key>
+								<string>R12"•S:S+1•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -5876,6 +6015,10 @@
 											<string>venom sting</string>
 											<key>Points</key>
 											<real>2</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (1)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5935,6 +6078,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -5966,6 +6113,10 @@
 											<string>piercing claws</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Extra Attacks (1), Requires Two Hands</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -6088,6 +6239,10 @@
 											<string>warpflame</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Flaming Attacks, Move &amp; Shoot, Multiple Shots (D3+1), Quick Shot</string>
+											<key>Stats</key>
+											<string>R18"•S4•AP-1</string>
 										</dict>
 									</array>
 									<array>
@@ -6209,6 +6364,10 @@
 											<string>flames of Tzeentch</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Flaming Attacks, Multiple Shots (2), Quick Shot</string>
+											<key>Stats</key>
+											<string>R18"•S3•AP-</string>
 										</dict>
 									</array>
 								</array>
@@ -6247,6 +6406,10 @@
 											<string>lamprey’s bite</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -6264,7 +6427,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value: 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
+					<string>Heavy chariot; Armour Value 4+; Close Order, Daemonic, Daemon of Tzeentch, Fly (9), Impact Hits (D6+1), Lore of Daemons, Slashing Attack</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -6343,6 +6506,10 @@
 								<string>iron claw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -6352,9 +6519,13 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>harvest cannon</string>
+								<string>harvester cannon</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Cumbersome, Needs More Nails, Notes</string>
+								<key>Stats</key>
+								<string>R12"•S4•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -6369,6 +6540,10 @@
 								<string>baleful torrent</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Column of Fire, Cumbersome, Notes</string>
+								<key>Stats</key>
+								<string>R12"•S5•AP-1</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -6377,6 +6552,10 @@
 								<string>warp gaze</string>
 								<key>Points</key>
 								<real>30</real>
+								<key>Special Rules</key>
+								<string>Cumbersome, Multiple Wounds (2), Through &amp; Through</string>
+								<key>Stats</key>
+								<string>R48"•S6•AP-3</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -6385,6 +6564,10 @@
 								<string>phlegm bombardment</string>
 								<key>Points</key>
 								<real>30</real>
+								<key>Special Rules</key>
+								<string>Bombardment, Cumbersome, Flaming Attacks, Multiple Wounds (D3+1), Notes</string>
+								<key>Stats</key>
+								<string>R6-24"•S4(8)•AP-1(-3)</string>
 							</dict>
 						</array>
 						<array>
@@ -6424,7 +6607,7 @@
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
-					<string>Soulgrinder</string>
+					<string>Soul Grinder</string>
 					<key>Points</key>
 					<real>240</real>
 					<key>Size</key>
@@ -6519,6 +6702,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

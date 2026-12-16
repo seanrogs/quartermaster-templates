@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Slayer Host</string>
+	<key>Group</key>
+	<string>Dwarfen Mountain Holds</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -52,6 +54,10 @@
 					<string>Master Rune of Flight</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -162,6 +168,10 @@
 					<string>Rune of Speed*</string>
 					<key>Points</key>
 					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 					<key>Stats</key>
 					<string>I+1</string>
 				</dict>
@@ -354,6 +364,10 @@
 					<string>Master Rune of Grungni</string>
 					<key>Points</key>
 					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Battle Standard Bearer</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -399,7 +413,7 @@
 					<key>Category</key>
 					<string>Standard Runes</string>
 					<key>Name</key>
-					<string>Strollaz' Rune</string>
+					<string>Strollaz’ Rune</string>
 					<key>Points</key>
 					<real>25</real>
 				</dict>
@@ -435,6 +449,10 @@
 					<string>Master Rune of Balance</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmith</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -453,6 +471,10 @@
 					<string>Rune of Spellbreaking*</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmith</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -506,6 +528,10 @@
 					<string>Master Rune of Immolation</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>cannon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -522,6 +548,10 @@
 					<string>Rune of Skewering</string>
 					<key>Points</key>
 					<real>20</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>bolt thrower</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -555,7 +585,7 @@
 					<key>Name</key>
 					<string>Stalwart Rune</string>
 					<key>Points</key>
-					<real>15</real>
+					<real>5</real>
 				</dict>
 			</array>
 		</dict>
@@ -575,7 +605,7 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon Slayers / Dragon Slayers</string>
+						<string>Daemon Slayer / Dragon Slayer</string>
 					</array>
 				</dict>
 				<dict>
@@ -689,6 +719,10 @@
 								<string>the Axe of Dargo</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Monster Slayer</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -744,7 +778,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (Named character); Deathblow, Gromril Armour, Hatred (Orcs &amp; Goblins), Immune to Psychology, King of the Slayer Hold, Magic Resistance (-2), Rallying Cry, Resolute, Slayer, Unbreakable</string>
+					<string>Heavy infantry (named character); Deathblow, Gromril Armour, Hatred (Orcs &amp; Goblins), Immune to Psychology, King of the Slayer Hold, Magic Resistance (-2), Rallying Cry, Resolute, Slayer, Unbreakable</string>
 					<key>Stats</key>
 					<string>M3•WS9•BS4•S4•T6•W3•I5•A4•Ld10</string>
 					<key>Tallies</key>
@@ -904,7 +938,7 @@
 								<key>Name</key>
 								<string>Battle Standard Bearer</string>
 								<key>Points</key>
-								<real>0</real>
+								<real>25</real>
 							</dict>
 						</array>
 					</array>
@@ -1052,45 +1086,10 @@
 								<real>-1</real>
 								<key>Name</key>
 								<string>Troll Slayer</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>hand weapons</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>-1</real>
-											<key>Name</key>
-											<string>additional hand weapon</string>
-											<key>Points</key>
-											<real>1</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>great weapon</string>
-											<key>Points</key>
-											<real>2</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Regular infantry; Deathblow, Furious Charge, Hatred (Orcs &amp; Goblins), Immune to Psychology, Loner, Magic Resistance (-2), Motley Crew*, Open Order, Resolute, Slayer, Unbreakable</string>
+								<string>Deathblow, Furious Charge, Hatred (Orcs &amp; Goblins), Immune to Psychology, Loner, Magic Resistance (-2), Motley Crew*, Open Order, Resolute, Slayer, Unbreakable</string>
 								<key>Stats</key>
 								<string>M3•WS4•BS3•S3•T4•W1•I2•A1•Ld10</string>
 							</dict>
@@ -1099,45 +1098,10 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>Giant Slayer</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>hand weapons</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>-1</real>
-											<key>Name</key>
-											<string>additional hand weapon</string>
-											<key>Points</key>
-											<real>1</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>great weapon</string>
-											<key>Points</key>
-											<real>2</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>7</real>
 								<key>Special Rules</key>
-								<string>Regular infantry; Deathblow, “Fight Me!”, Furious Charge, Hatred (Orcs &amp; Goblins), Immune to Psychology, Loner, Magic Resistance (-2), Motley Crew*, Open Order, Resolute, Slayer, Unbreakable</string>
+								<string>Deathblow, “Fight Me!”, Furious Charge, Hatred (Orcs &amp; Goblins), Immune to Psychology, Loner, Magic Resistance (-2), Motley Crew*, Open Order, Resolute, Slayer, Unbreakable</string>
 								<key>Stats</key>
 								<string>M3•WS5•BS3•S4•T4•W1•I3•A2•Ld10</string>
 							</dict>
@@ -1178,18 +1142,49 @@
 							</dict>
 						</array>
 					</array>
-					<key>Magic</key>
+					<key>Equipment</key>
 					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
 						<array>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>additional hand weapon</string>
+								<key>Points</key>
 								<real>1</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>great weapon</string>
+								<key>Points</key>
+								<real>2</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
 								<key>Name</key>
 								<string>From the Wilds</string>
 								<key>Points</key>
-								<real>0</real>
+								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
 									<string>0-1, Unit Strength 10 or less</string>
@@ -1234,6 +1229,8 @@
 					<real>12</real>
 					<key>Size</key>
 					<integer>5</integer>
+					<key>Special Rules</key>
+					<string>Regular infantry</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -1429,6 +1426,8 @@
 							<true/>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1734,7 +1733,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Light chariot; Hatred (Orcs &amp; Goblins), Impact Hits (D3), Magic Resistance (-1), Open Order, Resolute</string>
+					<string>Light chariot; Armour Value 5+; Hatred (Orcs &amp; Goblins), Impact Hits (D3), Magic Resistance (-1), Open Order, Resolute</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T5•W3•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -1848,7 +1847,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (2), Magical Attacks, Requires Two Hands</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-2</string>
+								<string>R:Combat•S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -2189,6 +2188,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

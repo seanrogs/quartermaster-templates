@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Mortuary Cult</string>
+	<key>Group</key>
+	<string>Tomb Kings of Khemri</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -23,7 +25,7 @@
 					<key>Special Rules</key>
 					<string>Killing Blow, Magical Attacks, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -51,7 +53,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Multiple Wounds (2), Requires Two Hands, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP-1</string>
+					<string>R:Combat•S+3•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -67,7 +69,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Poisoned Attacks, Requires Two Hands</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -79,7 +81,7 @@
 					<key>Special Rules</key>
 					<string>Killing Blow, Magical Attacks, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -108,6 +110,10 @@
 					<array>
 						<string>Liche Priest</string>
 					</array>
+					<key>Special Rules</key>
+					<string>Magical Attacks, Requires Two Hands, Notes</string>
+					<key>Stats</key>
+					<string>R:Combat•S+2•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -125,14 +131,16 @@
 					<string>Armour of the Ages</string>
 					<key>Points</key>
 					<real>50</real>
-					<key>Special Rules</key>
-					<string>Infantry/cavalry/chariot</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry/cavalry/chariot</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
 					<string>Magic Armour</string>
 					<key>Name</key>
-					<string>Shield of Petra</string>
+					<string>Shield of Ptra</string>
 					<key>Points</key>
 					<real>25</real>
 				</dict>
@@ -219,6 +227,8 @@
 					<string>Icon of the Sacred Eye</string>
 					<key>Points</key>
 					<real>50</real>
+					<key>Stats</key>
+					<string>WS+1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -643,7 +653,7 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
 								<key>Tallies</key>
@@ -724,23 +734,13 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>breath of desiccation</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Breath Weapon, Magical Attacks, Multiple Wounds (2)</string>
+											<key>Stats</key>
+											<string>R:N/A•S3•AP-2</string>
 										</dict>
 									</array>
 									<array>
@@ -968,7 +968,7 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
 								<key>Tallies</key>
@@ -1202,7 +1202,7 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
 								<key>Tallies</key>
@@ -1277,7 +1277,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1358,6 +1358,10 @@
 								<string>swarming mass</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon, Notes</string>
+								<key>Stats</key>
+								<string>R:N/A•S2•AP-</string>
 							</dict>
 						</array>
 						<array>
@@ -1411,6 +1415,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1759,6 +1765,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2041,7 +2049,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1</string>
 								</array>
 							</dict>
 						</array>
@@ -2072,7 +2080,7 @@
 					<key>Special Rules</key>
 					<string>Regular infantry; Arrows of Asaph, Chariot Runners, Nehekharan Undead, Regeneration (6+), Skirmishers, Vanguard</string>
 					<key>Stats</key>
-					<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld4</string>
+					<string>M5•WS2•BS2•S3•T3•W1•I2•A1•Ld4</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -2126,6 +2134,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2362,13 +2372,9 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Counter Charge</string>
+								<string>Chariot Runners</string>
 								<key>Points</key>
 								<real>1</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>0-1 per 1,000 points</string>
-								</array>
 							</dict>
 						</array>
 					</array>
@@ -2514,7 +2520,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M5•WS4•BS3•S4•T4•W3•I2•A4•Ld8</string>
+								<string>M5•WS4•BS2•S4•T4•W3•I2•A4•Ld8</string>
 							</dict>
 						</array>
 					</array>
@@ -2542,12 +2548,20 @@
 								<string>ritual blades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Requires Two Hands, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>greatbows</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Multiple Wounds (2), Volley Fire</string>
+								<key>Stats</key>
+								<string>R30"•S6•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2655,7 +2669,7 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Ambushers, Armoured Hide (1), Impact Hits (1), Indomitable (1), Move Through Cover, Nehekharan Undead, Open Order, Poisoned Attacks, Regeneration (6+), Swiftstride</string>
+					<string>Monstrous cavalry; Ambushers, Armoured Hide (1), Impact Hits (1), Indomitable (1), Move through Cover, Nehekharan Undead, Open Order, Poisoned Attacks, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS0•S5•T4•W3•I3•A3•Ld7</string>
 					<key>Tallies</key>
@@ -2712,6 +2726,10 @@
 								<string>decapitating claws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow, Monster Slayer</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -2726,6 +2744,10 @@
 								<string>envenomed sting</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks, Strike First, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
 						<array>
@@ -2738,6 +2760,23 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>bone carapace</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>heavy armour</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2808,7 +2847,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M5•WS4•BS3•S4•T4•W3•I2•A4•Ld8</string>
+								<string>M5•WS4•BS2•S4•T4•W3•I2•A4•Ld8</string>
 							</dict>
 						</array>
 					</array>
@@ -2836,12 +2875,20 @@
 								<string>ritual blades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Requires Two Hands, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
 							</dict>
 							<dict>
 								<key>Name</key>
 								<string>greatbows</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Multiple Wounds (2), Volley Fire</string>
+								<key>Stats</key>
+								<string>R30"•S6•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2938,6 +2985,10 @@
 								<string>ritual blades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Requires Two Hands, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -2977,7 +3028,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Close Order, Indomitable (1), Khopesh, Magic Resistance (2), Nehekharan Undead, Regeneration (6+)</string>
+					<string>Monstrous infantry; Close Order, Indomitable (1), Khopesh, Magic Resistance (-2), Nehekharan Undead, Regeneration (6+)</string>
 					<key>Stats</key>
 					<string>M4•WS5•BS3•S5•T4•W3•I2•A3•Ld8</string>
 					<key>Tallies</key>
@@ -3044,8 +3095,6 @@
 							<true/>
 						</dict>
 					</array>
-					<key>Upper Limit</key>
-					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -3127,6 +3176,10 @@
 								<string>writhing tails</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Extra Attacks (+D3), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3151,6 +3204,10 @@
 								<string>petrifying gaze</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R18"•S2•AP:N/A</string>
 							</dict>
 						</array>
 						<array>
@@ -3197,13 +3254,13 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Sepulchral Stalkers</string>
 					<key>Points</key>
 					<real>49</real>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Monstrous cavalry; Close Order, Indomitable (1), Nehekharan Undead, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
@@ -3271,7 +3328,7 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Ambushers, Armoured Hide (1), Impact Hits (1), Indomitable (1), Move Through Cover, Nehekharan Undead, Open Order, Poisoned Attacks, Regeneration (6+), Swiftstride</string>
+					<string>Monstrous cavalry; Ambushers, Armoured Hide (1), Impact Hits (1), Indomitable (1), Move through Cover, Nehekharan Undead, Open Order, Poisoned Attacks, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS0•S5•T4•W3•I3•A3•Ld7</string>
 					<key>Tallies</key>
@@ -3464,9 +3521,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>great paired khopeshes</string>
+								<string>paired great khopeshes</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow, Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3522,9 +3583,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>cleaving bladed</string>
+								<string>cleaving blades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3539,6 +3604,10 @@
 								<string>decapitating strike</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow, Monster Slayer, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+5•AP-4</string>
 							</dict>
 						</array>
 						<array>
@@ -3565,6 +3634,10 @@
 								<string>envenomed sting</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks, Strike First, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -3586,7 +3659,7 @@
 					<array>
 						<dict>
 							<key>Count</key>
-							<real>5</real>
+							<real>6</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
 						</dict>
@@ -3617,9 +3690,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>great paired khopeshes</string>
+								<string>paired great khopeshes</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow, Requires Two Hands</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3673,9 +3750,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>cleaving bladed</string>
+								<string>cleaving blades</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3690,6 +3771,10 @@
 								<string>decapitating strike</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Killing Blow, Monster Slayer, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+5•AP-4</string>
 							</dict>
 						</array>
 						<array>
@@ -3716,6 +3801,10 @@
 								<string>envenomed sting</string>
 								<key>Points</key>
 								<real>5</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks, Strike First, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
 					</array>
@@ -3777,6 +3866,10 @@
 								<string>screaming skull catapult</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Bombardment, Cumbersome, Flaming Attacks, Magical Attacks, Move or Shoot, Multiple Wounds (D3+1), Screaming Skulls, Notes</string>
+								<key>Stats</key>
+								<string>R12-60"•S4(8)•AP-1(-3)</string>
 							</dict>
 						</array>
 						<array>
@@ -3922,27 +4015,22 @@
 					<key>Special Rules</key>
 					<string>War machine; Cleaving Blow, Covenant of Power, Dry as Dust, Immovable Object, Indomitable (2), Nehekharan Undead, Regeneration (5+), Skirmishers, Unbound Spirits, Vortex of Souls</string>
 					<key>Stats</key>
-					<string>M-•WS-•BS-•S-•T10•W3•I-•A-•Ld-</string>
+					<string>M-•WS-•BS-•S-•T6•W4•I-•A-•Ld-</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>4</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -3999,13 +4087,22 @@
 					<key>Name</key>
 					<string>Winged Warsphinx</string>
 					<key>Points</key>
-					<real>175</real>
+					<real>180</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
 					<string>Behemoth; Close Order, Counter Charge, Fly (9), Indomitable (2), Large Target, Nehekharan Undead, Regeneration (6+), Stomp Attacks (D3), Swiftstride, Terror</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS0•S5•T6•W5•I1•A4•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>5</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -4033,6 +4130,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261216</integer>
 </dict>
 </plist>

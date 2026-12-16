@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Wild Herd</string>
+	<key>Group</key>
+	<string>Beastmen Brayherds</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -47,7 +49,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Terror, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -71,7 +73,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+D6), Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-3</string>
+					<string>R:Combat•S+2•AP-3</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -83,7 +85,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+1), Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-2</string>
+					<string>R:Combat•S+1•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -106,6 +108,8 @@
 					<real>25</real>
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Multiple Wounds (2)</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -436,6 +440,10 @@
 					<string>Pelt of Midnight</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -900,7 +908,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1389,7 +1397,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2109,7 +2117,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2598,7 +2606,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3157,6 +3165,10 @@
 								<string>Mansmasher</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks, Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S+1•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -3783,20 +3795,18 @@
 									</array>
 									<array>
 										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>-1</real>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
 											<key>Name</key>
-											<string>additional hand weapon</string>
+											<string>additional hand weapons</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
 										<dict>
-											<key>Count</key>
-											<integer>0</integer>
 											<key>Name</key>
-											<string>shield</string>
+											<string>shields</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3840,20 +3850,18 @@
 									</array>
 									<array>
 										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>-1</real>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
 											<key>Name</key>
-											<string>thrusting spear</string>
+											<string>thrusting spears</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
 										<dict>
-											<key>Count</key>
-											<integer>0</integer>
 											<key>Name</key>
-											<string>throwing spear</string>
+											<string>throwing spears</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -3980,7 +3988,7 @@
 					<key>Size</key>
 					<integer>20</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Bestial Charge (Gors only), Blood Rage, Close Order, Furious Charge (Gors only), Horde, Impetuous, Mark of Chaos Undivided, Mixed Unit, Motley Crew, Move through Caver, Primal Fury, Warband</string>
+					<string>Regular infantry; Bestial Charge (Gors only), Blood Rage, Close Order, Furious Charge (Gors only), Horde, Impetuous, Mark of Chaos Undivided, Mixed Unit, Motley Crew, Move through Cover, Primal Fury, Warband</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4194,6 +4202,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4263,22 +4273,16 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
 								<key>Name</key>
 								<string>throwing axes</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 							<dict>
-								<key>Count</key>
-								<integer>0</integer>
 								<key>Name</key>
 								<string>javelins</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -4333,7 +4337,7 @@
 					<key>Plural Name</key>
 					<string>Centigors</string>
 					<key>Points</key>
-					<real>19</real>
+					<real>17</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>0-1 per Centigor Chieftain</string>
@@ -4381,7 +4385,7 @@
 								<key>Points</key>
 								<real>8</real>
 								<key>Stats</key>
-								<string>M8•WS4•BS3•S4•T4•W1•I2•A2•Ld7</string>
+								<string>M8•WS5•BS3•S4•T4•W1•I2•A2•Ld8</string>
 							</dict>
 						</array>
 						<array>
@@ -4533,7 +4537,7 @@
 					<key>Name</key>
 					<string>Sons of Ghorros</string>
 					<key>Points</key>
-					<real>21</real>
+					<real>19</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Ghorros Warhoof, 0-1 per Centigor Chieftain</string>
@@ -4614,6 +4618,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4653,6 +4659,10 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
@@ -4852,7 +4862,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>10</integer>
 					<key>Name</key>
 					<string>Ungor Herd</string>
 					<key>Plural Name</key>
@@ -4860,7 +4870,7 @@
 					<key>Points</key>
 					<real>5</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>10</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Chariot Runners, Horde, Mark of Chaos Undivided, Move through Cover, Open Order, Primal Fury, Skirmishers, Warband</string>
 					<key>Stats</key>
@@ -5260,17 +5270,17 @@
 					<key>Maximum Size</key>
 					<integer>9</integer>
 					<key>Minimum Size</key>
-					<integer>1</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Dragon Ogres</string>
 					<key>Plural Name</key>
 					<string>Dragon Ogres</string>
 					<key>Points</key>
-					<real>56</real>
+					<real>59</real>
 					<key>Singular Name</key>
 					<string>Dragon Ogre</string>
 					<key>Size</key>
-					<integer>1</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Monstrous cavalry; Armour Bane (1), Armoured Hide (2), Close Order, Fear, Ensorcelled Weapons, Immune to Psychology, Stomp Attacks (2), The Quickening Storm</string>
 					<key>Stats</key>
@@ -5358,6 +5368,10 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
@@ -5410,7 +5424,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Armoured Hide (1), Blessings of Chaos, Blod Rage, Furious Charge, Mark of Chaos Undivided, Move through Cover, Open Order, Primal Fury, Random Attacks, Stubborn, Warband</string>
+					<string>Regular infantry; Armoured Hide (1), Blessings of Chaos, Blood Rage, Furious Charge, Mark of Chaos Undivided, Move through Cover, Open Order, Primal Fury, Random Attacks, Stubborn, Warband</string>
 					<key>Stats</key>
 					<string>M5•WS4•BS2•S3•T4•W1•I3•AD3•Ld7</string>
 					<key>Tallies</key>
@@ -5700,6 +5714,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5769,22 +5785,16 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
 								<key>Name</key>
 								<string>throwing axes</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 							<dict>
-								<key>Count</key>
-								<integer>0</integer>
 								<key>Name</key>
 								<string>javelins</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -5875,7 +5885,7 @@
 								<key>Points</key>
 								<real>8</real>
 								<key>Stats</key>
-								<string>M8•WS4•BS3•S4•T4•W1•I2•A2•Ld7</string>
+								<string>M8•WS5•BS3•S4•T4•W1•I2•A2•Ld8</string>
 							</dict>
 						</array>
 						<array>
@@ -6027,7 +6037,7 @@
 					<key>Name</key>
 					<string>Sons of Ghorros</string>
 					<key>Points</key>
-					<real>21</real>
+					<real>19</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Ghorros Warhoof</string>
@@ -6353,7 +6363,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value 4+; Close Order, First Charge, Impact Hits (D6+1), Mark of Chaos Undivided, Primal Fury, Razor Tusks, Warband</string>
+					<string>Heavy chariot; Armour Value 4+; Armour Bane (1, Razorgor only), Close Order, Fear, First Charge, Foe Render (Razorgor only), Impact Hits (D6+2), Mark of Chaos Undivided, Primal Fury, Razor Tusks</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S5•T5•W4•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -6395,6 +6405,10 @@
 								<string>petrifying gaze</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Multiple Wounds (D3), Notes</string>
+								<key>Stats</key>
+								<string>R18"•S2•AP:N/A</string>
 							</dict>
 						</array>
 						<array>
@@ -6421,6 +6435,10 @@
 								<string>acidic vomit</string>
 								<key>Points</key>
 								<real>20</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon</string>
+								<key>Stats</key>
+								<string>R:N/A•S3•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -6589,7 +6607,7 @@
 					<array>
 						<dict>
 							<key>Count</key>
-							<real>4</real>
+							<real>5</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
 						</dict>
@@ -6728,20 +6746,6 @@
 				<dict>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -6932,7 +6936,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -7016,7 +7020,7 @@
 						</dict>
 					</array>
 					<key>Maximum Size</key>
-					<integer>1</integer>
+					<integer>4</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
@@ -7036,6 +7040,8 @@
 							<real>3</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 				</dict>
@@ -7063,6 +7069,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>
