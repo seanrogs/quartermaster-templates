@@ -4,12 +4,12 @@ The single reference for how the Warhammer: The Old World templates are written,
 
 **How it’s used:**
 - Every review finding is checked against this file before it is reported or fixed. If a finding contradicts an entry here, it is dropped, or raised as a question to change the entry. It is never silently “fixed”.
-- The lint script `tools/tow_lint.py` encodes the rules below. Its allowed exceptions, in `tools/tow_lint_allow.json`, each cite an entry here.
+- The lint script `tools/tow_lint.py` encodes the rules below. Its allowed exceptions, in `tools/tow_lint_allow.json`, each cite an entry here, or the book or decision that settles them.
 - The source map `tools/tow_sources.json` names each template’s books, and the source of every unit and item: its own book, or the template it’s borrowed from. A borrowed unit must match its source unless an allowed exception says why not.
-- Progress through the families is tracked in `Status.md`.
-- A new decision is added here when it’s made, with its date. The per-book review notes were folded into this file and `Status.md` on 2026-12-15; how each fix was found is in the git history. Allowlist reasons that cite a “review” refer to those notes.
+- What’s still open is in `Status.md`.
+- A new decision is added here when it’s made, with its date. How each fix was found is in the git history (the bug bash, merged in PR 10).
 
-Status: **agreed 2026-12-15.** The open questions were answered on that date; their answers are the entries marked (2026-12-15). The templates are brought into line family by family, so until a family is done some of its files still differ from these entries.
+Status: **agreed 2026-12-15.** The open questions were answered on that date; their answers are the entries marked (2026-12-15). The Legacy and Renegades templates were only checked for crossovers, so some of their files still differ from these entries.
 
 ---
 
@@ -38,6 +38,9 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
   - Prince Ulther’s Dragon Company is “Heavy infantry (named character)” on purpose, though it’s a unit (user, 2026-12-15).
 - **Bigger, Choppier Axe** keeps “Strikes Last”, as the Orc & Goblin Journal prints it (user, 2026-12-15).
 - **Rider Movement:** cavalry riders have M “-”, except the Marauder Tribe Huscarls, which keep the Journal’s M4 (user, 2026-12-15).
+- **Gigantic Spawn of Chaos** has no Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness or Beastmen Brayherds, since its entry doesn’t list the rule; Wolves of the Sea keeps it, for Favour of the Gods (user, 2026-12-15).
+- **Von Trickschotte’s Wondrous Arquebus** keeps Magical Attacks, which the Journal’s profile omits: attacks made with a magic weapon are magical (2026-12-15).
+- **Same-name units each book prints for itself** stay as printed rather than matching: the Ogre Kingdoms Giant (T6 in both Ogre books, T7 in Ravening Hordes) and the Daemons of Chaos Daemon Prince (a different unit from the Warriors of Chaos one) (2026-12-15).
 - **Named rules only:** Special Rules list only named rules, never summaries or paraphrases. A constraint that can’t be modelled becomes a structural limit or is left out. It never goes into Special Rules.
 - **Army-wide rules** (Mercenaries, the army’s own special rules) aren’t added to each unit (Empire and Bretonnia Arcane Journals).
 - **Items don’t list the rules they grant.** Rulebook and Battle March items such as Banner of Iron Resolve leave out the rule they give (rulebook and Battle March General’s Companion).
@@ -177,7 +180,6 @@ These follow the rulebook troop-type table:
 
 ## 10. Out of scope
 
-- The Doom of Lord Carrard: the user is doing a manual pass first.
 - The Always Strikes First and Dogs of War sets are third-party. They are only checked for text problems.
 
 ---
