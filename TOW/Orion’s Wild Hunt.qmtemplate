@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Orion’s Wild Hunt</string>
+	<key>Group</key>
+	<string>Wood Elf Realms</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -83,7 +85,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -105,7 +107,7 @@
 					<key>Points</key>
 					<real>25</real>
 					<key>Special Rules</key>
-					<string>Extra Attacks (1), Flaming Attacks, Magical Attacks</string>
+					<string>Extra Attacks (+1), Flaming Attacks, Magical Attacks</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S•AP-1</string>
 				</dict>
@@ -360,7 +362,7 @@
 					<key>Category</key>
 					<string>Arcane Item</string>
 					<key>Name</key>
-					<string>Ord of Midsummer</string>
+					<string>Orb of Midsummer</string>
 					<key>Points</key>
 					<real>35</real>
 				</dict>
@@ -694,7 +696,7 @@
 								<key>Name</key>
 								<string>arcane bodkins</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -702,7 +704,7 @@
 								<key>Name</key>
 								<string>hagbane tips</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -718,7 +720,7 @@
 								<key>Name</key>
 								<string>swiftshiver shards</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -868,25 +870,6 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>Warhawk</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
@@ -910,22 +893,6 @@
 								<string>Forest Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -982,7 +949,7 @@
 								<key>Special Rules</key>
 								<string>Behemoth; Close Order, Fly (10), Large Target, Stomp Attacks (D6), Swiftstride, Terror</string>
 								<key>Stats</key>
-								<string>M6•WS6•BS-•S7•T(+3)•W(+6)•I4•A4•Ld-</string>
+								<string>M6•WS6•BS-•S7•T(+3)•W(+6)•I4•A6•Ld-</string>
 								<key>Tallies</key>
 								<array>
 									<dict>
@@ -1009,22 +976,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
@@ -1038,7 +989,7 @@
 								<key>Points</key>
 								<real>60</real>
 								<key>Special Rules</key>
-								<string>Monstrous creature; Close Order, Fear, Fly (10), Stomp Attacks, Swiftstride</string>
+								<string>Monstrous creature; Close Order, Fear, Fly (10), Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M2•WS5•BS-•S4•T(+1)•W(+1)•I4•A3•Ld-</string>
 								<key>Tallies</key>
@@ -1060,7 +1011,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire and Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
+					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire &amp; Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
 					<key>Stats</key>
 					<string>M5•WS7•BS7•S4•T3•W3•I6•A4•Ld10</string>
 					<key>Tallies</key>
@@ -1116,6 +1067,10 @@
 								<string>Spear of Talsyn</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -1188,7 +1143,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (2), Killing Blow</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+1•AP-1</string>
+								<string>R:Combat•S+1•AP-1</string>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1632,7 +1587,7 @@
 								<key>Points</key>
 								<real>35</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Armour Bane (2), Armoured Hide (1), Beguiling Aura, Counter Charge, Magical Attacks, Stomp Attacks (1), Swiftstride</string>
+								<string>Monstrous cavalry; Armour Bane (2, Unicorn only), Armoured Hide (1), Beguiling Aura, Counter Charge, Magical Attacks, Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M10•WS4•BS-•S4•T-•W(+1)•I5•A2•Ld-</string>
 								<key>Tallies</key>
@@ -1650,25 +1605,6 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>Warhawk</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
@@ -1701,22 +1637,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
@@ -1730,7 +1650,7 @@
 								<key>Points</key>
 								<real>60</real>
 								<key>Special Rules</key>
-								<string>Monstrous cavalry; Close Order, Fear, Fly (10), Stomp Attacks, Swiftstride</string>
+								<string>Monstrous creature; Close Order, Fear, Fly (10), Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M2•WS5•BS-•S4•T(+1)•W(+1)•I4•A3•Ld-</string>
 								<key>Tallies</key>
@@ -1920,7 +1840,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Elven Reflexes, Evasive, Feigned Flight, Fire and Flee, Hawk-eyed Archer, Ignores Cover, Move through Cover, Scouts</string>
+					<string>Regular infantry (character); Elven Reflexes, Evasive, Feigned Flight, Fire &amp; Flee, Hawk-eyed Archer, Ignores Cover, Move through Cover, Scouts</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS7•S4•T3•W2•I5•A2•Ld8</string>
 					<key>Tallies</key>
@@ -1954,7 +1874,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Battle Standard</string>
+								<string>Battle Standard Bearer</string>
 								<key>Points</key>
 								<real>25</real>
 							</dict>
@@ -2161,7 +2081,7 @@
 								<key>Name</key>
 								<string>arcane bodkins</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2169,7 +2089,7 @@
 								<key>Name</key>
 								<string>hagbane tips</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2185,7 +2105,7 @@
 								<key>Name</key>
 								<string>swiftshiver shards</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>6</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2335,25 +2255,6 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>Warhawk</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>30</real>
 								<key>Special Rules</key>
@@ -2386,22 +2287,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
@@ -2415,7 +2300,7 @@
 								<key>Points</key>
 								<real>60</real>
 								<key>Special Rules</key>
-								<string>Monstrous creature; Close Order, Fear, Fly (10), Stomp Attacks, Swiftstride</string>
+								<string>Monstrous creature; Close Order, Fear, Fly (10), Stomp Attacks (1), Swiftstride</string>
 								<key>Stats</key>
 								<string>M2•WS5•BS-•S4•T(+1)•W(+1)•I4•A3•Ld-</string>
 								<key>Tallies</key>
@@ -2437,7 +2322,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire and Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
+					<string>Regular infantry (character); The Arrow of Kurnous, Evasive, Fire &amp; Flee, Ignores Cover, Move through Cover, Rallying Cry, Strike First</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS6•S4•T3•W2•I5•A3•Ld9</string>
 					<key>Tallies</key>
@@ -2481,7 +2366,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>War beasts, Fear, Frenzy, Immune to Psychology, Magical Attacks, Move through Cover, Open Order*, Spectral Hounds, Unbreakable</string>
+								<string>War beasts; Fear, Frenzy, Immune to Psychology, Magical Attacks, Move through Cover, Open Order*, Spectral Hounds, Unbreakable</string>
 								<key>Stats</key>
 								<string>M9•WS4•BS0•S4•T4•W1•I4•A1•Ld6</string>
 							</dict>
@@ -2512,9 +2397,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Hawks Talon</string>
+								<string>Hawk’s Talon</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Multiple Shots (D3+1)</string>
+								<key>Stats</key>
+								<string>R30"•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -2541,8 +2430,45 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Spear of Kurnous</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>ranged</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R18"•S+1•AP-2</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>combat</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Magical Attacks, Multiple Wounds (D3)</string>
+											<key>Stats</key>
+											<string>R:Combat•S+1•AP-2</string>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Notes</string>
 							</dict>
 						</array>
 					</array>
@@ -2570,7 +2496,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (named character); Frenzy, Immune to Psychology, Move through Cover, Magic Resistance (2), Open Order*, Stomp Attacks (D3+2), Strikes First, Terror, Unbreakable</string>
+					<string>Monstrous infantry (named character); Frenzy, Immune to Psychology, Move through Cover, Magic Resistance (-2), Open Order*, Stomp Attacks (D3+2), Strikes First, Terror, Unbreakable</string>
 					<key>Stats</key>
 					<string>M9•WS8•BS6•S5•T6•W5•I8•A5•Ld10</string>
 					<key>Tallies</key>
@@ -2687,7 +2613,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+1•AP-2</string>
+								<string>R:Combat•S+1•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -2707,7 +2633,7 @@
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -2729,7 +2655,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Mount</key>
 					<array>
 						<array>
@@ -2752,7 +2678,7 @@
 					<key>Points</key>
 					<real>26</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Special Rules</key>
 					<string>Light cavalry; Counter Charge, Elven Reflexes, Fast Cavalry, Fear, Frenzy, Furious Charge (Wild Riders &amp; Wild Hunter only), Move through Cover, Open Order, Swiftstride, Talismanic Tattoos</string>
 					<key>Stats</key>
@@ -2778,6 +2704,17 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>25</real>
+										<key>Name</key>
+										<string>Magic Items</string>
+									</dict>
+								</array>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -2798,9 +2735,11 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>25</real>
+										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2965,6 +2904,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -2975,6 +2916,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -3025,7 +2968,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Mount</key>
 					<array>
 						<array>
@@ -3094,7 +3037,7 @@
 					<key>Points</key>
 					<real>17</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>4</integer>
 					<key>Special Rules</key>
 					<string>Light cavalry; Elven Reflexes, Fast Cavalry, Fire &amp; Flee, Open Order, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
@@ -3145,9 +3088,9 @@
 								<key>Name</key>
 								<string>Handmaiden of the Thorn</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>8</real>
 								<key>Stats</key>
-								<string>M-•WS4•BS6•S3•T3•W1•I4•A1•Ld9</string>
+								<string>M-•WS4•BS6•S3•T3•W1•I4•A2•Ld9</string>
 							</dict>
 						</array>
 						<array>
@@ -3307,7 +3250,7 @@
 										<key>Items</key>
 										<array/>
 										<key>Limit</key>
-										<real>50</real>
+										<real>25</real>
 										<key>Name</key>
 										<string>Magic Items</string>
 									</dict>
@@ -3421,7 +3364,7 @@
 					<key>Size</key>
 					<integer>5</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (Character), Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
+					<string>Regular infantry; Dances of Loec, Evasive, Furious Charge, Immune to Psychology, Loner, Motley Crew, Move through Cover, Open Order, Skirmishers, Strike First, Talismanic Tattoos</string>
 					<key>Stats</key>
 					<string>M5•WS6•BS4•S4•T3•W1•I6•A2•Ld8</string>
 					<key>Tallies</key>
@@ -3461,7 +3404,7 @@
 								<key>Points</key>
 								<real>8</real>
 								<key>Stats</key>
-								<string>M-•WS4•BS4•S3•T4•W2•I4•A2•Ld8</string>
+								<string>M-•WS4•BS5•S3•T4•W2•I4•A2•Ld8</string>
 							</dict>
 						</array>
 					</array>
@@ -3582,25 +3525,6 @@
 								<true/>
 								<key>Name</key>
 								<string>Warhawks</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-											<key>Stats</key>
-											<string>R:Combat•S:S•AP-2</string>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Stats</key>
@@ -3615,7 +3539,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Evasive, Fear, Feigned Flight, Fire &amp; Flee, Fly (10), Skirmishers, Swiftstride</string>
+					<string>Monstrous cavalry; Elven Reflexes, Evasive, Fear, Feigned Flight, Fire &amp; Flee, Fly (10), Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS4•BS4•S3•T4•W2•I4•A1•Ld8</string>
 					<key>Tallies</key>
@@ -3721,7 +3645,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+1•AP-2</string>
+								<string>R:Combat•S+1•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -3741,7 +3665,7 @@
 								<key>Name</key>
 								<string>shields</string>
 								<key>Points</key>
-								<real>2</real>
+								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -3818,7 +3742,7 @@
 										<key>Points</key>
 										<real>8</real>
 										<key>Special Rules</key>
-										<string>War beast, Motley Crew, Run with the Pack, Skirmishers, Warband</string>
+										<string>War beasts; Motley Crew, Run with the Pack, Skirmishers, Warband</string>
 										<key>Stats</key>
 										<string>M9•WS4•BS-•S3•T3•W1•I3•A1•Ld5</string>
 										<key>Tallies</key>
@@ -3882,7 +3806,7 @@
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
-							<string>Regular infantry; Elven Reflexes, Motley Crew, Move Through Cover, Run with the Pack, Skirmishers</string>
+							<string>Regular infantry; Elven Reflexes, Motley Crew, Move through Cover, Run with the Pack, Skirmishers</string>
 							<key>Stats</key>
 							<string>M5•WS4•BS4•S3•T3•W1•I4•A1•Ld8</string>
 							<key>Tallies</key>
@@ -3913,7 +3837,7 @@
 										<key>Points</key>
 										<real>6</real>
 										<key>Special Rules</key>
-										<string>War beast, Armour Bane (1), Motley Crew, Run with the Pack, Skirmishers</string>
+										<string>War beasts; Armour Bane (1), Motley Crew, Run with the Pack, Skirmishers</string>
 										<key>Stats</key>
 										<string>M7•WS4•BS-•S3•T3•W1•I4•A1•Ld5</string>
 										<key>Tallies</key>
@@ -3977,7 +3901,7 @@
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
-							<string>Regular infantry; Elven Reflexes, Motley Crew, Move Through Cover, Run with the Pack, Skirmishers</string>
+							<string>Regular infantry; Elven Reflexes, Motley Crew, Move through Cover, Run with the Pack, Skirmishers</string>
 							<key>Stats</key>
 							<string>M5•WS4•BS4•S3•T3•W1•I4•A1•Ld8</string>
 							<key>Tallies</key>
@@ -4008,7 +3932,7 @@
 										<key>Points</key>
 										<real>11</real>
 										<key>Special Rules</key>
-										<string>War beast, Furious Charge, Motley Crew, Razor Tusks, Run with the Pack, Skirmishers</string>
+										<string>War beasts; Furious Charge, Motley Crew, Razor Tusks, Run with the Pack, Skirmishers</string>
 										<key>Stats</key>
 										<string>M6•WS3•BS-•S4•T4•W1•I3•A1•Ld5</string>
 										<key>Tallies</key>
@@ -4072,7 +3996,7 @@
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
-							<string>Regular infantry; Elven Reflexes, Motley Crew, Move Through Cover, Run with the Pack, Skirmishers</string>
+							<string>Regular infantry; Elven Reflexes, Motley Crew, Move through Cover, Run with the Pack, Skirmishers</string>
 							<key>Stats</key>
 							<string>M5•WS4•BS4•S3•T3•W1•I4•A1•Ld8</string>
 							<key>Tallies</key>
@@ -4105,7 +4029,7 @@
 										<key>Points</key>
 										<real>20</real>
 										<key>Special Rules</key>
-										<string>War beast, Armoured Hide (1), Cleaving Blow, Fear, Motley Crew, Run with the Pack, Skirmishers</string>
+										<string>War beasts; Armoured Hide (1), Cleaving Blow, Fear, Motley Crew, Run with the Pack, Skirmishers</string>
 										<key>Stats</key>
 										<string>M5•WS4•BS-•S4•T4•W2•I3•A2•Ld6</string>
 										<key>Tallies</key>
@@ -4169,7 +4093,7 @@
 							<key>Size</key>
 							<integer>1</integer>
 							<key>Special Rules</key>
-							<string>Regular infantry; Elven Reflexes, Motley Crew, Move Through Cover, Run with the Pack, Skirmishers</string>
+							<string>Regular infantry; Elven Reflexes, Motley Crew, Move through Cover, Run with the Pack, Skirmishers</string>
 							<key>Stats</key>
 							<string>M5•WS4•BS4•S3•T3•W1•I4•A1•Ld8</string>
 							<key>Tallies</key>
@@ -4365,7 +4289,7 @@
 					<key>Name</key>
 					<string>Waywatchers</string>
 					<key>Points</key>
-					<real>14</real>
+					<real>16</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>0-1 per Waystalker</string>
@@ -4391,22 +4315,6 @@
 				<dict>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Stats</key>
-								<string>R:Combat•S:S•AP-2</string>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -4449,6 +4357,8 @@
 							<real>3</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 					<key>Upper Limit</key>
@@ -4475,7 +4385,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Lord's Bowman</string>
+								<string>Lord’s Bowman</string>
 								<key>Points</key>
 								<real>6</real>
 								<key>Stats</key>
@@ -4584,6 +4494,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -4594,6 +4506,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -4758,7 +4672,7 @@
 								<key>Special Rules</key>
 								<string>Requires Two Hands</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-2</string>
+								<string>R:Combat•S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4800,6 +4714,8 @@
 											<string>Cavaroc</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Vanguard</string>
 											<key>Stats</key>
 											<string>M+1</string>
 										</dict>
@@ -4810,6 +4726,8 @@
 											<string>Argwylon</string>
 											<key>Points</key>
 											<real>10</real>
+											<key>Special Rules</key>
+											<string>Magic Resistance (-1)</string>
 										</dict>
 									</array>
 									<array>
@@ -4907,6 +4825,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

@@ -27,7 +27,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+D3), Magical Attacks, Strike First, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+D3•AP-2</string>
+					<string>R:Combat•S+D3•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -43,7 +43,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1•WS(+1)•I(+1)</string>
+					<string>R:Combat•S+1•AP-1•WS(+1)•I(+1)</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -59,7 +59,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -91,7 +91,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S•AP-1</string>
+					<string>R:Combat•S:S•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -105,7 +105,7 @@
 						<string>Warriors of Chaos, infantry</string>
 					</array>
 					<key>Special Rules</key>
-					<string>Extra Attacks (1), Magical Attacks, Notes</string>
+					<string>Extra Attacks (+1), Magical Attacks, Notes</string>
 					<key>Stats</key>
 					<string>R:Combat•S:S•AP-1</string>
 				</dict>
@@ -155,7 +155,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Terror, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -187,7 +187,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+D6), Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-3</string>
+					<string>R:Combat•S+2•AP-3</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -203,7 +203,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+1), Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-2</string>
+					<string>R:Combat•S+1•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -234,6 +234,8 @@
 					</array>
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Multiple Wounds (2)</string>
+					<key>Stats</key>
+					<string>R:Combat•S:S•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -265,7 +267,7 @@
 					<real>40</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Warriors of Chaos</string>
+						<string>Warriors of Chaos, infantry/cavalry</string>
 					</array>
 				</dict>
 				<dict>
@@ -650,7 +652,7 @@
 					<real>30</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Warriors of Chaos</string>
+						<string>Warriors of Chaos, infantry/cavalry</string>
 					</array>
 				</dict>
 				<dict>
@@ -1067,6 +1069,10 @@
 					<string>Pelt of Midnight</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -1719,7 +1725,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1759,7 +1765,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1857,7 +1863,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1897,7 +1903,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1957,20 +1963,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>scaly skin (heavy armour)</string>
 											<key>Points</key>
 											<real>0</real>
@@ -2016,20 +2008,6 @@
 								<string>Chaos Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -2229,8 +2207,10 @@
 								<string>Level 2 Wizard</string>
 								<key>Points</key>
 								<real>50</real>
-								<key>Special Rules</key>
-								<string>no Mark of Khorne</string>
+								<key>Prerequisite</key>
+								<array>
+									<string>no Mark of Khorne</string>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2652,7 +2632,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2930,29 +2910,6 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Magic Items</key>
-								<array>
-									<dict>
-										<key>Items</key>
-										<array/>
-										<key>Limit</key>
-										<real>-1</real>
-										<key>Name</key>
-										<string>Magic Standard</string>
-									</dict>
-								</array>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Battle Standard Bearer</string>
-								<key>Points</key>
-								<real>25</real>
 							</dict>
 						</array>
 					</array>
@@ -3367,7 +3324,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3407,7 +3364,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3505,7 +3462,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3545,7 +3502,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3605,20 +3562,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>scaly skin (heavy armour)</string>
 											<key>Points</key>
 											<real>0</real>
@@ -3651,7 +3594,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>7</real>
+										<real>6</real>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -3664,20 +3607,6 @@
 								<string>Chaos Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -3737,7 +3666,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>9</real>
+										<real>8</real>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -3889,9 +3818,9 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Extra Attacks (D3), Magical Attacks, Requires Two Hands, Notes</string>
+								<string>Extra Attacks (+D3), Magical Attacks, Requires Two Hands, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-1</string>
+								<string>R:Combat•S+2•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4528,7 +4457,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -4568,7 +4497,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -4626,20 +4555,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>scaly skin (heavy armour)</string>
 											<key>Points</key>
 											<real>0</real>
@@ -4672,7 +4587,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>7</real>
+										<real>6</real>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -4685,20 +4600,6 @@
 								<string>Chaos Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -4758,7 +4659,7 @@
 								<array>
 									<dict>
 										<key>Count</key>
-										<real>9</real>
+										<real>8</real>
 										<key>Name</key>
 										<string>Unit Strength</string>
 									</dict>
@@ -5095,7 +4996,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6022,7 +5923,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6062,7 +5963,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6160,7 +6061,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6200,7 +6101,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6792,7 +6693,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6832,7 +6733,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -6925,6 +6826,10 @@
 								<string>sacrificial dagger</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Strike First</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -7361,7 +7266,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -7854,7 +7759,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -8258,20 +8163,6 @@
 				<dict>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -9038,7 +8929,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -9078,7 +8969,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -9127,20 +9018,6 @@
 								<string>Chaos Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -10425,6 +10302,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -10464,6 +10343,10 @@
 						</array>
 						<array>
 							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
@@ -10651,7 +10534,7 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>5</integer>
+					<integer>10</integer>
 					<key>Name</key>
 					<string>Ungor Herd</string>
 					<key>Plural Name</key>
@@ -10659,7 +10542,7 @@
 					<key>Points</key>
 					<real>5</real>
 					<key>Size</key>
-					<integer>5</integer>
+					<integer>10</integer>
 					<key>Special Rules</key>
 					<string>Regular infantry; Chariot Runners, Horde, Mark of Chaos Undivided, Move through Cover, Open Order, Primal Fury, Skirmishers, Warband</string>
 					<key>Stats</key>
@@ -10768,7 +10651,7 @@
 					<key>Special Rules</key>
 					<string>Regular infantry; Ambushers, Dark Pawns, Mark of Chaos Undivided, Open Order, Skirmishers, Unseen Threat, Warband</string>
 					<key>Stats</key>
-					<string>M4•WS4•BS3•S3•T3•W1•I3•A1•Ld6</string>
+					<string>M4•WS3•BS3•S3•T3•W1•I3•A1•Ld6</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -12372,6 +12255,15 @@
 							</dict>
 						</array>
 					</array>
+					<key>Link Requirement</key>
+					<dict>
+						<key>Names</key>
+						<array>
+							<string>Chaos Lord</string>
+							<string>Exalted Champion</string>
+							<string>Daemon Prince</string>
+						</array>
+					</dict>
 					<key>Magic</key>
 					<array>
 						<array>
@@ -12576,6 +12468,10 @@
 					<string>Chosen Chaos Knights</string>
 					<key>Points</key>
 					<real>36</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>General is a Chaos Lord, Exalted Champion or Daemon Prince</string>
+					</array>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
@@ -13201,7 +13097,7 @@
 								<key>Points</key>
 								<real>10</real>
 								<key>Special Rules</key>
-								<string>Extra Attacks (D3), Notes (RH p75)</string>
+								<string>Extra Attacks (+D3), Notes</string>
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-1</string>
 							</dict>
@@ -13322,7 +13218,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -13450,7 +13346,7 @@
 					<key>Special Rules</key>
 					<string>Behemoth; Blood Greed, Close Order, Frenzy, Large Target, Primal Fury, Regeneration (6+), Stomp Attacks (D3), Stubborn, Swallow Whole, Terror, Timmm-berrr!</string>
 					<key>Stats</key>
-					<string>M7•WS4•BS0•S6•T6•W6•I4•A5•Ld9</string>
+					<string>M7•WS4•BS0•S6•T7•W6•I4•A5•Ld9</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -13464,26 +13360,6 @@
 			</array>
 			<key>Upper Limit</key>
 			<real>0.33</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Mercenaries</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.2</real>
-		</dict>
-		<dict>
-			<key>Class</key>
-			<string>Allies</string>
-			<key>Lower Limit</key>
-			<real>0</real>
-			<key>Units</key>
-			<array/>
-			<key>Upper Limit</key>
-			<real>0.25</real>
 		</dict>
 	</array>
 	<key>Role Comparisons</key>
@@ -13505,6 +13381,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

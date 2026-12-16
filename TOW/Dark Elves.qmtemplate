@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Dark Elves</string>
+	<key>Group</key>
+	<string>Legacy</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -180,6 +182,10 @@
 					<string>Hydra’s Tooth</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Special Rules</key>
+					<string>Magical Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
+					<key>Stats</key>
+					<string>R9"•S:S•AP-3</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -480,7 +486,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -603,20 +609,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>serrated maw</string>
 											<key>Points</key>
 											<real>0</real>
@@ -691,20 +683,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>scaly skin</string>
 											<key>Points</key>
 											<real>0</real>
@@ -720,6 +698,10 @@
 											<string>venomous tail</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Poisoned Attacks, Strike First</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-</string>
 										</dict>
 									</array>
 									<array>
@@ -742,7 +724,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>150</real>
+								<real>130</real>
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror, Wilful Beast</string>
 								<key>Stats</key>
@@ -1011,7 +993,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -1071,20 +1053,6 @@
 								<string>Black Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -1417,7 +1385,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -1778,7 +1746,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>25</real>
+								<real>18</real>
 								<key>Special Rules</key>
 								<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Fear, First Charge, Stupidity, Swiftstride</string>
 								<key>Stats</key>
@@ -1866,6 +1834,20 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>hand weapon</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>whip</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2098,20 +2080,6 @@
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
 											<string>scaly skin</string>
 											<key>Points</key>
 											<real>0</real>
@@ -2127,11 +2095,33 @@
 											<string>venomous tail</string>
 											<key>Points</key>
 											<real>15</real>
+											<key>Special Rules</key>
+											<string>Poisoned Attacks, Strike First</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Renegades</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Prerequisite</key>
+											<array>
+												<string>Renegades</string>
+											</array>
+											<key>Stats</key>
+											<string>T+1</string>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>150</real>
+								<real>130</real>
 								<key>Special Rules</key>
 								<string>Monstrous creature; Close Order, Fly (9), Large Target, Stomp Attacks (D3), Swiftstride, Terror, Wilful Beast</string>
 								<key>Stats</key>
@@ -2488,6 +2478,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2642,6 +2634,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3073,8 +3067,6 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
-								<key>Special Rules</key>
-								<string>Fast Cavalry; Murderous Prowess</string>
 								<key>Stats</key>
 								<string>M9•WS3•BS-•S3•T-•W-•I4•A1•Ld-</string>
 							</dict>
@@ -3612,6 +3604,10 @@
 								<string>Ambushers</string>
 								<key>Points</key>
 								<real>1</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 unit in your army</string>
+								</array>
 							</dict>
 						</array>
 						<array>
@@ -3620,6 +3616,10 @@
 								<string>Chariot Runners</string>
 								<key>Points</key>
 								<real>1</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 unit in your army</string>
+								</array>
 							</dict>
 						</array>
 						<array>
@@ -3628,6 +3628,10 @@
 								<string>Veteran</string>
 								<key>Points</key>
 								<real>1</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 unit in your army</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -3921,7 +3925,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M-•WS4•BS4•S4•T4•W1•I5•A2•Ld9</string>
+								<string>M-•WS5•BS4•S4•T4•W1•I5•A2•Ld9</string>
 							</dict>
 						</array>
 						<array>
@@ -4077,7 +4081,7 @@
 					<key>Special Rules</key>
 					<string>Heavy cavalry; Armour Bane (1, Cold One only), Armoured Hide (1), Close Order, Elven Reflexes, Fear, First Charge, Hatred (High Elves), Stupidity, Swiftstride</string>
 					<key>Stats</key>
-					<string>M-•WS4•BS4•S4•T4•W1•I5•A1•Ld9</string>
+					<string>M-•WS5•BS4•S4•T4•W1•I5•A1•Ld9</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4407,23 +4411,13 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>serrated maws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Legacy</string>
+								</array>
 								<key>Special Rules</key>
 								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
 								<key>Stats</key>
@@ -4563,6 +4557,10 @@
 								<string>cavernous maw</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Killing Blow, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4577,6 +4575,10 @@
 								<string>writhing tentacles</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Poisoned Attacks</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-2</string>
 							</dict>
 						</array>
 					</array>
@@ -4919,23 +4921,33 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>wicked claws</string>
+								<string>serrated maws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Legacy</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-</string>
 							</dict>
-						</array>
-						<array>
 							<dict>
 								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
+								<integer>0</integer>
 								<key>Name</key>
 								<string>serrated maws</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Renegades</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Multiple Wounds (2), Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -4950,6 +4962,10 @@
 								<string>fiery breath</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Breath Weapon, Flaming Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:N/A•S*•AP-1</string>
 							</dict>
 						</array>
 					</array>
@@ -5249,8 +5265,6 @@
 								</array>
 								<key>Points</key>
 								<real>0</real>
-								<key>Special Rules</key>
-								<string>Fast Cavalry; Murderous Prowess</string>
 								<key>Stats</key>
 								<string>M9•WS3•BS-•S3•T-•W-•I4•A1•Ld-</string>
 							</dict>
@@ -5412,7 +5426,25 @@
 	</array>
 	<key>System</key>
 	<string>TOW</string>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Army</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Legacy</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Renegades</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

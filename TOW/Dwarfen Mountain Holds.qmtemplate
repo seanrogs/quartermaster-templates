@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Dwarfen Mountain Holds</string>
+	<key>Group</key>
+	<string>Dwarfen Mountain Holds</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -52,6 +54,10 @@
 					<string>Master Rune of Flight</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -162,6 +168,10 @@
 					<string>Rune of Speed*</string>
 					<key>Points</key>
 					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>hand weapon</string>
+					</array>
 					<key>Stats</key>
 					<string>I+1</string>
 				</dict>
@@ -354,6 +364,10 @@
 					<string>Master Rune of Grungni</string>
 					<key>Points</key>
 					<real>80</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Battle Standard Bearer</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -399,7 +413,7 @@
 					<key>Category</key>
 					<string>Standard Runes</string>
 					<key>Name</key>
-					<string>Strollaz' Rune</string>
+					<string>Strollaz’ Rune</string>
 					<key>Points</key>
 					<real>25</real>
 				</dict>
@@ -435,6 +449,10 @@
 					<string>Master Rune of Balance</string>
 					<key>Points</key>
 					<real>35</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmith</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -453,6 +471,10 @@
 					<string>Rune of Spellbreaking*</string>
 					<key>Points</key>
 					<real>25</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Anvil of Doom / Runesmith</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -506,6 +528,10 @@
 					<string>Master Rune of Immolation</string>
 					<key>Points</key>
 					<real>30</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>cannon</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -522,6 +548,10 @@
 					<string>Rune of Skewering</string>
 					<key>Points</key>
 					<real>20</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>bolt thrower</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -555,7 +585,7 @@
 					<key>Name</key>
 					<string>Stalwart Rune</string>
 					<key>Points</key>
-					<real>15</real>
+					<real>5</real>
 				</dict>
 			</array>
 		</dict>
@@ -575,7 +605,7 @@
 					<real>50</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Daemon Slayers / Dragon Slayers</string>
+						<string>Daemon Slayer / Dragon Slayer</string>
 					</array>
 				</dict>
 				<dict>
@@ -836,7 +866,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
+					<string>Heavy infantry (character); Ancestral Grudge, Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS7•BS4•S4•T5•W3•I4•A4•Ld10</string>
 					<key>Tallies</key>
@@ -878,6 +908,10 @@
 								<string>the Axe of Dargo</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Magical Attacks, Monster Slayer</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -933,7 +967,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (Named character); Deathblow, Gromril Armour, Hatred (Orcs &amp; Goblins), Immune to Psychology, King of the Slayer Hold, Magic Resistance (-2), Rallying Cry, Resolute, Slayer, Unbreakable</string>
+					<string>Heavy infantry (named character); Deathblow, Gromril Armour, Hatred (Orcs &amp; Goblins), Immune to Psychology, King of the Slayer Hold, Magic Resistance (-2), Rallying Cry, Resolute, Slayer, Unbreakable</string>
 					<key>Stats</key>
 					<string>M3•WS9•BS4•S4•T6•W3•I5•A4•Ld10</string>
 					<key>Tallies</key>
@@ -1360,7 +1394,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (character); Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
+					<string>Heavy infantry (character); Ancestral Grudge, Dwarf Crafted, Gromril Armour, Gromril Weapons, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS6•BS4•S4•T5•W2•I3•A3•Ld9</string>
 					<key>Tallies</key>
@@ -1402,6 +1436,10 @@
 								<string>Grudge-settler</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Magical Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1471,7 +1509,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (Named character); Gromril Armour, Grudgelore, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
+					<string>Heavy infantry (named character); Gromril Armour, Grudgelore, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Rallying Cry, Resolute, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS6•BS4•S4•T5•W3•I3•A3•Ld10</string>
 					<key>Tallies</key>
@@ -1862,9 +1900,13 @@
 								<key>Points</key>
 								<real>4</real>
 							</dict>
+						</array>
+						<array>
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
 								<key>Name</key>
 								<string>handgun</string>
 								<key>Points</key>
@@ -1932,6 +1974,10 @@
 								<string>furnace hammer</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Flaming Attacks, Notes</string>
+								<key>Stats</key>
+								<string>R:Combat•S:*•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -1946,6 +1992,10 @@
 								<string>rivet gun</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (1), Notes</string>
+								<key>Stats</key>
+								<string>R10"•S3•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -1987,7 +2037,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy infantry (Named character); Dwarf Crafted, Gromril Armour, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Prepared Positions, Range Finding Optics, Resolute, “Stand Back Chief”, Stubborn</string>
+					<string>Heavy infantry (named character); Dwarf Crafted, Gromril Armour, Hatred (Orcs &amp; Goblins), Magic Resistance (-1), Prepared Positions, Range Finding Optics, Resolute, “Stand Back Chief”, Stubborn</string>
 					<key>Stats</key>
 					<string>M3•WS5•BS5•S4•T4•W2•I2•A3•Ld10</string>
 					<key>Tallies</key>
@@ -2054,6 +2104,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3103,7 +3155,7 @@
 											<key>Points</key>
 											<real>10</real>
 											<key>Special Rules</key>
-											<string>Armour Bane (2), Dwarf Crafted, Flaming Attacks, Multiple Shots (2), Quick Shot / Extra Attacks (1), Flaming Attacks, Requires Two Hands</string>
+											<string>Armour Bane (2), Dwarf Crafted, Flaming Attacks, Multiple Shots (2), Quick Shot / Extra Attacks (+1), Flaming Attacks, Requires Two Hands</string>
 											<key>Stats</key>
 											<string>R12"•S5•AP-1 / R:Combat•S:S•AP-</string>
 										</dict>
@@ -3156,6 +3208,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3309,7 +3363,7 @@
 											<key>Special Rules</key>
 											<string>Furious Charge, Requires Two Hands, Strike Last, Notes</string>
 											<key>Stats</key>
-											<string>R:Combat•S:S+3•AP-3</string>
+											<string>R:Combat•S+3•AP-3</string>
 										</dict>
 									</array>
 								</array>
@@ -3332,6 +3386,8 @@
 										<real>25</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -3720,7 +3776,7 @@
 						</dict>
 					</array>
 					<key>Maximum Size</key>
-					<integer>1</integer>
+					<integer>6</integer>
 					<key>Minimum Size</key>
 					<integer>1</integer>
 					<key>Name</key>
@@ -3730,7 +3786,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Dispersed Formation, Dive Bomb, Fire &amp; Flee, Fly (9), Hatred (Orcs &amp; Goblins), Impact Hits (D3), Magic Resistance (1), Skirmishers, Swiftstride, Vanguard</string>
+					<string>Monstrous cavalry; Dispersed Formation, Dive Bomb, Fire &amp; Flee, Fly (9), Impact Hits (D3), Skirmishers, Swiftstride, Vanguard</string>
 					<key>Stats</key>
 					<string>M1•WS4•BS3•S4•T5•W3•I2•A2•Ld9</string>
 					<key>Tallies</key>
@@ -3740,6 +3796,8 @@
 							<real>3</real>
 							<key>Name</key>
 							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
 				</dict>
@@ -3842,7 +3900,7 @@
 								<key>Special Rules</key>
 								<string>Armour Bane (2), Magical Attacks, Requires Two Hands</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-2</string>
+								<string>R:Combat•S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -4443,22 +4501,6 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Detachment for Ironbreakers</string>
-								<key>Points</key>
-								<real>0</real>
-								<key>Prerequisite</key>
-								<array>
-									<string>Ironbreakers, no command group</string>
-								</array>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
 								<string>Ironwarden</string>
 								<key>Options</key>
 								<array>
@@ -4473,7 +4515,7 @@
 											<key>Points</key>
 											<real>5</real>
 											<key>Special Rules</key>
-											<string>Armour Bane (2), Dwarf Crafted, Flaming Attacks, Multiple Shots (2), Quick Shot / Extra Attacks (1), Flaming Attacks, Requires Two Hands</string>
+											<string>Armour Bane (2), Dwarf Crafted, Flaming Attacks, Multiple Shots (2), Quick Shot / Extra Attacks (+1), Flaming Attacks, Requires Two Hands</string>
 											<key>Stats</key>
 											<string>R12"•S5•AP-1 / R:Combat•S:S•AP-</string>
 										</dict>
@@ -4526,6 +4568,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4851,7 +4895,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous creature; Bombing Run, Close Order, Fly (8), Hatred (Orcs &amp; Goblins), Impact Hits (D3+1), Magic Resistance (1), Swiftstride</string>
+					<string>Monstrous creature; Bombing Run, Close Order, Fly (8), Impact Hits (D3+1), Swiftstride</string>
 					<key>Stats</key>
 					<string>M1•WS4•BS3•S4•T5•W4•I2•A2•Ld9</string>
 					<key>Tallies</key>
@@ -5074,7 +5118,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -5137,7 +5183,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Light chariot; Hatred (Orcs &amp; Goblins), Impact Hits (D3), Magic Resistance (-1), Open Order, Resolute</string>
+					<string>Light chariot; Armour Value 5+; Hatred (Orcs &amp; Goblins), Impact Hits (D3), Magic Resistance (-1), Open Order, Resolute</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T5•W3•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -5381,6 +5427,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Standard Runes</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5553,7 +5601,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M6•WS3•BS2•S4•T4•W3•I2•A4•Ld7</string>
+								<string>M6•WS3•BS4•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
 						</array>
 					</array>
@@ -5654,13 +5702,13 @@
 					<key>Name</key>
 					<string>Imperial Ogres</string>
 					<key>Points</key>
-					<real>31</real>
+					<real>29</real>
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
 					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Impact Hits (1), Mercenaries, Motley Crew, Ogre Charge</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS2•S4•T4•W3•I2•A3•Ld7</string>
+					<string>M6•WS3•BS3•S4•T4•W3•I2•A3•Ld7</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -5705,7 +5753,7 @@
 											<key>Special Rules</key>
 											<string>Armour Bane (1), Magical Attacks, Notes</string>
 											<key>Stats</key>
-											<string>R:Combat•S:S+2•AP-2</string>
+											<string>R:Combat•S+2•AP-2</string>
 										</dict>
 									</array>
 								</array>
@@ -5905,6 +5953,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

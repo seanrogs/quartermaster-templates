@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Nomadic Waaagh!</string>
+	<key>Group</key>
+	<string>Orc &amp; Goblin Tribes</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -23,7 +25,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+D6), Magical Attacks, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -39,7 +41,7 @@
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -51,18 +53,18 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-3</string>
+					<string>R:Combat•S+1•AP-3</string>
 				</dict>
 				<dict>
 					<key>Category</key>
 					<string>Magic Weapon</string>
 					<key>Name</key>
-					<string>Wallopa’s One Hit Wunda</string>
+					<string>Wollopa’s One Hit Wunda</string>
 					<key>Points</key>
 					<real>15</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Goblin and Night Goblin Bosses</string>
+						<string>Goblin Boss / Night Goblin Boss</string>
 					</array>
 					<key>Special Rules</key>
 					<string>Magical Attacks, Strike First, Notes</string>
@@ -79,7 +81,7 @@
 					<key>Special Rules</key>
 					<string>Killing Blow, Magical Attacks, Requires Two Hands, Strikes Last</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -91,7 +93,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Requires Two Hands</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-2•(WS+1•I+1)</string>
+					<string>R:Combat•S+1•AP-2•WS(+1)•I(+1)</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -103,7 +105,7 @@
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-</string>
+					<string>R:Combat•S+1•AP-</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -116,12 +118,12 @@
 					<real>25</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Goblin Bosses / Night Goblin Bosses</string>
+						<string>Goblin Boss / Night Goblin Boss</string>
 					</array>
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+1•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 			</array>
 		</dict>
@@ -159,6 +161,8 @@
 					<array>
 						<string>Black Orc Boss / Orc Boss, infantry/cavalry/chariot</string>
 					</array>
+					<key>Stats</key>
+					<string>T+1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -295,17 +299,15 @@
 					<key>Category</key>
 					<string>Enchanted Item</string>
 					<key>Name</key>
-					<string>Big Boss ‘At</string>
+					<string>Big Boss ’At</string>
 					<key>Points</key>
 					<real>50</real>
 				</dict>
 				<dict>
 					<key>Category</key>
 					<string>Enchanted Item</string>
-					<key>Multiple</key>
-					<true/>
 					<key>Name</key>
-					<string>‘Eadbuttin’ ‘At*</string>
+					<string>’Eadbuttin’ ’At*</string>
 					<key>Points</key>
 					<real>15</real>
 				</dict>
@@ -578,7 +580,7 @@
 								<key>Points</key>
 								<real>16</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ‘em Fast and Hit ‘em Hard</string>
+								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ’em Fast and Hit ’em ’Ard!</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 								<key>Tallies</key>
@@ -712,7 +714,7 @@
 								<key>Points</key>
 								<real>85</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
+								<string>Heavy chariot; Armour Value 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -732,20 +734,6 @@
 								<string>Wyvern</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -819,7 +807,9 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
 											<key>Maximum</key>
 											<real>2</real>
 											<key>Name</key>
@@ -868,7 +858,7 @@
 								<key>Points</key>
 								<real>130</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Save 3+; Choppas, Close Order, First Charge, Furious Charge (Black Orc Crew only), Ignore Panic, Impact Hits (D6+1), Tusker Charge</string>
+								<string>Heavy chariot; Armour Value 3+; Choppas, Close Order, First Charge, Furious Charge (Black Orc Crew only), Ignore Panic, Impact Hits (D6+1), Tusker Charge</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -1073,7 +1063,7 @@
 								<key>Points</key>
 								<real>16</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ‘em Fast and Hit ‘em Hard</string>
+								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ’em Fast and Hit ’em ’Ard!</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 								<key>Tallies</key>
@@ -1096,7 +1086,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1174,7 +1164,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1207,7 +1197,7 @@
 								<key>Points</key>
 								<real>85</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
+								<string>Heavy chariot; Armour Value 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -1230,7 +1220,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1258,7 +1248,9 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
 											<key>Maximum</key>
 											<real>2</real>
 											<key>Name</key>
@@ -1290,7 +1282,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1307,7 +1299,7 @@
 								<key>Points</key>
 								<real>130</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Save 3+; Choppas, Close Order, First Charge, Furious Charge (Black Orc Crew only), Ignore Panic, Impact Hits (D6+1), Tusker Charge</string>
+								<string>Heavy chariot; Armour Value 3+; Choppas, Close Order, First Charge, Furious Charge (Black Orc Crew only), Ignore Panic, Impact Hits (D6+1), Tusker Charge</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -1514,7 +1506,7 @@
 								<key>Points</key>
 								<real>16</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ‘em Fast and Hit ‘em Hard</string>
+								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ’em Fast and Hit ’em ’Ard!</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 								<key>Tallies</key>
@@ -1537,7 +1529,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1615,7 +1607,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1648,7 +1640,7 @@
 								<key>Points</key>
 								<real>85</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
+								<string>Heavy chariot; Armour Value 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -1668,20 +1660,6 @@
 								<string>Wyvern</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -1910,7 +1888,7 @@
 								<key>Points</key>
 								<real>16</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ‘em Fast and Hit ‘em Hard</string>
+								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ’em Fast and Hit ’em ’Ard!</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 								<key>Tallies</key>
@@ -1930,20 +1908,6 @@
 								<string>Wyvern</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -2195,7 +2159,7 @@
 								<key>Points</key>
 								<real>16</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge</string>
+								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ’em Fast and Hit ’em ’Ard!</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 								<key>Tallies</key>
@@ -2218,7 +2182,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2296,7 +2260,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2329,7 +2293,7 @@
 								<key>Points</key>
 								<real>85</real>
 								<key>Special Rules</key>
-								<string>Heavy chariot; Armour Save 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
+								<string>Heavy chariot; Armour Value 4+; Choppas, Close Order, First Charge, Ignore Goblin Panic, Impact Hits (D6+1), Impetuous, Tusker Charge, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T5•W(+4)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -2351,7 +2315,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Furious Charge*, Ignore Goblin Panic, Impetuous, Rallying Cry, Waaagh!, Warband, Hit ‘em Fast and Hit ‘em Hard</string>
+					<string>Regular infantry (character); Furious Charge*, Ignore Goblin Panic, Impetuous, Rallying Cry, Waaagh!, Warband</string>
 					<key>Stats</key>
 					<string>M4•WS5•BS2•S4•T5•W2•I4•A3•Ld7</string>
 					<key>Tallies</key>
@@ -2535,7 +2499,7 @@
 								<key>Points</key>
 								<real>16</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ‘em Fast and Hit ‘em Hard</string>
+								<string>Heavy cavalry; Armoured Hide (1), Counter Charge, Swiftstride, Tusker Charge, Hit ’em Fast and Hit ’em ’Ard!</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
 								<key>Tallies</key>
@@ -2774,7 +2738,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2826,19 +2790,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2865,7 +2817,7 @@
 								<key>Points</key>
 								<real>53</real>
 								<key>Special Rules</key>
-								<string>Light chariot; Armour Save 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
+								<string>Light chariot; Armour Value 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -2927,8 +2879,45 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Da Skull Smasha</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>hammer</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Magical Attacks</string>
+											<key>Stats</key>
+											<string>R:Combat•S+2•AP-1</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>pick</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Special Rules</key>
+											<string>Armour Bane (2), Magical Attacks, Multiple Wounds (2)</string>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-2</string>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Notes</string>
 							</dict>
 						</array>
 						<array>
@@ -3050,6 +3039,8 @@
 							<string>Unit Strength</string>
 						</dict>
 					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -3281,7 +3272,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3333,19 +3324,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3372,7 +3351,7 @@
 								<key>Points</key>
 								<real>53</real>
 								<key>Special Rules</key>
-								<string>Light chariot; Armour Save 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
+								<string>Light chariot; Armour Value 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -3574,7 +3553,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3626,19 +3605,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3665,7 +3632,7 @@
 								<key>Points</key>
 								<real>53</real>
 								<key>Special Rules</key>
-								<string>Light chariot; Armour Save 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
+								<string>Light chariot; Armour Value 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
 								<key>Tallies</key>
@@ -3736,7 +3703,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>8</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -3977,6 +3944,15 @@
 								<string>Light cavalry; Chariot Runners, Fast Cavalry, Fire &amp; Flee, Swiftstride</string>
 								<key>Stats</key>
 								<string>M9•WS3•BS-•S3•T-•W-•I3•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3988,7 +3964,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>3</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -4040,19 +4016,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>standard bearer</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
+											<integer>1</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -4079,9 +4043,18 @@
 								<key>Points</key>
 								<real>53</real>
 								<key>Special Rules</key>
-								<string>Light chariot; Armour Save 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
+								<string>Light chariot; Armour Value 5+; Fear of Elves, Impact Hits (D3+1), Impetuous, Open Order, Swiftstride, Warband</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S5•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -4095,6 +4068,15 @@
 					<string>Regular infantry (character); Fear of Elves, Lore of Mork, Warband</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S3•T3•W2•I3•A1•Ld6</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -4137,6 +4119,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4212,7 +4196,9 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>0</integer>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -4359,7 +4345,7 @@
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
-								<string>2 Goblin Crew</string>
+								<string>3 Goblin Crew</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -4403,6 +4389,18 @@
 								<real>0</real>
 								<key>Stats</key>
 								<string>M-•WS2•BS3•S3•T-•W-•I3•A1•Ld6</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>standard bearer</string>
+								<key>Points</key>
+								<real>5</real>
 							</dict>
 						</array>
 					</array>
@@ -4504,6 +4502,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -4610,7 +4610,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Big ‘Uns</string>
+								<string>Big ’Uns</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -4717,7 +4717,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>Heavy cavalry; Armoured Hide (1), Choppas, Close Order, Counter Charge, Furious Charge (Orc Boar Boys &amp; Boss only), Ignore Goblin Panic, Impetuous, Swiftstride, Tusker Charge, Warband, Hit ‘em Fast and Hit ‘em Hard</string>
+					<string>Heavy cavalry; Armoured Hide (1), Choppas, Close Order, Counter Charge, Furious Charge (Orc Boar Boys &amp; Boss only), Ignore Goblin Panic, Impetuous, Swiftstride, Tusker Charge, Warband, Hit ’em Fast and Hit ’em ’Ard!</string>
 					<key>Stats</key>
 					<string>M-•WS3•BS3•S3•T4•W1•I3•A1•Ld6</string>
 					<key>Tallies</key>
@@ -4764,9 +4764,11 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
 											<key>Maximum</key>
-											<real>-1</real>
+											<real>2</real>
 											<key>Name</key>
 											<string>additional hand weapon</string>
 											<key>Points</key>
@@ -4925,6 +4927,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -5023,7 +5027,7 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Big ‘Uns</string>
+								<string>Big ’Uns</string>
 								<key>Options</key>
 								<array>
 									<array>
@@ -5126,7 +5130,7 @@
 					<key>Size</key>
 					<integer>4</integer>
 					<key>Special Rules</key>
-					<string>Heavy cavalry; Armoured Hide (1), Choppas, Close Order, Counter Charge, Furious Charge (Orc Boar Boys &amp; Boss only), Ignore Goblin Panic, Impetuous, Swiftstride, Tusker Charge, Warband, Hit ‘em Fast and Hit ‘em Hard</string>
+					<string>Heavy cavalry; Armoured Hide (1), Choppas, Close Order, Counter Charge, Furious Charge (Orc Boar Boys &amp; Boss only), Ignore Goblin Panic, Impetuous, Swiftstride, Tusker Charge, Warband, Hit ’em Fast and Hit ’em ’Ard!</string>
 					<key>Stats</key>
 					<string>M-•WS3•BS3•S3•T4•W1•I3•A1•Ld6</string>
 					<key>Tallies</key>
@@ -5430,9 +5434,11 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
 											<key>Maximum</key>
-											<real>-1</real>
+											<real>2</real>
 											<key>Name</key>
 											<string>additional hand weapon</string>
 											<key>Points</key>
@@ -5568,7 +5574,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target,; *Pick Up And..., Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
+					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
@@ -5628,17 +5634,6 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>standard bearer</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Name</key>
-											<string>Look-out Gnoblar</string>
-											<key>Points</key>
-											<real>5</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>6</real>
 							</dict>
@@ -5838,6 +5833,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261215</integer>
 </dict>
 </plist>

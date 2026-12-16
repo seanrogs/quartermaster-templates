@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Lizardmen Renegades</string>
+	<key>Group</key>
+	<string>Renegades</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -44,10 +46,8 @@
 					<string>Staff of the Lost Sun</string>
 					<key>Points</key>
 					<real>40</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>Magical Attacks, Multiple Shots (3) / Magical Attacks, Requires Two Hands</string>
-					</array>
+					<key>Special Rules</key>
+					<string>Magical Attacks, Multiple Shots (3) / Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
 					<string>R12"•S4•AP-3 / R:Combat•S:S+1•AP-</string>
 				</dict>
@@ -178,6 +178,10 @@
 					<string>Cloak of Feathers</string>
 					<key>Points</key>
 					<real>40</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Skink Hero infantry</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -203,8 +207,10 @@
 				<dict>
 					<key>Category</key>
 					<string>Arcane Item</string>
+					<key>Multiple</key>
+					<true/>
 					<key>Name</key>
-					<string>Cube of Darkness</string>
+					<string>Cube of Darkness*</string>
 					<key>Points</key>
 					<real>50</real>
 				</dict>
@@ -308,14 +314,6 @@
 											<string>Higher State of Consciousness</string>
 											<key>Points</key>
 											<real>60</real>
-										</dict>
-										<dict>
-											<key>Count</key>
-											<integer>0</integer>
-											<key>Name</key>
-											<string>Becalming Cogitation</string>
-											<key>Points</key>
-											<real>50</real>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1105,6 +1103,8 @@
 											<string>great horns</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-3</string>
 										</dict>
 									</array>
 									<array>
@@ -1119,6 +1119,10 @@
 											<string>giant bow</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Multiple Wounds (2), Poisoned Attacks, Through and Through, Move &amp; Shoot</string>
+											<key>Stats</key>
+											<string>R36"•S5•AP-2</string>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1127,6 +1131,10 @@
 											<string>giant blowpipes</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Cumbersome, Multiple Shots (2D6), Poisoned Attacks, Move &amp; Shoot</string>
+											<key>Stats</key>
+											<string>R18"•S3•AP-</string>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1191,7 +1199,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Arcane Vassal, Armoured Hide (1), Aquatic**, Cold Blooded, Lore of Lustria</string>
+					<string>Regular infantry (character); Arcane Vassal, Armoured Hide (1), Aquatic*, Cold Blooded, Lore of Lustria</string>
 					<key>Stats</key>
 					<string>M6•WS2•BS3•S3•T2•W2•I4•A1•Ld6</string>
 					<key>Tallies</key>
@@ -1270,7 +1278,7 @@
 								<key>Points</key>
 								<real>4</real>
 								<key>Special Rules</key>
-								<string>Multiple Shots (2), Poisoned Attacks</string>
+								<string>Multiple Shots (2), Poisoned Attacks, Move &amp; Shoot</string>
 								<key>Stats</key>
 								<string>R12"•S3•AP-</string>
 							</dict>
@@ -1406,23 +1414,6 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>Ripperdactyl</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>35</real>
 								<key>Special Rules</key>
@@ -1458,6 +1449,8 @@
 											<string>great horns</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Stats</key>
+											<string>R:Combat•S:S•AP-3</string>
 										</dict>
 									</array>
 									<array>
@@ -1472,6 +1465,10 @@
 											<string>giant bow</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Multiple Wounds (2), Poisoned Attacks, Through and Through, Move &amp; Shoot</string>
+											<key>Stats</key>
+											<string>R36"•S5•AP-2</string>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -1480,6 +1477,10 @@
 											<string>giant blowpipes</string>
 											<key>Points</key>
 											<real>0</real>
+											<key>Special Rules</key>
+											<string>Cumbersome, Multiple Shots (2D6), Poisoned Attacks, Move &amp; Shoot</string>
+											<key>Stats</key>
+											<string>R18"•S3•AP-</string>
 										</dict>
 									</array>
 									<array>
@@ -1536,7 +1537,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Armoured Hide (1), Aquatic**, Cold Blooded, Poisoned Attacks</string>
+					<string>Regular infantry (character); Armoured Hide (1), Aquatic*, Cold Blooded, Poisoned Attacks*</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS5•S4•T3•W2•I6•A3•Ld6</string>
 					<key>Tallies</key>
@@ -1636,33 +1637,6 @@
 								<true/>
 								<key>Name</key>
 								<string>hand weapons</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>scaly skin</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>heavy armour</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -1899,6 +1873,10 @@
 								<string>blowpipes</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Special Rules</key>
+								<string>Multiple Shots (2), Poisoned Attacks, Move &amp; Shoot</string>
+								<key>Stats</key>
+								<string>R12"•S3•AP-</string>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -1967,7 +1945,7 @@
 								<key>Name</key>
 								<string>Patrol Leader</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>5</real>
 								<key>Stats</key>
 								<string>M6•WS2•BS4•S3•T2•W1•I4•A1•Ld5</string>
 							</dict>
@@ -2023,7 +2001,7 @@
 								<key>Points</key>
 								<real>1</real>
 								<key>Special Rules</key>
-								<string>Multiple Shots (2), Poisoned Attacks</string>
+								<string>Multiple Shots (2), Poisoned Attacks, Move &amp; Shoot</string>
 								<key>Stats</key>
 								<string>R12"•S3•AP-</string>
 							</dict>
@@ -2110,6 +2088,21 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -2234,21 +2227,6 @@
 								<true/>
 								<key>Name</key>
 								<string>light armour</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>heavy armour</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2383,7 +2361,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Multiple Shots (2), Poisoned Attacks</string>
+								<string>Multiple Shots (2), Poisoned Attacks, Move &amp; Shoot</string>
 								<key>Stats</key>
 								<string>R12"•S3•AP-</string>
 							</dict>
@@ -2553,21 +2531,6 @@
 								<true/>
 								<key>Name</key>
 								<string>light armour</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>heavy armour</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -2987,7 +2950,7 @@
 								<key>Points</key>
 								<real>2</real>
 								<key>Special Rules</key>
-								<string>Armourbane (1), Flaming Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
+								<string>Armour Bane (1), Flaming Attacks, Move &amp; Shoot, Quick Shot, Notes</string>
 								<key>Stats</key>
 								<string>R9"•S4•AP-</string>
 							</dict>
@@ -3028,6 +2991,21 @@
 								<true/>
 								<key>Name</key>
 								<string>Terradons</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>claws and teeth</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Stats</key>
@@ -3042,7 +3020,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Armoured Hide (1), Cold Blooded, Drop Rocks, Fear, Fire &amp; Flee, Fly (10), Poisoned Attacks (javelins only), Skink Riders, Skirmishers, Swiftstride</string>
+					<string>Monstrous cavalry; Armoured Hide (2), Cold Blooded, Drop Rocks, Fear, Fire &amp; Flee, Fly (10), Poisoned Attacks (javelins only), Skink Riders, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS2•BS3•S3•T3•W2•I4•A1•Ld5</string>
 					<key>Tallies</key>
@@ -3079,21 +3057,6 @@
 								<real>1</real>
 								<key>Name</key>
 								<string>Ripperdactyl Champion</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>6</real>
 								<key>Stats</key>
@@ -3155,23 +3118,6 @@
 								<true/>
 								<key>Name</key>
 								<string>Ripperdactyls</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>claws and teeth</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
 								<key>Points</key>
 								<real>0</real>
 								<key>Stats</key>
@@ -3507,23 +3453,11 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
 								<string>fiery breath</string>
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Column of Fire, Cumbersome, Flaming Attacks, Move &amp; Shoot</string>
+								<string>Column of Fire, Cumbersome, Flaming Attacks, Move &amp; Shoot, Notes</string>
 								<key>Stats</key>
 								<string>R0"•S4•AP-2</string>
 							</dict>
@@ -3571,7 +3505,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>War beasts; Aquatic, Beast Handlers, Fear, Reserve Move, Skirmishers</string>
+					<string>War beasts; Aquatic, Beast Handlers, Cold Blooded, Fear, Reserve Move, Skirmishers</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS3•S5•T4•W3•I4•A2•Ld5</string>
 					<key>Tallies</key>
@@ -3647,6 +3581,8 @@
 								<string>great horns</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Stats</key>
+								<string>R:Combat•S:S•AP-3</string>
 							</dict>
 						</array>
 						<array>
@@ -3931,23 +3867,11 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
 								<string>razor barbs</string>
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Move &amp; Shoot, Needs More Nails, Quick Shot</string>
+								<string>Move &amp; Shoot, Needs More Nails, Quick Shot, Notes</string>
 								<key>Stats</key>
 								<string>R12"•S3•AP-1</string>
 							</dict>
@@ -3995,7 +3919,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>War beasts; Aquatic, Beast Handlers, Fear, Skirmishers</string>
+					<string>War beasts; Aquatic, Beast Handlers, Cold Blooded, Fear, Skirmishers</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS3•S5•T4•W3•I4•A2•Ld5</string>
 					<key>Tallies</key>
@@ -4054,6 +3978,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

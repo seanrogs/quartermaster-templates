@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Lizardmen</string>
+	<key>Group</key>
+	<string>Legacy</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -44,10 +46,8 @@
 					<string>Staff of the Lost Sun</string>
 					<key>Points</key>
 					<real>40</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>Magical Attacks, Multiple Shots (3) / Magical Attacks, Requires Two Hands</string>
-					</array>
+					<key>Special Rules</key>
+					<string>Magical Attacks, Multiple Shots (3) / Magical Attacks, Requires Two Hands, Notes</string>
 					<key>Stats</key>
 					<string>R12"•S4•AP-3 / R:Combat•S:S+1•AP-</string>
 				</dict>
@@ -178,6 +178,10 @@
 					<string>Cloak of Feathers</string>
 					<key>Points</key>
 					<real>40</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Skink Hero infantry</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -203,8 +207,10 @@
 				<dict>
 					<key>Category</key>
 					<string>Arcane Item</string>
+					<key>Multiple</key>
+					<true/>
 					<key>Name</key>
-					<string>Cube of Darkness</string>
+					<string>Cube of Darkness*</string>
 					<key>Points</key>
 					<real>50</real>
 				</dict>
@@ -254,6 +260,245 @@
 			</array>
 			<key>Units</key>
 			<array>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>-1</real>
+										<key>Name</key>
+										<string>Magic Standard</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Battle Standard Bearer</string>
+								<key>Points</key>
+								<real>25</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Discipline of the Old Ones</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>Higher State of Mind</string>
+											<key>Points</key>
+											<real>60</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Becalming Cogitation</string>
+											<key>Points</key>
+											<real>50</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Wandering Deliberations</string>
+											<key>Points</key>
+											<real>40</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Transcendent Healing</string>
+											<key>Points</key>
+											<real>35</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Sorcerous Void</string>
+											<key>Points</key>
+											<real>30</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Harrowing Scrutiny</string>
+											<key>Points</key>
+											<real>20</real>
+										</dict>
+										<dict>
+											<key>Count</key>
+											<integer>0</integer>
+											<key>Name</key>
+											<string>Soul of Stone</string>
+											<key>Points</key>
+											<real>10</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapon</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>Level 4 Wizard</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Battle Magic</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Elementalism</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>High Magic</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Illusion</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Necromancy</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Sorcerous Ruse</string>
+								<key>Points</key>
+								<real>25</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>100</real>
+							<key>Name</key>
+							<string>Magic Items</string>
+						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Seasoned Commander</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Slann Mage-Priest</string>
+					<key>Points</key>
+					<real>285</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Legacy</string>
+					</array>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Monstrous creature (character); Arcane Shield, Cold Blooded, Close Order, Fly (8), Large Target, Lore of Lustria</string>
+					<key>Stats</key>
+					<string>M2•WS2•BS3•S3•T4•W5•I2•A1•Ld9</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>5</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
 				<dict>
 					<key>Command</key>
 					<array>
@@ -480,7 +725,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Arcane Shield, Cold Blooded, Fly (8), Lore of Lustria, Wisdom of the Old Ones, Palanquin</string>
+					<string>Monstrous infantry (character); Arcane Shield, Cold Blooded, Fly (8), Lore of Lustria, Wisdom of the Old Ones, Palanquin</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS3•S3•T4•W5•I2•A1•Ld9</string>
 					<key>Tallies</key>
@@ -1220,7 +1465,7 @@
 								<key>Points</key>
 								<real>170</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Blood Frenzy, Close Order, Cold Blooded, Large Target, Stomp Attacks (2),; Swiftstride, Terror</string>
+								<string>Behemoth; Blood Frenzy, Close Order, Cold Blooded, Large Target, Stomp Attacks (2), Swiftstride, Terror</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS0•S7•T(+1)•W(+4)•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -1716,8 +1961,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Lower Limit</key>
-					<integer>1</integer>
 					<key>Magic</key>
 					<array>
 						<array>
@@ -1726,171 +1969,10 @@
 								<string>Shieldwall</string>
 								<key>Points</key>
 								<real>1</real>
-							</dict>
-						</array>
-					</array>
-					<key>Magic Items</key>
-					<array>
-						<dict>
-							<key>Items</key>
-							<array/>
-							<key>Limit</key>
-							<real>-1</real>
-							<key>Name</key>
-							<string>Veteran Abilities</string>
-							<key>Prerequisite</key>
-							<string>Path to Glory</string>
-						</dict>
-					</array>
-					<key>Maximum Size</key>
-					<integer>-1</integer>
-					<key>Minimum Size</key>
-					<integer>10</integer>
-					<key>Name</key>
-					<string>Saurus Warriors</string>
-					<key>Points</key>
-					<real>14</real>
-					<key>Size</key>
-					<integer>10</integer>
-					<key>Special Rules</key>
-					<string>Heavy infantry; Close Order, Cold Blooded, Obsidian Blades</string>
-					<key>Stats</key>
-					<string>M4•WS3•BS0•S4•T4•W1•I1•A2•Ld8</string>
-					<key>Tallies</key>
-					<array>
-						<dict>
-							<key>Count</key>
-							<real>1</real>
-							<key>Name</key>
-							<string>Unit Strength</string>
-							<key>Use Size</key>
-							<true/>
-						</dict>
-					</array>
-				</dict>
-				<dict>
-					<key>Command</key>
-					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Magic Items</key>
+								<key>Prerequisite</key>
 								<array>
-									<dict>
-										<key>Items</key>
-										<array/>
-										<key>Limit</key>
-										<real>25</real>
-										<key>Name</key>
-										<string>Magic Items</string>
-									</dict>
+									<string>0-1 per 1,000 points</string>
 								</array>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>Spawn Leader</string>
-								<key>Points</key>
-								<real>7</real>
-								<key>Stats</key>
-								<string>M4•WS3•BS0•S4•T4•W1•I1•A3•Ld8</string>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>standard bearer</string>
-								<key>Points</key>
-								<real>7</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>musician</string>
-								<key>Points</key>
-								<real>7</real>
-							</dict>
-						</array>
-					</array>
-					<key>Equipment</key>
-					<array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>hand weapons</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>scaly skin</string>
-								<key>Options</key>
-								<array>
-									<array>
-										<dict>
-											<key>Default</key>
-											<true/>
-											<key>Equipped</key>
-											<true/>
-											<key>Name</key>
-											<string>heavy armour</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
-								</array>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
-								<string>shields</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>thrusting spears</string>
-								<key>Points</key>
-								<real>1</real>
-							</dict>
-						</array>
-					</array>
-					<key>Magic</key>
-					<array>
-						<array>
-							<dict>
-								<key>Name</key>
-								<string>Shieldwall</string>
-								<key>Points</key>
-								<real>1</real>
 							</dict>
 						</array>
 					</array>
@@ -1917,7 +1999,7 @@
 					<real>14</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Renegades</string>
+						<string>1+ for Legacy</string>
 					</array>
 					<key>Size</key>
 					<integer>10</integer>
@@ -2092,6 +2174,21 @@
 					</array>
 				</dict>
 				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -2248,13 +2345,6 @@
 							</dict>
 						</array>
 					</array>
-					<key>Link Requirement</key>
-					<dict>
-						<key>Names</key>
-						<array>
-							<string>Slann Mage-Priest</string>
-						</array>
-					</dict>
 					<key>Magic</key>
 					<array>
 						<array>
@@ -2295,7 +2385,7 @@
 					<real>16</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Renegades: Slann Mage-Priest General</string>
+						<string>(Renegades: Slann Mage-Priest General)</string>
 					</array>
 					<key>Size</key>
 					<integer>10</integer>
@@ -3611,21 +3701,13 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
 								<string>fiery breath</string>
 								<key>Points</key>
 								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Legacy</string>
+								</array>
 								<key>Special Rules</key>
 								<string>Breath Weapon, Flaming Attacks</string>
 								<key>Stats</key>
@@ -3693,7 +3775,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>War beasts; Aquatic; Cold-blooded; Fear; Hunting Pack; Scaly Skin (5+); Skirmishers; Spout Flames</string>
+					<string>War beasts; Aquatic, Beast Handlers, Cold Blooded, Fear, Skirmishers</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS3•S5•T4•W3•I4•A2•Ld4</string>
 					<key>Tallies</key>
@@ -3777,18 +3859,6 @@
 								<key>Equipped</key>
 								<true/>
 								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
-						<array>
-							<dict>
-								<key>Default</key>
-								<true/>
-								<key>Equipped</key>
-								<true/>
-								<key>Name</key>
 								<string>razor barbs</string>
 								<key>Points</key>
 								<real>0</real>
@@ -3833,7 +3903,7 @@
 					<key>Name</key>
 					<string>Razordon Pack</string>
 					<key>Plural Name</key>
-					<string>Razordon</string>
+					<string>Razordons</string>
 					<key>Points</key>
 					<real>60</real>
 					<key>Prerequisite</key>
@@ -3847,7 +3917,7 @@
 					<key>Special Rules</key>
 					<string>War beasts; Aquatic, Beast Handlers, Cold Blooded, Fear, Skirmishers</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS3•S5•T4•W3•I4•A2•Ld4</string>
+					<string>M6•WS3•BS4•S5•T4•W3•I4•A2•Ld4</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -3964,6 +4034,10 @@
 					<string>Stegadon</string>
 					<key>Points</key>
 					<real>215</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Legacy</string>
+					</array>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -4092,7 +4166,7 @@
 					<real>230</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>(Renegades unrestricted)</string>
+						<string>Renegades</string>
 					</array>
 					<key>Size</key>
 					<integer>1</integer>
@@ -4333,7 +4407,25 @@
 	</array>
 	<key>System</key>
 	<string>TOW</string>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Army</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>Legacy</string>
+				</dict>
+				<dict>
+					<key>Name</key>
+					<string>Renegades</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261214</integer>
 </dict>
 </plist>

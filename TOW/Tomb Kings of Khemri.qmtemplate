@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Tomb Kings of Khemri</string>
+	<key>Group</key>
+	<string>Tomb Kings of Khemri</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -23,7 +25,7 @@
 					<key>Special Rules</key>
 					<string>Killing Blow, Magical Attacks, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -51,7 +53,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Multiple Wounds (2), Requires Two Hands, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+3•AP-1</string>
+					<string>R:Combat•S+3•AP-1</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -67,7 +69,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Poisoned Attacks, Requires Two Hands</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -79,7 +81,7 @@
 					<key>Special Rules</key>
 					<string>Killing Blow, Magical Attacks, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -113,12 +115,16 @@
 					<string>Armour of the Ages</string>
 					<key>Points</key>
 					<real>50</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>infantry/cavalry/chariot</string>
+					</array>
 				</dict>
 				<dict>
 					<key>Category</key>
 					<string>Magic Armour</string>
 					<key>Name</key>
-					<string>Shield of Petra</string>
+					<string>Shield of Ptra</string>
 					<key>Points</key>
 					<real>25</real>
 				</dict>
@@ -468,6 +474,7 @@
 						<string>Settra the Imperishable</string>
 						<string>Tomb Prince</string>
 						<string>Prince Apophas</string>
+						<string>Battle March Characters</string>
 					</array>
 				</dict>
 				<dict>
@@ -479,6 +486,7 @@
 					<array>
 						<string>High Priest</string>
 						<string>Mortuary Priest</string>
+						<string>Battle March Characters</string>
 					</array>
 				</dict>
 				<dict>
@@ -599,6 +607,18 @@
 							<real>100</real>
 							<key>Name</key>
 							<string>Magic Items</string>
+							<key>Prerequisite</key>
+							<string>Khemri / Zandri / Lybaras / Quatar</string>
+						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>125</real>
+							<key>Name</key>
+							<string>Magic Items</string>
+							<key>Prerequisite</key>
+							<string>Rasetra / Bhagar</string>
 						</dict>
 						<dict>
 							<key>Items</key>
@@ -645,9 +665,62 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Bhagar Skeletal Steed</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>skeletal hooves</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>12</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Light cavalry; First Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
+								<key>Stats</key>
+								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -691,6 +764,71 @@
 								<string>Heavy cavalry; Counter Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Bhagar Barded Skeletal Steed</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>skeletal hooves</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>barding</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>16</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Heavy cavalry; Counter Charge, First Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
+								<key>Stats</key>
+								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -702,7 +840,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -722,6 +860,59 @@
 								<string>Light chariot; Armour Value 5+; Dry as Dust, Impact Hits (D3), Nehekharan Undead, Open Order, Reserve Move, Swiftstride</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Zandri Chariot</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>Skeletal Steed</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Stats</key>
+											<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Zandri</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Light chariot; Armour Value 5+; Dry as Dust, Impact Hits (D3), First Charge, Nehekharan Undead, Open Order, Reserve Move, Swiftstride</string>
+								<key>Stats</key>
+								<string>M-•WS-•BS-•S4•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -730,20 +921,6 @@
 								<string>Necrolith Bone Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -783,6 +960,15 @@
 								<string>Behemoth; Close Order, Cloud of Dust, Dry as Dust, Fly (9), Indomitable (2), Large Target, Nehekharan Undead, Stomp Attacks (D6), Swiftstride, Terror</string>
 								<key>Stats</key>
 								<string>M6•WS4•BS-•S6•T(+1)•W(+5)•I2•A5•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>8</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -791,20 +977,6 @@
 								<string>Khemrian Warsphinx</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -840,7 +1012,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -849,10 +1021,44 @@
 											<string>Tomb Guard Crew</string>
 											<key>Points</key>
 											<real>0</real>
-											<key>Special Rules</key>
-											<string>Hand weapons; cavalry spears; shortbows</string>
 											<key>Stats</key>
 											<string>M-•WS3•BS3•S4•T-•W-•I3•A1•Ld8</string>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>hand weapons</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>cavalry spears</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>shortbows</string>
+											<key>Points</key>
+											<real>0</real>
 										</dict>
 									</array>
 									<array>
@@ -874,6 +1080,15 @@
 								<string>Behemoth; Armour Value 5+; Arrows of Asaph, Cleaving Blow (Tomb Guard Crew only), Close Order, Howdah, Indomitable (2), Khopesh (Tomb Guard Crew only), Large Target, Nehekharan Undead, Regeneration (6+), Stomp Attacks (D3), Terror</string>
 								<key>Stats</key>
 								<string>M6•WS4•BS-•S5•T6•W(+5)•I1•A4•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>8</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -884,9 +1099,18 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Curse of the Necropolis, Dry as Dust, Flammable, Indomitable (2), Khopesh, My Will Be Done, Nehekharan Undead, Regeneration (5+)</string>
+					<string>Regular infantry (character); Curse of the Necropolis, Dry as Dust, Flammable, Indomitable (2), Khopesh, My Will Be Done, Nehekharan Undead, Regeneration (5+), [Dynasty]</string>
 					<key>Stats</key>
 					<string>M4•WS6•BS3•S5•T5•W4•I4•A4•Ld10</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1057,7 +1281,16 @@
 					<key>Special Rules</key>
 					<string>Heavy chariot (named character); Armour Value 4+; Commander of Legions, Curse of the Necropolis, Dry as Dust, Flammable, Impact Hits (2D3), Indomitable (3), Lore of Nehekhara, My Will Be Done, Nehekharan Undead, Regeneration (5+), Settra Does Not Kneel!, Settra the Great</string>
 					<key>Stats</key>
-					<string>M4•WS6•BS3•S5•T5•W4•I4•A4•Ld10</string>
+					<string>M-•WS7•BS3•S6•T5•W-•I3•A5•Ld10</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>5</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -1162,6 +1395,18 @@
 							<real>50</real>
 							<key>Name</key>
 							<string>Magic Items</string>
+							<key>Prerequisite</key>
+							<string>Khemri / Zandri / Lybaras / Quatar</string>
+						</dict>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>75</real>
+							<key>Name</key>
+							<string>Magic Items</string>
+							<key>Prerequisite</key>
+							<string>Rasetra / Bhagar</string>
 						</dict>
 						<dict>
 							<key>Items</key>
@@ -1208,9 +1453,62 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Bhagar Skeletal Steed</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>skeletal hooves</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>12</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Light cavalry; First Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
+								<key>Stats</key>
+								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1254,6 +1552,71 @@
 								<string>Heavy cavalry; Counter Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Bhagar Barded Skeletal Steed</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>skeletal hooves</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>barding</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>16</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Heavy cavalry; Counter Charge, First Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
+								<key>Stats</key>
+								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1265,7 +1628,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -1285,6 +1648,59 @@
 								<string>Light chariot; Armour Value 5+; Dry as Dust, Impact Hits (D3), Nehekharan Undead, Open Order, Reserve Move, Swiftstride</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Zandri Chariot</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>Skeletal Steed</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Stats</key>
+											<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Zandri</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Light chariot; Armour Value 5+; Dry as Dust, Impact Hits (D3), First Charge, Nehekharan Undead, Open Order, Reserve Move, Swiftstride</string>
+								<key>Stats</key>
+								<string>M-•WS-•BS-•S4•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -1295,9 +1711,18 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry (character); Curse of the Necropolis, Dry as Dust, Flammable, Indomitable (2), Khopesh, My Will Be Done, Nehekharan Undead, Regeneration (5+)</string>
+					<string>Regular infantry (character); Curse of the Necropolis, Dry as Dust, Flammable, Indomitable (2), Khopesh, My Will Be Done, Nehekharan Undead, Regeneration (5+), [Dynasty]</string>
 					<key>Stats</key>
 					<string>M4•WS5•BS3•S4•T5•W3•I3•A3•Ld9</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1376,6 +1801,15 @@
 					<string>Regular infantry (named character); Ambushers, Fly (9), Indomitable (2), Khopesh, Loner, Nehekharan Undead, Regeneration (5+), Scarab Prince, Usirian’s Reaper, Terror</string>
 					<key>Stats</key>
 					<string>M4•WS4•BS3•S4•T3•W4•I1•A5•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -1525,9 +1959,18 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1571,6 +2014,15 @@
 								<string>Heavy cavalry; Counter Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1579,20 +2031,6 @@
 								<string>Necrolith Bone Dragon</string>
 								<key>Options</key>
 								<array>
-									<array>
-										<dict>
-											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
-											<key>Maximum</key>
-											<real>1</real>
-											<key>Name</key>
-											<string>wicked claws</string>
-											<key>Points</key>
-											<real>0</real>
-										</dict>
-									</array>
 									<array>
 										<dict>
 											<key>Count</key>
@@ -1632,6 +2070,15 @@
 								<string>Behemoth; Close Order, Cloud of Dust, Dry as Dust, Fly (9), Indomitable (2), Large Target, Nehekharan Undead, Stomp Attacks (D6), Swiftstride, Terror</string>
 								<key>Stats</key>
 								<string>M6•WS4•BS-•S6•T(+1)•W(+5)•I2•A5•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>7</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -1645,6 +2092,15 @@
 					<string>Regular infantry (character); Arise!, Curse of the Necropolis, Indomitable (1), Khopesh, Lore of Nehekhara, Nehekharan Undead, Regeneration (5+), From Beneath the Sands</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S3•T4•W3•I2•A2•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -1792,9 +2248,18 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1838,6 +2303,15 @@
 								<string>Heavy cavalry; Counter Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -1851,6 +2325,15 @@
 					<string>Regular infantry (character); Arise!, Curse of the Necropolis, Indomitable (1), Khopesh, Lore of Nehekhara, Nehekharan Undead, Regeneration (5+), From Beneath the Sands</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S3•T3•W2•I2•A1•Ld7</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -1873,7 +2356,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>Battle Standard</string>
+								<string>Battle Standard Bearer</string>
 								<key>Points</key>
 								<real>25</real>
 							</dict>
@@ -2025,9 +2508,62 @@
 								<key>Points</key>
 								<real>12</real>
 								<key>Special Rules</key>
-								<string>Heavy cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
+								<string>Light cavalry; Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Bhagar Skeletal Steed</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>skeletal hooves</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>12</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Light cavalry; First Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
+								<key>Stats</key>
+								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2071,6 +2607,71 @@
 								<string>Heavy cavalry; Counter Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
 								<key>Stats</key>
 								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Bhagar Barded Skeletal Steed</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>skeletal hooves</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>1</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>1</real>
+											<key>Name</key>
+											<string>barding</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>16</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Heavy cavalry; Counter Charge, First Charge, Nehekharan Undead, Swiftstride, Vanguard</string>
+								<key>Stats</key>
+								<string>M7•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -2082,7 +2683,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>0</integer>
+											<integer>2</integer>
 											<key>Default</key>
 											<true/>
 											<key>Maximum</key>
@@ -2102,6 +2703,59 @@
 								<string>Light chariot; Armour Value 5+; Dry as Dust, Impact Hits (D3), Nehekharan Undead, Open Order, Reserve Move, Swiftstride</string>
 								<key>Stats</key>
 								<string>M-•WS-•BS-•S4•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Zandri Chariot</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Count</key>
+											<integer>2</integer>
+											<key>Default</key>
+											<true/>
+											<key>Maximum</key>
+											<real>2</real>
+											<key>Name</key>
+											<string>Skeletal Steed</string>
+											<key>Points</key>
+											<real>0</real>
+											<key>Stats</key>
+											<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>35</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Zandri</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Light chariot; Armour Value 5+; Dry as Dust, Impact Hits (D3), First Charge, Nehekharan Undead, Open Order, Reserve Move, Swiftstride</string>
+								<key>Stats</key>
+								<string>M-•WS-•BS-•S4•T4•W(+3)•I-•A-•Ld-</string>
+								<key>Tallies</key>
+								<array>
+									<dict>
+										<key>Count</key>
+										<real>2</real>
+										<key>Name</key>
+										<string>Unit Strength</string>
+									</dict>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -2115,6 +2769,15 @@
 					<string>Regular infantry (character); Banner of the King, Dry as Dust, Flammable, Indomitable (1), Khopesh, Nehekharan Undead, Regeneration (5+), Sworn Protector</string>
 					<key>Stats</key>
 					<string>M4•WS4•BS3•S4•T4•W2•I3•A3•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -2132,9 +2795,9 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Magical Attacks, Multiple Wounds (2), Requires Two Hands</string>
+								<string>Magical Attacks, Multiple Wounds (2), Requires Two Hands, Notes</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-2</string>
+								<string>R:Combat•S+2•AP-2</string>
 							</dict>
 						</array>
 						<array>
@@ -2179,10 +2842,40 @@
 					<string>Regular infantry (character); Dry as Dust, Flammable, Herald of Despair, Indomitable (2), Killing Blow, Nehekharan Undead, Regeneration (5+), Settra’s Champion, Sworn Protector</string>
 					<key>Stats</key>
 					<string>M4•WS5•BS3•S4•T4•W2•I4•A3•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
 				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Quatar</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Quatar</string>
+								</array>
+								<key>Stats</key>
+								<string>Ld=8</string>
+							</dict>
+						</array>
+					</array>
 					<key>Equipment</key>
 					<array>
 						<array>
@@ -2271,6 +2964,68 @@
 					<string>Regular infantry (character); Dry as Dust, Eternal Taskmaster, Flammable, Khopesh, Nehekharan Undead, Regeneration (6+)</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S4•T4•W2•I3•A2•Ld7</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Honour Thy King</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Royal Herald</string>
+								</array>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Arch Hierophant</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>no Liche Priests</string>
+								</array>
+							</dict>
+						</array>
+					</array>
+					<key>Excluded From Minimum</key>
+					<true/>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Battle March Characters</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Battle March</string>
+					</array>
+					<key>Size</key>
+					<integer>1</integer>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -2292,7 +3047,8 @@
 					<array>
 						<string>Skeleton Warriors</string>
 						<string>Skeleton Archers</string>
-						<string>Tomb Guard Detachments</string>
+						<string>Skeleton Archers Detachment</string>
+						<string>Khemrian Spearmen</string>
 					</array>
 				</dict>
 				<dict>
@@ -2365,6 +3121,24 @@
 									</dict>
 								</array>
 							</array>
+							<key>Magic</key>
+							<array>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>Royal Archers</string>
+										<key>Points</key>
+										<real>3</real>
+										<key>Prerequisite</key>
+										<array>
+											<string>Lybaras</string>
+											<string>0-1 per army</string>
+										</array>
+										<key>Stats</key>
+										<string>BS=3</string>
+									</dict>
+								</array>
+							</array>
 							<key>Magic Items</key>
 							<array>
 								<dict>
@@ -2394,6 +3168,17 @@
 							<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
 							<key>Stats</key>
 							<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+							<key>Tallies</key>
+							<array>
+								<dict>
+									<key>Count</key>
+									<real>1</real>
+									<key>Name</key>
+									<string>Unit Strength</string>
+									<key>Use Size</key>
+									<true/>
+								</dict>
+							</array>
 						</dict>
 					</array>
 					<key>Command</key>
@@ -2436,6 +3221,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2548,6 +3335,293 @@
 					<string>Regular infantry; Close Order, Horde, Nehekharan Undead, Regeneration (6+), Regimental Unit</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>Attached Units</key>
+					<array>
+						<dict>
+							<key>Command</key>
+							<array>
+								<array>
+									<dict>
+										<key>Count</key>
+										<integer>1</integer>
+										<key>Default</key>
+										<true/>
+										<key>Maximum</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Detachment for Skeleton Warriors</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+							</array>
+							<key>Equipment</key>
+							<array>
+								<array>
+									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
+										<key>Name</key>
+										<string>hand weapons</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Default</key>
+										<true/>
+										<key>Equipped</key>
+										<true/>
+										<key>Name</key>
+										<string>warbows</string>
+										<key>Points</key>
+										<real>0</real>
+									</dict>
+								</array>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>light armour</string>
+										<key>Points</key>
+										<real>1</real>
+									</dict>
+								</array>
+							</array>
+							<key>Magic Items</key>
+							<array>
+								<dict>
+									<key>Items</key>
+									<array/>
+									<key>Limit</key>
+									<real>-1</real>
+									<key>Name</key>
+									<string>Veteran Abilities</string>
+									<key>Prerequisite</key>
+									<string>Path to Glory</string>
+								</dict>
+							</array>
+							<key>Maximum Size</key>
+							<integer>-1</integer>
+							<key>Minimum Size</key>
+							<integer>5</integer>
+							<key>Name</key>
+							<string>Skeleton Archers Detachment</string>
+							<key>Plural Name</key>
+							<string>Skeleton Archers</string>
+							<key>Points</key>
+							<real>5</real>
+							<key>Size</key>
+							<integer>5</integer>
+							<key>Special Rules</key>
+							<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
+							<key>Stats</key>
+							<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+							<key>Tallies</key>
+							<array>
+								<dict>
+									<key>Count</key>
+									<real>1</real>
+									<key>Name</key>
+									<string>Unit Strength</string>
+									<key>Use Size</key>
+									<true/>
+								</dict>
+							</array>
+						</dict>
+					</array>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>25</real>
+										<key>Name</key>
+										<string>Magic Items</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Master of Arms</string>
+								<key>Points</key>
+								<real>5</real>
+								<key>Stats</key>
+								<string>M4•WS3•BS2•S3•T3•W1•I2•A2•Ld5</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>50</real>
+										<key>Name</key>
+										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>standard bearer</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>musician</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>shields</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>thrusting spears</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>light armour</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Nehekharan Phalanx</string>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per 1,000 points</string>
+								</array>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>-1</integer>
+					<key>Minimum Size</key>
+					<integer>10</integer>
+					<key>Name</key>
+					<string>Khemrian Spearmen</string>
+					<key>Points</key>
+					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Khemri</string>
+					</array>
+					<key>Size</key>
+					<integer>10</integer>
+					<key>Special Rules</key>
+					<string>Regular infantry; Close Order, Horde, Nehekharan Undead, Regeneration (6+), Regimental Unit</string>
+					<key>Stats</key>
+					<string>M4•WS3•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -2626,6 +3700,24 @@
 							</dict>
 						</array>
 					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Royal Archers</string>
+								<key>Points</key>
+								<real>3</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Lybaras</string>
+									<string>0-1 per army</string>
+								</array>
+								<key>Stats</key>
+								<string>BS=3</string>
+							</dict>
+						</array>
+					</array>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -2653,6 +3745,140 @@
 					<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Detachment for Tomb Guard</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>warbows</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>light armour</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+						</array>
+					</array>
+					<key>Link Requirement</key>
+					<dict>
+						<key>Names</key>
+						<array>
+							<string>Tomb Guard</string>
+						</array>
+					</dict>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Royal Archers</string>
+								<key>Points</key>
+								<real>3</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Lybaras</string>
+									<string>0-1 per army</string>
+								</array>
+								<key>Stats</key>
+								<string>BS=3</string>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>-1</integer>
+					<key>Minimum Size</key>
+					<integer>5</integer>
+					<key>Name</key>
+					<string>Skeleton Archers Detachment</string>
+					<key>Plural Name</key>
+					<string>Skeleton Archers</string>
+					<key>Points</key>
+					<real>5</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Special Tomb Guard</string>
+					</array>
+					<key>Size</key>
+					<integer>5</integer>
+					<key>Special Rules</key>
+					<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
+					<key>Stats</key>
+					<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -2696,7 +3922,7 @@
 								<real>1</real>
 								<key>Prerequisite</key>
 								<array>
-									<string>0-1 per 1,000 points</string>
+									<string>0-1</string>
 								</array>
 							</dict>
 						</array>
@@ -2727,7 +3953,18 @@
 					<key>Special Rules</key>
 					<string>Regular infantry; Arrows of Asaph, Chariot Runners, Nehekharan Undead, Regeneration (6+), Skirmishers, Vanguard</string>
 					<key>Stats</key>
-					<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld4</string>
+					<string>M5•WS2•BS2•S3•T3•W1•I2•A1•Ld4</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -2770,6 +4007,17 @@
 					<string>Swarms; Dry as Dust, Nehekharan Undead, Poisoned Attacks, Regeneration (6+), Skirmishers</string>
 					<key>Stats</key>
 					<string>M5•WS3•BS0•S2•T2•W5•I1•A5•Ld10</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -2812,6 +4060,8 @@
 										<real>50</real>
 										<key>Name</key>
 										<string>Magic Standard</string>
+										<key>Prerequisite</key>
+										<string>0-1 per 1,000 points</string>
 									</dict>
 								</array>
 								<key>Maximum</key>
@@ -2892,6 +4142,23 @@
 								</array>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Bhagaran Cavalry</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Bhagar</string>
+									<string>0-1 per 1,000 points</string>
+								</array>
+								<key>Special Rules</key>
+								<string>First Charge</string>
+								<key>Stats</key>
+								<string>WS=3</string>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -2954,6 +4221,17 @@
 					<string>Heavy cavalry; Close Order, Horde, Nehekharan Undead, Regeneration (6+), Swiftstride, Vanguard</string>
 					<key>Stats</key>
 					<string>M-•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>2</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -3037,13 +4315,26 @@
 						<array>
 							<dict>
 								<key>Name</key>
-								<string>Counter Charge</string>
+								<string>Chariot Runners</string>
 								<key>Points</key>
 								<real>1</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Bhagaran Horse Archers</string>
+								<key>Points</key>
+								<real>2</real>
 								<key>Prerequisite</key>
 								<array>
+									<string>Bhagar</string>
 									<string>0-1 per 1,000 points</string>
 								</array>
+								<key>Special Rules</key>
+								<string>Vanguard</string>
+								<key>Stats</key>
+								<string>BS=3</string>
 							</dict>
 						</array>
 					</array>
@@ -3108,6 +4399,17 @@
 					<string>Light cavalry; Arrows of Asaph, Nehekharan Undead, Open Order, Regeneration (6+), Reserve Move, Scouts, Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>2</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -3228,6 +4530,21 @@
 							</dict>
 						</array>
 					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Zandrian Charioteers</string>
+								<key>Points</key>
+								<real>3</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Zandri</string>
+								</array>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
@@ -3263,6 +4580,17 @@
 					<string>Light chariot; Armour Value 4+; Arrows of Asaph, Dry as Dust, Horde, Impact Hits (D3), Nehekharan Undead, Open Order, Regeneration (6+), Reserve Move, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S4•T4•W3•I-•A-•Ld-</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Attached Units</key>
@@ -3320,6 +4648,24 @@
 									</dict>
 								</array>
 							</array>
+							<key>Magic</key>
+							<array>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>Royal Archers</string>
+										<key>Points</key>
+										<real>3</real>
+										<key>Prerequisite</key>
+										<array>
+											<string>Lybaras</string>
+											<string>0-1 per army</string>
+										</array>
+										<key>Stats</key>
+										<string>BS=3</string>
+									</dict>
+								</array>
+							</array>
 							<key>Magic Items</key>
 							<array>
 								<dict>
@@ -3349,6 +4695,17 @@
 							<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
 							<key>Stats</key>
 							<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+							<key>Tallies</key>
+							<array>
+								<dict>
+									<key>Count</key>
+									<real>1</real>
+									<key>Name</key>
+									<string>Unit Strength</string>
+									<key>Use Size</key>
+									<true/>
+								</dict>
+							</array>
 						</dict>
 					</array>
 					<key>Command</key>
@@ -3487,6 +4844,24 @@
 								</array>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Royal Honour Guard</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Rasetra</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Killing Blow</string>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -3515,6 +4890,17 @@
 					<string>Regular infantry; Cleaving Blow, Close Order, Indomitable (1), Khopesh, Nehekharan Undead, Regeneration (6+), Regimental Unit</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S4•T4•W1•I2•A1•Ld7</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -3542,7 +4928,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Extra Attacks (D3), Notes</string>
+								<string>Extra Attacks (+D3), Notes</string>
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-1</string>
 							</dict>
@@ -3619,125 +5005,160 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Sepulchral Stalkers</string>
 					<key>Points</key>
 					<real>49</real>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Monstrous cavalry; Close Order, Indomitable (1), Nehekharan Undead, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS3•S4•T4•W3•I3•A2•Ld8</string>
-				</dict>
-				<dict>
-					<key>Attached Units</key>
+					<key>Tallies</key>
 					<array>
 						<dict>
-							<key>Command</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>Detachment for Tomb Guard</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-							</array>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Default</key>
-										<true/>
-										<key>Equipped</key>
-										<true/>
-										<key>Name</key>
-										<string>hand weapons</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Default</key>
-										<true/>
-										<key>Equipped</key>
-										<true/>
-										<key>Name</key>
-										<string>warbows</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Name</key>
-										<string>light armour</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>-1</real>
-									<key>Name</key>
-									<string>Veteran Abilities</string>
-									<key>Prerequisite</key>
-									<string>Path to Glory</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>-1</integer>
-							<key>Minimum Size</key>
-							<integer>5</integer>
+							<key>Count</key>
+							<real>3</real>
 							<key>Name</key>
-							<string>Skeleton Archers Detachment</string>
-							<key>Plural Name</key>
-							<string>Skeleton Archers</string>
-							<key>Points</key>
-							<real>5</real>
-							<key>Size</key>
-							<integer>5</integer>
-							<key>Special Rules</key>
-							<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
-							<key>Stats</key>
-							<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
 						</dict>
 					</array>
-					<key>Link Requirement</key>
-					<dict>
-						<key>Names</key>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
 						<array>
-							<string>Tomb Guard</string>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Ancient</string>
+								<key>Points</key>
+								<real>7</real>
+								<key>Stats</key>
+								<string>M5•WS4•BS2•S4•T4•W3•I2•A4•Ld8</string>
+							</dict>
 						</array>
-					</dict>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>ritual blades</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Special Rules</key>
+								<string>Requires Two Hands, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
+							</dict>
+							<dict>
+								<key>Name</key>
+								<string>greatbows</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Special Rules</key>
+								<string>Armour Bane (2), Multiple Wounds (2), Volley Fire</string>
+								<key>Stats</key>
+								<string>R30"•S6•AP-1</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>heavy armour</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Alabaster Sentinels</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Quatar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Indomitable (2)</string>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
 					<key>Maximum Size</key>
-					<integer>1</integer>
+					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>1</integer>
+					<integer>3</integer>
 					<key>Name</key>
-					<string>Tomb Guard Detachments</string>
+					<string>Ushabti</string>
 					<key>Points</key>
-					<real>0</real>
+					<real>49</real>
 					<key>Prerequisite</key>
 					<array>
-						<string>Special Tomb Guard</string>
+						<string>Quatar</string>
 					</array>
 					<key>Size</key>
+					<integer>3</integer>
+					<key>Special Rules</key>
+					<string>Monstrous infantry; Arrows of Asaph, Close Order, Indomitable (1), Khopesh, Nehekharan Undead, Regeneration (6+)</string>
+					<key>Stats</key>
+					<string>M5•WS4•BS2•S4•T4•W3•I2•A3•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
+					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
 			</array>
@@ -3888,6 +5309,24 @@
 								</array>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Royal Honour Guard</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Rasetra</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Killing Blow</string>
+							</dict>
+						</array>
 					</array>
 					<key>Magic Items</key>
 					<array>
@@ -3916,6 +5355,17 @@
 					<string>Regular infantry; Cleaving Blow, Close Order, Indomitable (1), Khopesh, Nehekharan Undead, Regeneration (6+), Regimental Unit</string>
 					<key>Stats</key>
 					<string>M4•WS3•BS3•S4•T4•W1•I2•A1•Ld7</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -3931,7 +5381,7 @@
 								<key>Points</key>
 								<real>7</real>
 								<key>Stats</key>
-								<string>M5•WS4•BS3•S4•T4•W3•I2•A4•Ld8</string>
+								<string>M5•WS4•BS2•S4•T4•W3•I2•A4•Ld8</string>
 							</dict>
 						</array>
 					</array>
@@ -3962,7 +5412,7 @@
 								<key>Special Rules</key>
 								<string>Requires Two Hands, Strike Last</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+2•AP-3</string>
+								<string>R:Combat•S+2•AP-3</string>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -3985,6 +5435,23 @@
 								<string>heavy armour</string>
 								<key>Points</key>
 								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Alabaster Sentinels</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Quatar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Indomitable (2)</string>
 							</dict>
 						</array>
 					</array>
@@ -4015,6 +5482,17 @@
 					<string>Monstrous infantry; Arrows of Asaph, Close Order, Indomitable (1), Khopesh, Nehekharan Undead, Regeneration (6+)</string>
 					<key>Stats</key>
 					<string>M5•WS4•BS2•S4•T4•W3•I2•A3•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -4042,7 +5520,7 @@
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
-								<string>Extra Attacks (D3), Notes</string>
+								<string>Extra Attacks (+D3), Notes</string>
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-1</string>
 							</dict>
@@ -4119,17 +5597,28 @@
 					<key>Maximum Size</key>
 					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Name</key>
 					<string>Sepulchral Stalkers</string>
 					<key>Points</key>
 					<real>49</real>
 					<key>Size</key>
-					<integer>3</integer>
+					<integer>2</integer>
 					<key>Special Rules</key>
 					<string>Monstrous cavalry; Close Order, Indomitable (1), Nehekharan Undead, Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS3•S4•T4•W3•I3•A2•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -4174,6 +5663,17 @@
 					<string>Monstrous infantry; Fly (10), Nehekharan Undead, Regeneration (6+), Skirmishers, Swiftstride</string>
 					<key>Stats</key>
 					<string>M2•WS3•BS0•S4•T4•W2•I3•A3•Ld4</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -4361,9 +5861,20 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Armoured Hide (1), Cleaving Blow (Necropolis Knights &amp; Captain only), Close Order, Impact Hits (1), Indomitable (1), Khopesh,; Nehekharan Undead, Poisoned Attacks (Necroserpent only), Regeneration (6+), Swiftstride</string>
+					<string>Monstrous cavalry; Armoured Hide (1), Cleaving Blow (Necropolis Knights &amp; Captain only), Close Order, Impact Hits (1), Indomitable (1), Khopesh, Nehekharan Undead, Poisoned Attacks (Necroserpent only), Regeneration (6+), Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS4•BS3•S4•T4•W3•I3•A2•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -4467,6 +5978,15 @@
 					<string>Monstrous creature; Close Order, Indomitable (1), Magic Resistance (-1), Nehekharan Undead, Regeneration (6+), Stomp Attacks (D3), Swiftstride, Vanguard</string>
 					<key>Stats</key>
 					<string>M7•WS4•BS0•S5•T5•W3•I3•A4•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>3</integer>
 				</dict>
@@ -4516,7 +6036,7 @@
 											<key>Equipped</key>
 											<true/>
 											<key>Name</key>
-											<string>light armour</string>
+											<string>shortbows</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
@@ -4569,14 +6089,14 @@
 											<key>Equipped</key>
 											<true/>
 											<key>Name</key>
-											<string>light armour</string>
+											<string>shortbows</string>
 											<key>Points</key>
 											<real>0</real>
 										</dict>
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0</real>
+								<real>10</real>
 								<key>Stats</key>
 								<string>M-•WS3•BS3•S4•T-•W-•I3•A1•Ld8</string>
 							</dict>
@@ -4584,20 +6104,6 @@
 					</array>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -4647,8 +6153,311 @@
 					<string>Behemoth; Arrows of Asaph, Cleaving Blow (Tomb Guard Crew only), Close Order, Howdah, Indomitable (2), Khopesh (Tomb Guard Crew only), Large Target, Nehekharan Undead, Regeneration (6+), Stomp Attacks (D3), Terror</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS-•S5•T6•W5•I1•A4•Ld-</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>5</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>2</integer>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>6</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-2</real>
+								<key>Name</key>
+								<string>Tomb Guard Crew</string>
+								<key>Options</key>
+								<array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>hand weapons</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>halberds</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+									<array>
+										<dict>
+											<key>Default</key>
+											<true/>
+											<key>Equipped</key>
+											<true/>
+											<key>Name</key>
+											<string>shields</string>
+											<key>Points</key>
+											<real>0</real>
+										</dict>
+									</array>
+								</array>
+								<key>Points</key>
+								<real>0</real>
+								<key>Stats</key>
+								<string>M-•WS3•BS3•S4•T-•W-•I2•A1•Ld7</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>50</real>
+										<key>Name</key>
+										<string>Magic Items</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Tomb Captain</string>
+								<key>Points</key>
+								<real>7</real>
+								<key>Stats</key>
+								<string>M-•WS3•BS3•S4•T-•W-•I2•A2•Ld7</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>50</real>
+										<key>Name</key>
+										<string>Magic Standard</string>
+									</dict>
+								</array>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>standard bearer</string>
+								<key>Points</key>
+								<real>7</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>musician</string>
+								<key>Points</key>
+								<real>7</real>
+							</dict>
+						</array>
+					</array>
+					<key>Maximum Size</key>
+					<integer>-1</integer>
+					<key>Minimum Size</key>
+					<integer>3</integer>
+					<key>Mount</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>6</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-2</real>
+								<key>Name</key>
+								<string>Skeletal Steed</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Stats</key>
+								<string>M8•WS2•BS-•S3•T-•W-•I2•A1•Ld-</string>
+							</dict>
+						</array>
+					</array>
+					<key>Name</key>
+					<string>Tomb Guard Chariots</string>
+					<key>Points</key>
+					<real>49</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Rasetra</string>
+					</array>
+					<key>Size</key>
+					<integer>3</integer>
+					<key>Special Rules</key>
+					<string>Light chariot; Armour Value 4+; Cleaving Blow (Tomb Guard Crew only), Dry as Dust, Impact Hits (D3+1), Indomitable (2), Khopesh, Nehekharan Undead, Open Order, Regeneration (6+), Reserve Move, Swiftstride</string>
+					<key>Stats</key>
+					<string>M-•WS-•BS-•S4•T4•W3•I-•A-•Ld-</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>lashing tails and venomous fangs</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>-1</integer>
+					<key>Minimum Size</key>
+					<integer>2</integer>
+					<key>Name</key>
+					<string>Necroserpents</string>
+					<key>Points</key>
+					<real>38</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Lybaras</string>
+					</array>
+					<key>Size</key>
+					<integer>2</integer>
+					<key>Special Rules</key>
+					<string>Monstrous cavalry; Ambushers, Armoured Hide (1), Impact Hits (1), Indomitable (1), Move through Cover, Nehekharan Undead, Open Order, Poisoned Attacks, Regeneration (6+), Swiftstride</string>
+					<key>Stats</key>
+					<string>M7•WS3•BS0•S5•T4•W3•I3•A3•Ld7</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>lashing tails and venomous fangs</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Limit Per Points</key>
+					<real>1000</real>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>-1</integer>
+					<key>Minimum Size</key>
+					<integer>2</integer>
+					<key>Name</key>
+					<string>Necroserpents</string>
+					<key>Points</key>
+					<real>38</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Quatar</string>
+					</array>
+					<key>Size</key>
+					<integer>2</integer>
+					<key>Special Rules</key>
+					<string>Monstrous cavalry; Ambushers, Armoured Hide (1), Impact Hits (1), Indomitable (1), Move through Cover, Nehekharan Undead, Open Order, Poisoned Attacks, Regeneration (6+), Swiftstride</string>
+					<key>Stats</key>
+					<string>M7•WS3•BS0•S5•T4•W3•I3•A3•Ld7</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -4673,7 +6482,7 @@
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
-								<string>great paired khopeshes</string>
+								<string>paired great khopeshes</string>
 								<key>Points</key>
 								<real>0</real>
 								<key>Special Rules</key>
@@ -4711,6 +6520,15 @@
 					<string>Behemoth; Close Order, Indomitable (2), Large Target, Nehekharan Undead, Regeneration (6+), Stomp Attacks (D3), Terror, Timmm-berrr!, Unstoppable Assault</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS2•S6•T6•W5•I1•A4•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>5</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Equipment</key>
@@ -4748,7 +6566,7 @@
 								<key>Special Rules</key>
 								<string>Killing Blow, Monster Slayer, Strike Last</string>
 								<key>Stats</key>
-								<string>R:Combat•S:S+5•AP-4</string>
+								<string>R:Combat•S+5•AP-4</string>
 							</dict>
 						</array>
 						<array>
@@ -4796,6 +6614,15 @@
 					<string>Behemoth; Close Order, Fly (9), Indomitable (2), Large Target, Nehekharan Undead, Regeneration (5+), Stomp Attacks (D3+2), Swiftstride, Terror</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS0•S5•T6•W6•I1•A5•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>6</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 				</dict>
 				<dict>
 					<key>Command</key>
@@ -4892,6 +6719,15 @@
 					<string>War machine; Dry as Dust, Indomitable (1), Nehekharan Undead, Regeneration (6+), Skirmishers</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S-•T6•W3•I-•A-•Ld-</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>2</integer>
 				</dict>
@@ -4971,27 +6807,22 @@
 					<key>Special Rules</key>
 					<string>War machine; Cleaving Blow, Covenant of Power, Dry as Dust, Immovable Object, Indomitable (2), Nehekharan Undead, Regeneration (5+), Skirmishers, Unbound Spirits, Vortex of Souls</string>
 					<key>Stats</key>
-					<string>M-•WS-•BS-•S-•T10•W3•I-•A-•Ld-</string>
+					<string>M-•WS-•BS-•S-•T6•W4•I-•A-•Ld-</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>4</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
 				<dict>
 					<key>Equipment</key>
 					<array>
-						<array>
-							<dict>
-								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
-								<key>Maximum</key>
-								<real>1</real>
-								<key>Name</key>
-								<string>wicked claws</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-						</array>
 						<array>
 							<dict>
 								<key>Count</key>
@@ -5048,13 +6879,147 @@
 					<key>Name</key>
 					<string>Winged Warsphinx</string>
 					<key>Points</key>
-					<real>175</real>
+					<real>180</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
 					<string>Behemoth; Close Order, Counter Charge, Fly (9), Indomitable (2), Large Target, Nehekharan Undead, Regeneration (6+), Stomp Attacks (D3), Swiftstride, Terror</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS0•S5•T6•W5•I1•A4•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>5</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+						</dict>
+					</array>
+					<key>Upper Limit</key>
+					<integer>1</integer>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Venerable Ancient</string>
+								<key>Points</key>
+								<real>7</real>
+								<key>Stats</key>
+								<string>M4•WS5•BS3•S5•T4•W3•I2•A4•Ld8</string>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>ritual blades</string>
+								<key>Points</key>
+								<real>0</real>
+								<key>Special Rules</key>
+								<string>Requires Two Hands, Strike Last</string>
+								<key>Stats</key>
+								<string>R:Combat•S+2•AP-3</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>heavy armour</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Limit Per Points</key>
+					<real>1000</real>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>Alabaster Sentinels</string>
+								<key>Points</key>
+								<real>2</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Quatar</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Indomitable (2)</string>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>-1</integer>
+					<key>Minimum Size</key>
+					<integer>3</integer>
+					<key>Name</key>
+					<string>Venerable Ushabti</string>
+					<key>Points</key>
+					<real>56</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Quatar</string>
+					</array>
+					<key>Size</key>
+					<integer>3</integer>
+					<key>Special Rules</key>
+					<string>Monstrous infantry; Close Order, Indomitable (1), Khopesh, Magic Resistance (-2), Nehekharan Undead, Regeneration (6+)</string>
+					<key>Stats</key>
+					<string>M4•WS5•BS3•S5•T4•W3•I2•A3•Ld8</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>3</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 					<key>Upper Limit</key>
 					<integer>1</integer>
 				</dict>
@@ -5101,7 +7066,93 @@
 	</array>
 	<key>System</key>
 	<string>TOW</string>
+	<key>Traits</key>
+	<array>
+		<dict>
+			<key>Name</key>
+			<string>Dynasty</string>
+			<key>Variants</key>
+			<array>
+				<dict>
+					<key>Base</key>
+					<string>#00D4D4</string>
+					<key>Name</key>
+					<string>Khemri</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 Tomb King</string>
+						<string>0-1 monster / monstrous infantry / monstrous cavalry per 1,000 points</string>
+					</array>
+					<key>Stats</key>
+					<string>WS+1•I+1</string>
+					<key>Trim</key>
+					<string>#9B1000</string>
+				</dict>
+				<dict>
+					<key>Base</key>
+					<string>#960F00</string>
+					<key>Name</key>
+					<string>Rasetra</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>1+ Royal Herald</string>
+						<string>1+ Mortuary Priest per 1,000 points</string>
+					</array>
+					<key>Trim</key>
+					<string>#E8B84A</string>
+				</dict>
+				<dict>
+					<key>Base</key>
+					<string>#1F4E6B</string>
+					<key>Name</key>
+					<string>Zandri</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>General on Skeleton Chariot</string>
+						<string>1+ character on Skeleton Chariot per 1,000 points</string>
+						<string>1+ Skeleton Chariots per 1,000 points</string>
+					</array>
+					<key>Trim</key>
+					<string>#D8DDE0</string>
+				</dict>
+				<dict>
+					<key>Base</key>
+					<string>#FFE37F</string>
+					<key>Name</key>
+					<string>Lybaras</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>1+ Skeleton Archers per 1,000 points</string>
+						<string>1+ Sepulchral Stalkers or Necropolis Knights</string>
+					</array>
+					<key>Trim</key>
+					<string>#006D83</string>
+				</dict>
+				<dict>
+					<key>Base</key>
+					<string>#2A2C30</string>
+					<key>Name</key>
+					<string>Quatar</string>
+					<key>Trim</key>
+					<string>#6FA595</string>
+				</dict>
+				<dict>
+					<key>Base</key>
+					<string>#4A2A74</string>
+					<key>Name</key>
+					<string>Bhagar</string>
+					<key>Prerequisite</key>
+					<array>
+						<string>1+ character on (Barded) Skeletal Steed per 1,000 points</string>
+						<string>1+ Skeleton Horsemen per 1,000 points</string>
+					</array>
+					<key>Trim</key>
+					<string>#E8B070</string>
+				</dict>
+			</array>
+		</dict>
+	</array>
 	<key>Version</key>
-	<integer>20261130</integer>
+	<integer>20261216</integer>
 </dict>
 </plist>
