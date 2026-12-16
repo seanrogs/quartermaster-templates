@@ -39,7 +39,7 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
 - **Bigger, Choppier Axe** keeps “Strikes Last”, as the Orc & Goblin Journal prints it (user, 2026-12-15).
 - **Rider Movement:** cavalry riders have M “-”, except the Marauder Tribe Huscarls, which keep the Journal’s M4 (user, 2026-12-15).
 - **Gigantic Spawn of Chaos** has no Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness or Beastmen Brayherds, since its entry doesn’t list the rule; Wolves of the Sea keeps it, for Favour of the Gods (user, 2026-12-15).
-- **Von Trickschotte’s Wondrous Arquebus** keeps Magical Attacks, which the Journal’s profile omits: attacks made with a magic weapon are magical (2026-12-15).
+- **Von Trickschotte’s Wondrous Arquebus** has Magical Attacks, which the errata adds though the Journal’s profile omits it (2026-12-15).
 - **Same-name units each book prints for itself** stay as printed rather than matching: the Ogre Kingdoms Giant (T6 in both Ogre books, T7 in Ravening Hordes) and the Daemons of Chaos Daemon Prince (a different unit from the Warriors of Chaos one) (2026-12-15).
 - **Named rules only:** Special Rules list only named rules, never summaries or paraphrases. A constraint that can’t be modelled becomes a structural limit or is left out. It never goes into Special Rules.
 - **Army-wide rules** (Mercenaries, the army’s own special rules) aren’t added to each unit (Empire and Bretonnia Arcane Journals).
@@ -95,6 +95,7 @@ These follow the rulebook troop-type table:
   - Orion is 5: monstrous infantry 3 plus two Hounds of Orion at 1 each (Wood Elf Arcane Journal).
   - Carnosaur: 6 for the Oldblood and 5 for the Scar-Veteran (Lizardmen Legacy).
   - The Bear of Loren is a war beast, so it stays at 1 despite its 2 Wounds.
+  - Miao Ying has no unit troop type or tally; each form carries its own: 1 for her human form (heavy infantry) and 7 for her dragon form (behemoth, 7 Wounds) (user, 2026-12-16).
 
 ## 6. Prerequisites, traits and limits
 

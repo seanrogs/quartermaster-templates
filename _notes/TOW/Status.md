@@ -27,13 +27,11 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 
 ## Known findings
 
-Found in the consistency review (2026-12-14) and still present on 2026-12-16. Most are in Legacy and Renegades templates.
+Found in the consistency review (2026-12-14) and still present on 2026-12-16. All are in Legacy and Renegades templates.
 
 - **Unit Strength:**
   - Vampire Counts Renegades: Crypt Horrors 1, should be 3; the Necromantic Acolyte’s Corpse Cart mount tally 3, should be 4.
-  - Grand Cathay: Miao Ying has no tally.
   - Daemons of Chaos Renegades: the Exalted Seeker Chariot mount tally 5, should be 4; Disc of Tzeentch tally 1, should be 2.
-- **Troop types:** Miao Ying has no unit troop type (each form carries its own; allowlisted).
 - **Values that disagree:**
   - The War Hydra’s serrated maws AP: Dark Elves has both AP- and AP-1, Dark Elves Renegades AP-.
   - The Palanquin of Nurgle’s troop type: monstrous cavalry in Daemons of Chaos, heavy infantry in Daemons of Chaos Renegades.
