@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Barrow Kingdoms</string>
+	<key>Group</key>
+	<string>Tomb Kings of Khemri</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -2727,7 +2729,7 @@
 					<array>
 						<string>Skeleton Warriors</string>
 						<string>Skeleton Archers</string>
-						<string>Tomb Guard Detachments</string>
+						<string>Skeleton Archers Detachment</string>
 					</array>
 				</dict>
 			</array>
@@ -4085,102 +4087,57 @@
 					<integer>1</integer>
 				</dict>
 				<dict>
-					<key>Attached Units</key>
+					<key>Command</key>
 					<array>
-						<dict>
-							<key>Command</key>
-							<array>
-								<array>
-									<dict>
-										<key>Count</key>
-										<integer>1</integer>
-										<key>Default</key>
-										<true/>
-										<key>Maximum</key>
-										<real>1</real>
-										<key>Name</key>
-										<string>Detachment for Tomb Guard</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-							</array>
-							<key>Equipment</key>
-							<array>
-								<array>
-									<dict>
-										<key>Default</key>
-										<true/>
-										<key>Equipped</key>
-										<true/>
-										<key>Name</key>
-										<string>hand weapons</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Default</key>
-										<true/>
-										<key>Equipped</key>
-										<true/>
-										<key>Name</key>
-										<string>warbows</string>
-										<key>Points</key>
-										<real>0</real>
-									</dict>
-								</array>
-								<array>
-									<dict>
-										<key>Name</key>
-										<string>light armour</string>
-										<key>Points</key>
-										<real>1</real>
-									</dict>
-								</array>
-							</array>
-							<key>Magic Items</key>
-							<array>
-								<dict>
-									<key>Items</key>
-									<array/>
-									<key>Limit</key>
-									<real>-1</real>
-									<key>Name</key>
-									<string>Veteran Abilities</string>
-									<key>Prerequisite</key>
-									<string>Path to Glory</string>
-								</dict>
-							</array>
-							<key>Maximum Size</key>
-							<integer>-1</integer>
-							<key>Minimum Size</key>
-							<integer>5</integer>
-							<key>Name</key>
-							<string>Skeleton Archers Detachment</string>
-							<key>Plural Name</key>
-							<string>Skeleton Archers</string>
-							<key>Points</key>
-							<real>5</real>
-							<key>Size</key>
-							<integer>5</integer>
-							<key>Special Rules</key>
-							<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
-							<key>Stats</key>
-							<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
-							<key>Tallies</key>
-							<array>
-								<dict>
-									<key>Count</key>
-									<real>1</real>
-									<key>Name</key>
-									<string>Unit Strength</string>
-									<key>Use Size</key>
-									<true/>
-								</dict>
-							</array>
-						</dict>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Detachment for Tomb Guard</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>hand weapons</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>warbows</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Name</key>
+								<string>light armour</string>
+								<key>Points</key>
+								<real>1</real>
+							</dict>
+						</array>
 					</array>
 					<key>Link Requirement</key>
 					<dict>
@@ -4189,20 +4146,50 @@
 							<string>Tomb Guard</string>
 						</array>
 					</dict>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>-1</real>
+							<key>Name</key>
+							<string>Veteran Abilities</string>
+							<key>Prerequisite</key>
+							<string>Path to Glory</string>
+						</dict>
+					</array>
 					<key>Maximum Size</key>
-					<integer>1</integer>
+					<integer>-1</integer>
 					<key>Minimum Size</key>
-					<integer>1</integer>
+					<integer>5</integer>
 					<key>Name</key>
-					<string>Tomb Guard Detachments</string>
+					<string>Skeleton Archers Detachment</string>
+					<key>Plural Name</key>
+					<string>Skeleton Archers</string>
 					<key>Points</key>
-					<real>0</real>
+					<real>5</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>Special Tomb Guard</string>
 					</array>
 					<key>Size</key>
-					<integer>1</integer>
+					<integer>5</integer>
+					<key>Special Rules</key>
+					<string>Regular infantry; Arrows of Asaph, Detachment, Nehekharan Undead, Open Order, Regeneration (6+)</string>
+					<key>Stats</key>
+					<string>M4•WS2•BS2•S3•T3•W1•I2•A1•Ld5</string>
+					<key>Tallies</key>
+					<array>
+						<dict>
+							<key>Count</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Unit Strength</string>
+							<key>Use Size</key>
+							<true/>
+						</dict>
+					</array>
 				</dict>
 			</array>
 			<key>Upper Limit</key>
@@ -5469,6 +5456,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261215</integer>
+	<integer>20261216</integer>
 </dict>
 </plist>
