@@ -10,7 +10,7 @@ Usage:
   python3 tools/tow_lint.py --warn               # include warnings (peer drift, options missing)
 
 Findings listed in tools/tow_lint_allow.json are suppressed. Each allowance cites the
-Conventions.md entry or review note that settles it. Exit status is 1 if any error remains.
+Conventions.md entry, book or decision that settles it. Exit status is 1 if any error remains.
 """
 import argparse, glob, json, os, plistlib, re, sys
 from collections import Counter, defaultdict
