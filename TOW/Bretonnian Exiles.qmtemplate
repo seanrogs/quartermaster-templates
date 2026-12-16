@@ -495,6 +495,166 @@
 				</dict>
 			</array>
 		</dict>
+		<dict>
+			<key>Category</key>
+			<string>Noble Pledge of Honour</string>
+			<key>Icon</key>
+			<string>glyphicons_048_star</string>
+			<key>Items</key>
+			<array>
+				<dict>
+					<key>Category</key>
+					<string>Noble Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Conquest</string>
+					<key>Points</key>
+					<real>0</real>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Noble Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of the Duel</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Noble Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of the Hunter</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+					<key>Special Rules</key>
+					<string>Monster Hunter</string>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Noble Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of the Mage-slayer</string>
+					<key>Points</key>
+					<real>0</real>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Noble Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Victory</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+					<key>Special Rules</key>
+					<string>Killing Blow</string>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Noble Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Wrath</string>
+					<key>Points</key>
+					<real>0</real>
+				</dict>
+			</array>
+			<key>Single Selection</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>Category</key>
+			<string>Knightly Pledge of Honour</string>
+			<key>Icon</key>
+			<string>glyphicons_048_star</string>
+			<key>Items</key>
+			<array>
+				<dict>
+					<key>Category</key>
+					<string>Knightly Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of the Beast-slayer</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Knightly Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Liberation</string>
+					<key>Points</key>
+					<real>0</real>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Knightly Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Honourable Warfare</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+					<key>Special Rules</key>
+					<string>Furious Charge</string>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Knightly Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Protection</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Knightly Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Swift Rebuttal</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>Questing Knights</string>
+					</array>
+					<key>Special Rules</key>
+					<string>Counter Charge</string>
+				</dict>
+				<dict>
+					<key>Category</key>
+					<string>Knightly Pledge of Honour</string>
+					<key>Name</key>
+					<string>Pledge of Annihilation</string>
+					<key>Points</key>
+					<real>0</real>
+					<key>Prerequisite</key>
+					<array>
+						<string>0-1 per army</string>
+					</array>
+					<key>Stats</key>
+					<string>WS+1</string>
+				</dict>
+			</array>
+			<key>Single Selection</key>
+			<true/>
+		</dict>
 	</array>
 	<key>Organisation</key>
 	<array>
@@ -603,6 +763,17 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Noble Pledge of Honour</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>the Questing Vow</string>
 								<key>Points</key>
@@ -1394,6 +1565,17 @@
 							<dict>
 								<key>Count</key>
 								<integer>0</integer>
+								<key>Magic Items</key>
+								<array>
+									<dict>
+										<key>Items</key>
+										<array/>
+										<key>Limit</key>
+										<real>1</real>
+										<key>Name</key>
+										<string>Noble Pledge of Honour</string>
+									</dict>
+								</array>
 								<key>Name</key>
 								<string>the Questing Vow</string>
 								<key>Points</key>
@@ -4146,6 +4328,14 @@
 					</array>
 					<key>Magic Items</key>
 					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Knightly Pledge of Honour</string>
+						</dict>
 						<dict>
 							<key>Items</key>
 							<array/>
