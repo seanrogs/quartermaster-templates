@@ -48,10 +48,11 @@ Three files change for every release: `catalogue.json` (what the app downloads),
 - Find the page that already lists the system: `grep -l 'id="<System>"' *.html`. (TOW and WHFB6 are on WHFB.html; HH2 and HH3 on HH.html; and so on.)
 - A supplement goes inside its parent army's `<ul class="supplements">`, after the last `<li>` there. A top-level army goes in the matching `<ul>` block among its peers. Copy the tab indentation of the neighbouring lines.
   ```html
-  <li id="TOW-Witchfinders_Crusade"><a href="TOW/Witchfinders%E2%80%99%20Crusade.qmtemplate">Witchfinders’ Crusade</a></li>
+  <li id="TOW-Witchfinders_Crusade"><a href="TOW/Witchfinders%E2%80%99%20Crusade.qmtemplate" download>Witchfinders’ Crusade</a></li>
   ```
   - `href` is the folder plus the file name, percent-encoded: space `%20`, `’` `%E2%80%99`, `&` `%26`, `!` `%21`, `(` `%28`, `)` `%29`.
   - In the link text, write `&` as `&amp;` and keep `’` as is.
+  - Give the link the `download` attribute, as the neighbouring template links have, so browsers save the file instead of showing it.
 - If the template is updated rather than new, the page usually needs no change.
 - If the system's supplements changed (new book, errata), update the `<ul class="supplements">` under the `<System>-system` entry.
 
