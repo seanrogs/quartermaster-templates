@@ -6,6 +6,7 @@
 
 - **The Horus Heresy Legacies: Daemons of the Ruinstorm:** Ruinstorm units, the Ætheric Dominion traits and Paragon of Malevolence.
 - **Journal Tactica: Prospero Burns:** the Daemons of Tzeentch list (pp7–15).
+- **The Battle for the Signus Cluster,** pp37–38, 40–45 and 48: the Daemons of Slaanesh list, and the Rapturous Host and Antemasque detachments. Page 39 (Enraptura, Hedonists and Soporific Musk) wasn't supplied.
 - **Liber Mechanicum,** through the Mechanicum template, for the Decimator and Blood Slaughterers.
 
 ## Rulings
@@ -14,6 +15,12 @@
 - **Each psychic discipline is its own group,** so a model can take two. As a result, Encroaching Ruin's three disciplines aren't capped at two. Every other dominion can't exceed its cap.
 - **Ætheric Incursion** restricts each slot to the one Tzeentch unit in that role, which matches the book.
 - **No Combat Veteran alternate for the Blue Horror,** which comes in multiples.
+
+- **"Daemons of" Trait** (Ruinstorm, Tzeentch or Slaanesh) decides which Dominion picker shows. Ruinstorm takes one Ætheric Dominion; the god lists take up to four.
+- **God notes on the Ætheric Dominions** mark the ones aligned with that god (Signus p37 for Slaanesh). The three without a note aren't aligned with either, and mixing them in costs -2 LD, CL, WP and IN. The template doesn't apply the penalty.
+- **Ruinstorm units in a god army** show a literal "[Ætheric Dominion]", because that Trait's picker is hidden. Accepted by Sean, 2026-12-22.
+- **Older drafts** lose their Ætheric Dominion until "Daemons of: Ruinstorm" is chosen. Accepted by Sean, 2026-12-22.
+- **Ascendant Lord of Slaanesh** has the Psyker Trait and Enraptura, although p40 doesn't print Psyker. It can buy psychic disciplines.
 
 ## History
 
@@ -44,7 +51,17 @@
 
 - Master Sergeant Exalted Flamer, and a Combat Veteran Exalted Flamer.
 
+### 2026-12-22 · 5d808b8, 3d21d10, febe082 · The Battle for the Signus Cluster
+
+- **Six Slaanesh units:** Keeper of Secrets, Ascendant Lord, Herald, Daemonettes, Fiends and Seekers. All carry Hedonists and Soporific Musk, which the Slaanesh Trait gives, as the Tzeentch units carry Convocators.
+- **Detachments:** Rapturous Host and Antemasque.
+- **Traits:** "Daemons of" added, and Dominion options and the Ruinstorm Lords of War now need their Dominion.
+- **Dominions:** Putrid Corruption and Rapturous Sensation made consistent on every unit.
+- `Group` key added.
+
 ## Checked and correct
+
+- **Slaanesh** (pp40–45): points, profiles, options, wargear and rules of all six units, and both detachments' slots.
 
 - **Tzeentch:** Lord of Change, Herald, Ascendant Lord, Flamers, Screamers and Horrors.
 - **Ruinstorm:** Sovereign, Hierarch, Brutes, Lesser Daemons, Greater Daemon Beast, Beasts, Behemoth, Harriers, Daemon Riders, Ka'bandha, Cor'bax Utterblight and Samus.

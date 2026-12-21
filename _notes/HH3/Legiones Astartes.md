@@ -15,6 +15,7 @@ Covers four templates, because they share most of their generic units and most f
 - **Legacies: Legiones Inductii** v1.1 (October 2025).
 - **Legiones Astartes Primary Detachments** (November 2026).
 - **Journal Tacticas:** Istvaan V Dropsite Massacre Part 1, Zone Mortalis (v1.1 errata), Mailed Fist, Battle of Tallarn Part One, The Forges of Saturn.
+- **The Battle for the Signus Cluster,** p38 (Insidious Corruption).
 - **The Oct 26 FAQ** (Liber Hereticus errata).
 - **Rulebook p283** for the Master Sergeant and Combat Veterans Prime Traits.
 
@@ -41,6 +42,7 @@ These are deliberate. A later review shouldn't "fix" them.
   - The Blackshields Breacher Sergeant has no breacher charges.
 - **Mortificator corposant stave:** the free sword, axe, maul and staff sub-options aren't in Legacies, but they're harmless, so they stay.
 - **Possible book errors, left unchanged:** the Space Wolves Caster of Runes in Terminator Armour prints W2 (Legacies p102; the template uses W4), and the Mounted Caster of Runes prints CL8 (p101; the template uses CL7).
+- **Insidious Corruption** is on the High Command Praetors only, not the Special Assignment copies (confirmed by Sean, 2026-12-22). The book doesn't list the Outrider, Scimitar Jetbike or Gorgon Praetors, but the option isn't limited by mount or armour.
 - **Order Preceptor Master Sergeant** is the Master Sergeant's name in both Inner Circle Knights Cenobium units, so it doesn't clash with the Order Preceptor.
 
 ## Open
@@ -259,6 +261,13 @@ Sergeants that the books give "one item from the Legion Sergeant Melee Weapons l
   - Arch-Erelim: Sergeant Melee Weapons, 1, replaces one volkite serpenta (Legacies, Additional Blood Angels Unit Options).
   - Nemesis Destroyer Sergeant: Sergeant Melee Weapons, 1 (Legacies).
   - Advocate Master Sergeant: Sergeant Melee Weapons, 1, as the Advocate has.
+
+### 2026-12-22 · 5d808b8 · The Battle for the Signus Cluster
+
+- **Insidious Corruption** +20 (Malefic, Traitor only) on the three High Command Praetors, in all four templates.
+- **Mastodon:** sponson weapons marked Equipped.
+- **L:** Prime Advantage is single selection.
+- `Group` key added.
 
 ## Checked and correct
 
