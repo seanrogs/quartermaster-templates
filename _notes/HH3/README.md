@@ -19,6 +19,7 @@ These rules apply to every template:
 - **Master Sergeant** (rulebook p283): +1 WS, A and LD and the Champion Sub-Type; +2 LD instead if the model is already a Champion. The `… Master Sergeant` alternate carries the change, because the item has no stats.
 - **Combat Veterans:** +1 LD, CL, WP and IN, capped at 10. The item only changes the unit's base profile, so leader models get a `Combat Veteran …` alternate.
 - **Prime slots:** any role except High Command, Warlord, Fortification and Lord of War. Unique units take only Logistical Benefit. Special Assignment copies get that upgrade by default.
+- **Prime Advantage** is single selection in `HH3.qmsystem`. A template with its own Prime Advantage category uses that category's setting instead, so it needs the key too.
 - **Clade and Cult Operative:** Support slots (×3 and ×1) in each Primary Detachment that has Prime slots, for every allegiance the army can take.
 - **Not modelled anywhere:** reactions, gambits and weapon profiles.
 - **Versions:** bump each changed template's Version, in the file and in `catalogue.json`.

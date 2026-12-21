@@ -64,7 +64,7 @@
 
 - **New unit:** Exalted Section (Elites, 90 for 10).
 - **New doctrine:** Sublime Cohort. Its Antemasque detachment is in the Daemons template.
-- **Prime Advantage** is single selection (b89f65b). The template has an empty Prime Advantage category to carry the setting.
+- **Prime Advantage** is single selection through `HH3.qmsystem` (a6c1389). The template has no category of its own.
 - `Group` key added.
 
 ## Checked and correct
