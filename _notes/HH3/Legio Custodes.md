@@ -43,6 +43,7 @@
 
 - **New Command units:** Ephoroi Venatari-Proconsul (160) and Hykanatoi Proconsul-Delegate (80).
 - **Gyrfalcon Jetbike Sodality:** Arachnus volley cannon +20.
+- **Prime Advantage** is single selection (b89f65b).
 - `Group` key added.
 
 ## Checked and correct
