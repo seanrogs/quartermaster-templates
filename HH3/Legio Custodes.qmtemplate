@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Legio Custodes</string>
+	<key>Group</key>
+	<string>Forces of the Emperor</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -3608,6 +3610,156 @@
 					<key>Stats</key>
 					<string>M8•WS7•BS5•S5•T5•W5•I6•A6•LD12•CL10•WP10•IN10•SAV2+•INV4+</string>
 				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>-1</real>
+								<key>Name</key>
+								<string>2 kinetic destroyers</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>kinetic destroyer and vaultsword</string>
+								<key>Points</key>
+								<real>15</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Misericordia</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>neutronium cascade mines</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Epheroi Venatari-Proconsul</string>
+					<key>Points</key>
+					<real>160</real>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Loyalist, Legio Custodes, The Sodality; Bulky (3), Deep Strike, Eternal Warrior (1), Firestorm, Firing protocols (2), Outflank, Precision 5+, Vanguard (3), Epheroi Excelsis; Infantry (Command, Antigrav, Light)</string>
+					<key>Stats</key>
+					<string>M14•WS6•BS7•S5•T5•W3•I5•A3•LD10•CL10•WP9•IN9•SAV3+•INV4+</string>
+				</dict>
+				<dict>
+					<key>Equipment</key>
+					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>sentinel warblade</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Name</key>
+								<string>sentinel warblade and praesidium shield</string>
+								<key>Points</key>
+								<real>5</real>
+							</dict>
+							<dict>
+								<key>Name</key>
+								<string>guardian spear</string>
+								<key>Points</key>
+								<real>10</real>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Misericordia</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
+					</array>
+					<key>Magic Items</key>
+					<array>
+						<dict>
+							<key>Items</key>
+							<array/>
+							<key>Limit</key>
+							<real>1</real>
+							<key>Name</key>
+							<string>Prime Advantage</string>
+							<key>Prerequisite</key>
+							<string>Prime Slot</string>
+						</dict>
+					</array>
+					<key>Maximum Size</key>
+					<integer>1</integer>
+					<key>Minimum Size</key>
+					<integer>1</integer>
+					<key>Name</key>
+					<string>Hykanatoi Proconsul-Delegate</string>
+					<key>Points</key>
+					<real>80</real>
+					<key>Size</key>
+					<integer>1</integer>
+					<key>Special Rules</key>
+					<string>Loyalist, Legio Custodes, The Sodality; Bulky (2), Eternal Warrior (1), Lightning Blows, Vanguard (2), Hykanatoi Excelsis; Infantry (Command)</string>
+					<key>Stats</key>
+					<string>M8•WS5•BS5•S5•T5•W2•I5•A3•LD10•CL10•WP9•IN9•SAV2+•INV6+</string>
+				</dict>
 			</array>
 			<key>Upper Limit</key>
 			<real>-1</real>
@@ -5176,6 +5328,14 @@
 								<key>Points</key>
 								<real>10</real>
 							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Arachnus volley cannon</string>
+								<key>Points</key>
+								<real>20</real>
+							</dict>
 						</array>
 						<array>
 							<dict>
@@ -5604,6 +5764,6 @@
 	<key>System</key>
 	<string>HH3</string>
 	<key>Version</key>
-	<integer>20261209</integer>
+	<integer>20261220</integer>
 </dict>
 </plist>
