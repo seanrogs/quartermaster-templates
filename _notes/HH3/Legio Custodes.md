@@ -6,6 +6,7 @@
 
 - **Liber Custodes,** pp22–51 of the army list: detachments, Additional Prime Advantages, every Custodes unit except the Adjutorum Sodality, and the wargear pages.
 - **Legacies of the Age of Darkness: Legio Custodes** v1.0: the Adrasite, Pyrithite and Sagittarum Guard Sodalities.
+- **The Battle for the Signus Cluster,** pp34–36: the two Proconsuls, and the Gyrfalcon Jetbike Sodality profile that replaces Liber Custodes p45.
 - **The Oct 26 FAQ** has no Liber Custodes section.
 
 ## Rulings
@@ -38,7 +39,15 @@
 
 - Adjutorum Sodality: Master Sergeant Vestarios, and Combat Veteran alternates for the Vestarios, Signifier and Blade Champion.
 
+### 2026-12-22 · 5d808b8, 407bfbd, 3d21d10 · The Battle for the Signus Cluster
+
+- **New Command units:** Ephoroi Venatari-Proconsul (160) and Hykanatoi Proconsul-Delegate (80).
+- **Gyrfalcon Jetbike Sodality:** Arachnus volley cannon +20.
+- `Group` key added.
+
 ## Checked and correct
+
+- **Signus Cluster units** (pp34–36): points, profiles, options and rules. The Venatari-Proconsul's BS7 is as printed.
 
 - **Characters:** Valdor, Tribune and Shield Captain (including Prefect).
 - **Infantry:** Aquilon, Custodian Guard and Sentinel Guard.
