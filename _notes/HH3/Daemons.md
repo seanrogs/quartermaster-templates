@@ -18,8 +18,8 @@
 
 - **"Daemons of" Trait** (Ruinstorm, Tzeentch or Slaanesh) decides which Dominion picker shows. Ruinstorm takes one Ætheric Dominion; the god lists take up to four.
 - **God notes on the Ætheric Dominions** mark the ones aligned with that god (Signus p37 for Slaanesh). The three without a note aren't aligned with either, and mixing them in costs -2 LD, CL, WP and IN. The template doesn't apply the penalty.
-- **Ruinstorm units in a god army** show a literal "[Ætheric Dominion]", because that Trait's picker is hidden. Accepted by Sean, 2026-12-22.
-- **Older drafts** lose their Ætheric Dominion until "Daemons of: Ruinstorm" is chosen. Accepted by Sean, 2026-12-22.
+- **Ruinstorm units in a god army** show a literal "[Ætheric Dominion]", because that Trait's picker is hidden. Only an app change can fix it.
+- **Ætheric Dominion** is offered unless Tzeentch or Slaanesh is chosen (`!Tzeentch`, `!Slaanesh`), so drafts made before the "Daemons of" Trait keep their Dominion.
 - **Ascendant Lord of Slaanesh** has the Psyker Trait and Enraptura, although p40 doesn't print Psyker. It can buy psychic disciplines.
 
 ## History
@@ -57,6 +57,7 @@
 - **Detachments:** Rapturous Host and Antemasque.
 - **Traits:** "Daemons of" added, and Dominion options and the Ruinstorm Lords of War now need their Dominion.
 - **Dominions:** Putrid Corruption and Rapturous Sensation made consistent on every unit.
+- **Ætheric Dominion** Trait offered unless a god is chosen (abd336c).
 - `Group` key added.
 
 ## Checked and correct

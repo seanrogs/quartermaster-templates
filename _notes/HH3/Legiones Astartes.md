@@ -42,7 +42,7 @@ These are deliberate. A later review shouldn't "fix" them.
   - The Blackshields Breacher Sergeant has no breacher charges.
 - **Mortificator corposant stave:** the free sword, axe, maul and staff sub-options aren't in Legacies, but they're harmless, so they stay.
 - **Possible book errors, left unchanged:** the Space Wolves Caster of Runes in Terminator Armour prints W2 (Legacies p102; the template uses W4), and the Mounted Caster of Runes prints CL8 (p101; the template uses CL7).
-- **Insidious Corruption** is on the High Command Praetors only, not the Special Assignment copies (confirmed by Sean, 2026-12-22). The book doesn't list the Outrider, Scimitar Jetbike or Gorgon Praetors, but the option isn't limited by mount or armour.
+- **Insidious Corruption** is on the High Command Praetors and their Special Assignment copies, as both can be in the Primary Detachment. The book doesn't list the Outrider, Scimitar Jetbike or Gorgon Praetors, but the option isn't limited by mount or armour.
 - **Order Preceptor Master Sergeant** is the Master Sergeant's name in both Inner Circle Knights Cenobium units, so it doesn't clash with the Order Preceptor.
 
 ## Open
@@ -264,9 +264,9 @@ Sergeants that the books give "one item from the Legion Sergeant Melee Weapons l
 
 ### 2026-12-22 · 5d808b8 · The Battle for the Signus Cluster
 
-- **Insidious Corruption** +20 (Malefic, Traitor only) on the three High Command Praetors, in all four templates.
+- **Insidious Corruption** +20 (Malefic, Traitor only) on the three High Command Praetors and their Special Assignment copies (b320f92), in all four templates.
 - **Mastodon:** sponson weapons marked Equipped.
-- **L:** Prime Advantage is single selection.
+- **Prime Advantage** is single selection in all four (b320f92).
 - `Group` key added.
 
 ## Checked and correct
