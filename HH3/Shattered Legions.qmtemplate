@@ -4,6 +4,8 @@
 <dict>
 	<key>Army List Name</key>
 	<string>Shattered Legions</string>
+	<key>Group</key>
+	<string>Legiones Astartes</string>
 	<key>Items</key>
 	<array>
 		<dict>
@@ -2600,6 +2602,8 @@
 					<string>Shrouded (6+), Move Through Cover</string>
 				</dict>
 			</array>
+			<key>Single Selection</key>
+			<true/>
 		</dict>
 	</array>
 	<key>Organisation</key>
@@ -8705,6 +8709,27 @@
 							</dict>
 						</array>
 					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Insidious Corruption</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Traitor</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Malefic</string>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -9165,6 +9190,27 @@
 							</dict>
 						</array>
 					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Insidious Corruption</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Traitor</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Malefic</string>
+							</dict>
+						</array>
+					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
 					<key>Minimum Size</key>
@@ -9346,6 +9392,27 @@
 								<array>
 									<string>Alpha Legion</string>
 								</array>
+							</dict>
+						</array>
+					</array>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Insidious Corruption</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Traitor</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Malefic</string>
 							</dict>
 						</array>
 					</array>
@@ -22786,6 +22853,24 @@
 								</array>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Insidious Corruption</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Traitor</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Malefic</string>
+							</dict>
+						</array>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -23262,6 +23347,24 @@
 								</array>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Insidious Corruption</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Traitor</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Malefic</string>
+							</dict>
+						</array>
 					</array>
 					<key>Maximum Size</key>
 					<integer>1</integer>
@@ -23499,6 +23602,24 @@
 								<array>
 									<string>Prime Slot</string>
 								</array>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>Insidious Corruption</string>
+								<key>Points</key>
+								<real>20</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>Traitor</string>
+								</array>
+								<key>Special Rules</key>
+								<string>Malefic</string>
 							</dict>
 						</array>
 					</array>
@@ -41777,8 +41898,6 @@
 								<integer>2</integer>
 								<key>Default</key>
 								<true/>
-								<key>Magic Items</key>
-								<array/>
 								<key>Maximum</key>
 								<real>-2</real>
 								<key>Name</key>
@@ -51015,9 +51134,9 @@
 						</array>
 						<array>
 							<dict>
-								<key>Count</key>
-								<integer>1</integer>
 								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
 								<true/>
 								<key>Magic Items</key>
 								<array>
@@ -51250,6 +51369,6 @@
 		</dict>
 	</array>
 	<key>Version</key>
-	<integer>20261210</integer>
+	<integer>20261220</integer>
 </dict>
 </plist>
