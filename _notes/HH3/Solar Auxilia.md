@@ -7,6 +7,7 @@
 - **Legacies of the Age of Darkness**, Solar Auxilia section (pp146–174).
 - **The Oct 26 FAQ:** Liber Auxilia v1.1, and Journal Tactica – Zone Mortalis v1.1 (two Solar Auxilia units).
 - **Journal Tactica: Battle of Tallarn Part One** (Dracosan, Rapier Section, Charonite Ogryns).
+- **The Battle for the Signus Cluster,** pp47–48 (Exalted Section and the Sublime Cohort doctrine).
 - **Liber Auxilia,** only to read the errata. Units that are only in Liber Auxilia haven't been reviewed.
 
 ## Rulings
@@ -17,6 +18,9 @@
 - **Battlesmith (3)** on the combat decryptor is rules text, so the template doesn't carry it.
 - **No Combat Veteran alternates** for the Rapier crews, which come in multiples.
 - **Iron Tercio units** (Castellax maniples, Thallax and Tech-priest) take no Prime Advantage. Their detachment has no Prime slots.
+
+- **Exalted Section** doesn't need the Sublime Cohort doctrine. Page 47 allows it in any Solar Auxilia detachment.
+- **Disciples of Pain** (Sublime Cohort: the Slaanesh Trait, Fast (1), and Enraptura for Command models) isn't modelled. The doctrine is a name only, like the Fateweaver Cohort.
 
 ## History
 
@@ -56,7 +60,16 @@
 - Minotaur gains the Prime Advantage option.
 - Lasrifle Section's Master Sergeant M7 WS3 → M6 WS4.
 
+### 2026-12-22 · 5d808b8 · The Battle for the Signus Cluster
+
+- **New unit:** Exalted Section (Elites, 90 for 10).
+- **New doctrine:** Sublime Cohort. Its Antemasque detachment is in the Daemons template.
+- **Prime Advantage** is single selection through `HH3.qmsystem` (a6c1389). The template has no category of its own.
+- `Group` key added.
+
 ## Checked and correct
+
+- **Exalted Section** (p47): points, profiles, options and rules.
 
 - **Errata already applied:**
   - Hull (Front) Mounted hull weapons.
