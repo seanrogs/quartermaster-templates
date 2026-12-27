@@ -288,8 +288,8 @@ def check_unit(name, u, upath):
     for o, opath, key in walk_opts(u):
         ow = ' > '.join(upath + opath)
         on = o.get('Name', '')
-        if on.lower() == 'wicked claws':
-            add('error', 'WICKED-CLAWS', name, ow, 'wicked claws option')
+        if on.lower() == 'wicked claws' and 'Stats' in o:
+            add('error', 'WICKED-CLAWS', name, ow, 'wicked claws with a profile')
         if on == 'Battle Standard':
             add('error', 'BSB-NAME', name, ow, '"Battle Standard" for "Battle Standard Bearer"')
         if on == 'Battle Standard Bearer' and o.get('Maximum') != 1:

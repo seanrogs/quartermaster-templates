@@ -65,9 +65,9 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
     - Units borrowed by an Army of Infamy or as mercenaries follow their source entry.
     - When the same creature appears in more than one book, each template follows its own book.
   - **Missing profiles are not a bug.** Existing profiles are checked against the source; missing ones aren’t added or reported.
-  - **Wicked claws are removed entirely:**
-    - Wicked claws are printed with nearly every monster, so they are clutter.
-    - The equipment option itself is removed, not just its profile. No template should have a “wicked claws” option.
+  - **Wicked claws have no profile** (user, 2026-12-27):
+    - Units and mounts whose entry prints wicked claws keep the “wicked claws” option, without Stats.
+    - This is an exception to the rule above: the profile is printed with nearly every monster, so it is clutter.
 - **Magic items can’t have sub-options,** so an item with two profiles keeps them merged in one Stats string (Thornspitter Stave).
 
 ## 5. Unit Strength
