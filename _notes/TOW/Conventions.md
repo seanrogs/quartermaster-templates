@@ -127,6 +127,7 @@ These follow the rulebook troop-type table:
   - Scroll of Binding\* has no such limit, so it sets `Multiple` in both Chaos Dwarfs templates.
 - **The “\*” rule is for magic items only.** Path to Glory abilities (Veteran Abilities, Seasoned Commander) are veteran skills, not magic items, so they may set `Multiple` without a “\*” (user, 2026-12-15).
 - **Battle Standard Bearer** (2026-12-15): the option is named “Battle Standard Bearer” in every template, with Maximum 1. A “0-1” prerequisite on it is an advisory note and may stay.
+  - It costs 25 points in every army except the Bretonnian ones, where it’s free (user, 2026-12-28). The bearer can buy any magic standard, or the army’s own version of one.
 
 ## 7. Organisation
 
