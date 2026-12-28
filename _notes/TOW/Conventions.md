@@ -40,7 +40,7 @@ Status: **agreed 2026-12-15.** The open questions were answered on that date; th
 - **Rider Movement:** cavalry riders have M “-”, except the Marauder Tribe Huscarls, which keep the Journal’s M4 (user, 2026-12-15).
 - **Gigantic Spawn of Chaos** has no Gaze of the Gods option in Warriors of Chaos, Heralds of Darkness or Beastmen Brayherds, since its entry doesn’t list the rule; Wolves of the Sea keeps it, for Favour of the Gods (user, 2026-12-15).
 - **Von Trickschotte’s Wondrous Arquebus** has Magical Attacks, which the errata adds though the Journal’s profile omits it (2026-12-15).
-- **Same-name units each book prints for itself** stay as printed rather than matching: the Ogre Kingdoms Giant (T6 in both Ogre books, T7 in Ravening Hordes) and the Daemons of Chaos Daemon Prince (a different unit from the Warriors of Chaos one) (2026-12-15).
+- **Same-name units each book prints for itself** stay as printed rather than matching: the Ogre Kingdoms Giant (T6 in the Legacy book, T7 in Renegades 1.5.3.2.1 and Ravening Hordes) and the Daemons of Chaos Daemon Prince (a different unit from the Warriors of Chaos one) (2026-12-15).
 - **Named rules only:** Special Rules list only named rules, never summaries or paraphrases. A constraint that can’t be modelled becomes a structural limit or is left out. It never goes into Special Rules.
 - **Army-wide rules** (Mercenaries, the army’s own special rules) aren’t added to each unit (Empire and Bretonnia Arcane Journals).
 - **Items don’t list the rules they grant.** Rulebook and Battle March items such as Banner of Iron Resolve leave out the rule they give (rulebook and Battle March General’s Companion).
@@ -127,6 +127,7 @@ These follow the rulebook troop-type table:
   - Scroll of Binding\* has no such limit, so it sets `Multiple` in both Chaos Dwarfs templates.
 - **The “\*” rule is for magic items only.** Path to Glory abilities (Veteran Abilities, Seasoned Commander) are veteran skills, not magic items, so they may set `Multiple` without a “\*” (user, 2026-12-15).
 - **Battle Standard Bearer** (2026-12-15): the option is named “Battle Standard Bearer” in every template, with Maximum 1. A “0-1” prerequisite on it is an advisory note and may stay.
+  - It costs 25 points in every army except the Bretonnian ones, where it’s free (user, 2026-12-28). The third-party Dogs of War template keeps its free one, which is assumed correct. The bearer can buy any magic standard, or the army’s own version of one.
 
 ## 7. Organisation
 
@@ -160,7 +161,7 @@ These follow the rulebook troop-type table:
   - They carry Legacy 1.1 plus the Renegade Legacy Pack 1.5, chosen by the `Army` trait (`Legacy` / `Renegades`).
   - Legacy-only content uses “Legacy”, never “not Renegades”.
   - A limit that applies only to Legacy or only to Renegades is a note, such as “1+ for Legacy” or “(Renegades: 0-2 … per 1,000 points)”.
-- **“… Renegades” templates** follow the Renegades 1.5.3+ drafts:
+- **“… Renegades” templates** follow the Renegades 1.5.3+ drafts, and the Ogre Kingdoms and Dark Elves ones follow FINAL 1.5.3.2.1 (2026-12-28):
   - Struck-through text is deleted.
   - Yellow-highlighted text is still in development and is left as the template has it.
 - **Comparisons:** a Legacy template and its Renegades version differ in content by design, so they aren’t compared with each other. Their formatting follows this file, and any unit they borrow from another army is compared with that army.
@@ -172,6 +173,8 @@ These follow the rulebook troop-type table:
   - Lizardmen Saurus Warriors have one entry with no minimum and the note “1+ for Legacy” (user).
   - Chaos Dwarfs Renegades war machines: the draft strikes out “0-1 war machine per 1,000 points”, leaving Magma Cannons and Dreadquake Mortars unrestricted and Deathshriekers 0-2 per 1,000 points.
   - The Ogre Kingdoms Renegades Hunter’s Ambushers and Scouts options sit in its mount group, so they can’t be taken while mounted.
+  - The Bloodwrack Stare’s two profiles are two sibling options, “Bloodwrack Stare (ranged)” and “(combat)”, as the book names them.
+  - The Dark Elves Renegades Cauldron of Blood is both a Death Hag’s mount and a Rare unit. Its “0-1 per 1,000 points, including character mounts” is a limit on the Rare unit and a note on the mount, because a limit can’t count mounts.
 
 ## 9. Sources
 
