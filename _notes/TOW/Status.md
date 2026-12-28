@@ -17,6 +17,7 @@ Lint codes: `DRIFT-*` is a borrowed unit, option or item that differs from its s
 - **The Doom of Lord Carrard** (2026-12-16): Questing Host, Pledges of Honour and the Tomb Kings dynasties, after the user’s manual pass.
 - **Ravening Hordes – Tomb Kings FAQ & Errata 1.5.4** (2026-12-16): Skeletal Steeds are Light cavalry.
 - **Legacy and Renegades** (Chaos Dwarfs, Daemons of Chaos, Dark Elves, Lizardmen, Ogre Kingdoms, Skaven, Vampire Counts): only units shared with other families were checked. They stay as they are, and their 132 lint errors aren’t pursued (user, 2026-12-15).
+- **Ogre Kingdoms Renegades and Dark Elves Renegades** (2026-12-28): checked in full against FINAL 1.5.3.2.1, and lint clean.
 - **Always Strikes First and Dogs of War:** third-party, checked for text problems only.
 
 ## Not checked
@@ -33,9 +34,9 @@ Found in the consistency review (2026-12-14) and still present on 2026-12-16. Al
   - Vampire Counts Renegades: Crypt Horrors 1, should be 3; the Necromantic Acolyte’s Corpse Cart mount tally 3, should be 4.
   - Daemons of Chaos Renegades: the Exalted Seeker Chariot mount tally 5, should be 4; Disc of Tzeentch tally 1, should be 2.
 - **Values that disagree:**
-  - The War Hydra’s serrated maws AP: Dark Elves has both AP- and AP-1, Dark Elves Renegades AP-.
+  - The War Hydra’s serrated maws AP: Dark Elves has both AP- and AP-1. (Dark Elves Renegades is AP-, as its book prints it.)
   - The Palanquin of Nurgle’s troop type: monstrous cavalry in Daemons of Chaos, heavy infantry in Daemons of Chaos Renegades.
-- **Profiles to check against their own book:** the Dark Elves and Dark Elves Renegades Manticore venomous tail (copied from Warriors of Chaos).
+- **Profiles to check against their own book:** the Dark Elves Manticore venomous tail (copied from Warriors of Chaos).
 
 ## Open questions
 

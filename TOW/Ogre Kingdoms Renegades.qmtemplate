@@ -25,7 +25,7 @@
 					<key>Special Rules</key>
 					<string>Armour Bane (1), Magical Attacks, Requires Two Hands, Strike Last, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-2</string>
+					<string>R:Combat•S+2•AP-2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -37,7 +37,7 @@
 					<key>Special Rules</key>
 					<string>Extra Attacks (+1), Magical Attacks, Multiple Wounds (D3), Strike Last</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S+2•AP-3</string>
+					<string>R:Combat•S+2•AP-3</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -65,7 +65,7 @@
 					<key>Special Rules</key>
 					<string>Magical Attacks, Notes</string>
 					<key>Stats</key>
-					<string>R:Combat•S:S•AP-1</string>
+					<string>R:Combat•S+1•AP-1</string>
 				</dict>
 			</array>
 			<key>Single Selection</key>
@@ -140,7 +140,7 @@
 					<key>Name</key>
 					<string>Dragonhide Banner</string>
 					<key>Points</key>
-					<real>75</real>
+					<real>80</real>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -240,20 +240,6 @@
 					<key>Points</key>
 					<real>40</real>
 				</dict>
-				<dict>
-					<key>Category</key>
-					<string>Arcane Item</string>
-					<key>Multiple</key>
-					<true/>
-					<key>Name</key>
-					<string>Tooth Gnoblar*</string>
-					<key>Points</key>
-					<real>10</real>
-					<key>Prerequisite</key>
-					<array>
-						<string>0-3 per model</string>
-					</array>
-				</dict>
 			</array>
 			<key>Single Selection</key>
 			<true/>
@@ -345,13 +331,13 @@
 					<key>Name</key>
 					<string>Longstrider</string>
 					<key>Points</key>
-					<real>10</real>
+					<real>20</real>
 					<key>Prerequisite</key>
 					<array>
 						<string>infantry</string>
 					</array>
 					<key>Stats</key>
-					<string>M+1</string>
+					<string>M+2</string>
 				</dict>
 				<dict>
 					<key>Category</key>
@@ -437,7 +423,7 @@
 								<key>Name</key>
 								<string>additional hand weapon</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>3</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -584,7 +570,7 @@
 								<key>Points</key>
 								<real>195</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge, Ogre Club</string>
+								<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Ogre Club, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S6•T6•W5•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -645,15 +631,13 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
 											<string>Ogre Crew</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>25</real>
 											<key>Stats</key>
 											<string>M-•WS3•BS3•S4•T-•W-•I2•A3•Ld7</string>
 										</dict>
@@ -661,9 +645,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
@@ -675,9 +657,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
@@ -692,9 +672,9 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>185</real>
+								<real>160</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Smooth Ride, Stomp Attacks (D3+1), Strike Last, Terror, Ogre Club</string>
+								<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Ogre Club, Smooth Ride, Stomp Attacks (D3+1), Terror, Thunderous Charge</string>
 								<key>Stats</key>
 								<string>M6•WS3•BS-•S6•T6•W5•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -716,7 +696,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (character); Armour Bane (1)**, Bull Charge, Fear, Impact Hits (2), Ogre Kingdoms Charge, Ogre Club</string>
+					<string>Monstrous infantry (character); Armour Bane (1)**, Bull Charge, Fear, Impact Hits (2), Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS6•BS4•S5•T5•W5•I5•A5•Ld9</string>
 					<key>Tallies</key>
@@ -768,6 +748,10 @@
 								<string>Butcher’s Cauldron</string>
 								<key>Points</key>
 								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per Army</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -876,7 +860,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Kingdoms Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS3•S4•T5•W5•I3•A4•Ld8</string>
 					<key>Tallies</key>
@@ -963,7 +947,7 @@
 								<key>Name</key>
 								<string>additional hand weapon</string>
 								<key>Points</key>
-								<real>4</real>
+								<real>3</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -1110,7 +1094,7 @@
 								<key>Points</key>
 								<real>195</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge, Ogre Club</string>
+								<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Ogre Club, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S6•T6•W5•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -1171,15 +1155,13 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
 											<string>Ogre Crew</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>25</real>
 											<key>Stats</key>
 											<string>M-•WS3•BS3•S4•T-•W-•I2•A3•Ld7</string>
 										</dict>
@@ -1187,9 +1169,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
@@ -1201,9 +1181,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
@@ -1218,9 +1196,9 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>185</real>
+								<real>160</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Smooth Ride, Stomp Attacks (D3+1), Strike Last, Terror, Ogre Club</string>
+								<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Ogre Club, Smooth Ride, Stomp Attacks (D3+1), Terror, Thunderous Charge</string>
 								<key>Stats</key>
 								<string>M6•WS3•BS-•S6•T6•W5•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -1242,7 +1220,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (character); Armour Bane (1)**, Bull Charge, Fear, Impact Hits (2), Ogre Kingdoms Charge, Ogre Club</string>
+					<string>Monstrous infantry (character); Armour Bane (1)**, Bull Charge, Fear, Impact Hits (2), Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS5•BS3•S5•T5•W4•I4•A4•Ld8</string>
 					<key>Tallies</key>
@@ -1294,6 +1272,10 @@
 								<string>Butcher’s Cauldron</string>
 								<key>Points</key>
 								<real>30</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per Army</string>
+								</array>
 							</dict>
 						</array>
 					</array>
@@ -1402,7 +1384,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Kingdoms Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1), Fear, Impact Hits (2), Lore of the Great Maw, Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS2•S4•T5•W4•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -1447,7 +1429,7 @@
 								<key>Special Rules</key>
 								<string>Move &amp; Shoot, Quick Shot</string>
 								<key>Stats</key>
-								<string>R12"•S:S+1•AP-1</string>
+								<string>R12"•S+1•AP-1</string>
 							</dict>
 						</array>
 						<array>
@@ -1519,7 +1501,7 @@
 							<key>Items</key>
 							<array/>
 							<key>Limit</key>
-							<real>50</real>
+							<real>75</real>
 							<key>Name</key>
 							<string>Magic Items</string>
 						</dict>
@@ -1620,7 +1602,7 @@
 								<key>Points</key>
 								<real>195</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge, Ogre Club</string>
+								<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Ogre Club, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge</string>
 								<key>Stats</key>
 								<string>M7•WS3•BS-•S6•T6•W5•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -1681,15 +1663,13 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
 											<string>Ogre Crew</string>
 											<key>Points</key>
-											<real>0</real>
+											<real>25</real>
 											<key>Stats</key>
 											<string>M-•WS3•BS3•S4•T-•W-•I2•A3•Ld7</string>
 										</dict>
@@ -1697,9 +1677,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
@@ -1711,9 +1689,7 @@
 									<array>
 										<dict>
 											<key>Count</key>
-											<integer>1</integer>
-											<key>Default</key>
-											<true/>
+											<integer>0</integer>
 											<key>Maximum</key>
 											<real>1</real>
 											<key>Name</key>
@@ -1728,9 +1704,9 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>185</real>
+								<real>160</real>
 								<key>Special Rules</key>
-								<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Smooth Ride, Stomp Attacks (D3+1), Strike Last, Terror, Ogre Club</string>
+								<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Ogre Club, Smooth Ride, Stomp Attacks (D3+1), Terror, Thunderous Charge</string>
 								<key>Stats</key>
 								<string>M6•WS3•BS-•S6•T6•W5•I2•A4•Ld-</string>
 								<key>Tallies</key>
@@ -1768,7 +1744,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (character); Armour Bane (1)**, Fear, Impact Hits (1), Loner, Move through Cover**, Ogre Kingdoms Charge, Running with the Pack, Vanguard, Ogre Club</string>
+					<string>Monstrous infantry (character); Armour Bane (1)**, Fear, Impact Hits (1), Loner, Move through Cover, Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger, Running with the Pack, Vanguard</string>
 					<key>Stats</key>
 					<string>M6•WS5•BS4•S5•T5•W4•I3•A4•Ld9</string>
 					<key>Tallies</key>
@@ -1825,7 +1801,7 @@
 								<key>Name</key>
 								<string>great weapon</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>5</real>
 							</dict>
 						</array>
 					</array>
@@ -1918,7 +1894,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry (character); Armour Bane (1), Blessings of the Volcano God, Fear, Flaming Attacks, Impact Hits (1), Ogre Kingdoms Charge</string>
+					<string>Monstrous infantry (character); Armour Bane (1), Blessings of the Volcano God, Fear, Flaming Attacks, Impact Hits (1), Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS2•S4•T5•W4•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -1954,7 +1930,7 @@
 								<key>Name</key>
 								<string>Crusher</string>
 								<key>Points</key>
-								<real>6</real>
+								<real>7</real>
 								<key>Stats</key>
 								<string>M6•WS3•BS2•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
@@ -2039,7 +2015,7 @@
 								<key>Name</key>
 								<string>additional hand weapons</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 							</dict>
 							<dict>
 								<key>Name</key>
@@ -2075,7 +2051,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Impact Hits (1), Ogre Kingdoms Charge, Ravenous Hunger, Ogre Club</string>
+					<string>Monstrous infantry; Armour Bane (1), Close Order, Fear, Impact Hits (1), Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS2•S4•T4•W3•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -2334,7 +2310,7 @@
 					<key>Name</key>
 					<string>Gnoblar Fighters</string>
 					<key>Points</key>
-					<real>2</real>
+					<real>2.5</real>
 					<key>Size</key>
 					<integer>20</integer>
 					<key>Special Rules</key>
@@ -2437,7 +2413,7 @@
 					<key>Size</key>
 					<integer>10</integer>
 					<key>Special Rules</key>
-					<string>Regular infantry; Largely Insignificant, Move through Cover, Scouts, Skirmishers, Traps &amp; Snares, Entourage</string>
+					<string>Regular infantry; Entourage, Largely Insignificant, Move through Cover, Scouts, Skirmishers, Traps &amp; Snares</string>
 					<key>Stats</key>
 					<string>M4•WS2•BS3•S2•T3•W1•I3•A1•Ld5</string>
 					<key>Tallies</key>
@@ -2550,7 +2526,7 @@
 								<key>Name</key>
 								<string>Thunderfist</string>
 								<key>Points</key>
-								<real>8</real>
+								<real>7</real>
 								<key>Stats</key>
 								<string>M6•WS3•BS4•S4•T4•W3•I2•A4•Ld7</string>
 							</dict>
@@ -2619,7 +2595,7 @@
 											<key>Points</key>
 											<real>0</real>
 											<key>Special Rules</key>
-											<string>Armour Bane (2), Notes</string>
+											<string>Armour Bane (1), Multiple Shots (D3), Notes</string>
 											<key>Stats</key>
 											<string>R18"•S4•AP-1</string>
 										</dict>
@@ -2644,6 +2620,24 @@
 					</array>
 					<key>Magic</key>
 					<array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>Open Order</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Name</key>
+								<string>Close Order</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
 						<array>
 							<dict>
 								<key>Name</key>
@@ -2677,7 +2671,7 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Open Order, Fear, Impact Hits (1), Ogre Kingdoms Charge, Ogre Club, Ravenous Hunger</string>
+					<string>Monstrous infantry; Fear, Impact Hits (1), Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS3•S4•T4•W3•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -2726,6 +2720,18 @@
 								<string>Armour Bane (1), Magical Attacks</string>
 								<key>Stats</key>
 								<string>R:Combat•S:S•AP-1</string>
+							</dict>
+						</array>
+						<array>
+							<dict>
+								<key>Default</key>
+								<true/>
+								<key>Equipped</key>
+								<true/>
+								<key>Name</key>
+								<string>calloused hide</string>
+								<key>Points</key>
+								<real>0</real>
 							</dict>
 						</array>
 					</array>
@@ -2796,7 +2802,7 @@
 					<key>Size</key>
 					<integer>3</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Armoured Hide (1), Fear, Flammable, Loner, Move through Cover, Numbing Chill, Open Order, Swiftstride, Ravenous Hunger</string>
+					<string>Monstrous infantry; Fear, Furious Charge, Loner, Move through Cover, Numbing Chill, Open Order, Ravenous Hunger, Swiftstride</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS0•S5•T4•W3•I4•A3•Ld7</string>
 					<key>Tallies</key>
@@ -2910,7 +2916,7 @@
 					<key>Name</key>
 					<string>Gnoblar Scraplauncher</string>
 					<key>Points</key>
-					<real>140</real>
+					<real>130</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
@@ -3029,9 +3035,7 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>2</integer>
-								<key>Default</key>
-								<true/>
+								<integer>0</integer>
 								<key>Maximum</key>
 								<real>-1</real>
 								<key>Name</key>
@@ -3079,7 +3083,7 @@
 								<key>Name</key>
 								<string>additional hand weapon</string>
 								<key>Points</key>
-								<real>3</real>
+								<real>2</real>
 							</dict>
 							<dict>
 								<key>Count</key>
@@ -3110,6 +3114,14 @@
 								<key>Maximum</key>
 								<real>2</real>
 								<key>Name</key>
+								<string>Ambushers</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
 								<string>Immune to Psychology</string>
 								<key>Points</key>
 								<real>0</real>
@@ -3118,7 +3130,23 @@
 								<key>Count</key>
 								<integer>0</integer>
 								<key>Name</key>
+								<string>Move through Cover</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
 								<string>Poisoned Attacks</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Name</key>
+								<string>Scouts</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3135,30 +3163,6 @@
 								<integer>0</integer>
 								<key>Name</key>
 								<string>Vanguard</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Scouts</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Move through Cover</string>
-								<key>Points</key>
-								<real>0</real>
-							</dict>
-							<dict>
-								<key>Count</key>
-								<integer>0</integer>
-								<key>Name</key>
-								<string>Swiftstride</string>
 								<key>Points</key>
 								<real>0</real>
 							</dict>
@@ -3188,7 +3192,7 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>Monstrous infantry; Close Order, Fear, Impact Hits (1), Motley Crew, Ogre Kingdoms Charge, Veteran, Ogre Club</string>
+					<string>Monstrous infantry; Close Order, Fear, Impact Hits (1), Motley Crew, Ogre Club, Ogre Kingdoms Charge, Ravenous Hunger, Veteran</string>
 					<key>Stats</key>
 					<string>M6•WS4•BS4•S5•T4•W3•I3•A4•Ld8</string>
 					<key>Tallies</key>
@@ -3335,6 +3339,25 @@
 					</array>
 					<key>Limit Per Points</key>
 					<real>1000</real>
+					<key>Magic</key>
+					<array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>0</integer>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>First Charge</string>
+								<key>Points</key>
+								<real>10</real>
+								<key>Prerequisite</key>
+								<array>
+									<string>0-1 per 1,000 points</string>
+								</array>
+							</dict>
+						</array>
+					</array>
 					<key>Magic Items</key>
 					<array>
 						<dict>
@@ -3395,7 +3418,7 @@
 					<key>Size</key>
 					<integer>2</integer>
 					<key>Special Rules</key>
-					<string>Monstrous cavalry; Armoured Hide (1), Close Order, Fear, Impact Hits (D3), Mournfang Charge, Swiftstride, Ogre Club</string>
+					<string>Monstrous cavalry; Armoured Hide (1), Close Order, Fear, Impact Hits (D3), Mournfang Charge, Ogre Club, Swiftstride</string>
 					<key>Stats</key>
 					<string>M-•WS3•BS2•S4•T4•W4•I2•A3•Ld7</string>
 					<key>Tallies</key>
@@ -3523,9 +3546,9 @@
 											<key>Points</key>
 											<real>0</real>
 											<key>Special Rules</key>
-											<string>Breath Weapon, Notes</string>
+											<string>Cumbersome, Needs More Nails, Notes</string>
 											<key>Stats</key>
-											<string>R:N/A•S4•AP-1</string>
+											<string>R12"•S4•AP-1</string>
 										</dict>
 									</array>
 								</array>
@@ -3583,7 +3606,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Heavy chariot; Armour Value 4+; Armour Bane (2, Rhinox only), Close Order, Fear, First Charge, Impact Hits (D6+1), Large Target</string>
+					<string>Heavy chariot; Armour Value 4+; Armour Bane (2, Rhinox only), Close Order, Fear, First Charge, Impact Hits (D6+1), Large Target, Ogre Club (Leadbelcher only)</string>
 					<key>Stats</key>
 					<string>M-•WS-•BS-•S5•T6•W5•I-•A-•Ld-</string>
 					<key>Tallies</key>
@@ -3653,7 +3676,7 @@
 											<key>Special Rules</key>
 											<string>Killing Blow, Notes</string>
 											<key>Stats</key>
-											<string>R12"•S:S+1•AP-</string>
+											<string>R12"•S+1•AP-</string>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -3718,9 +3741,7 @@
 						<array>
 							<dict>
 								<key>Count</key>
-								<integer>1</integer>
-								<key>Default</key>
-								<true/>
+								<integer>0</integer>
 								<key>Maximum</key>
 								<real>1</real>
 								<key>Name</key>
@@ -3761,7 +3782,7 @@
 									</array>
 								</array>
 								<key>Points</key>
-								<real>0</real>
+								<real>25</real>
 								<key>Stats</key>
 								<string>M-•WS3•BS3•S4•T-•W-•I2•A3•Ld7</string>
 							</dict>
@@ -3815,11 +3836,11 @@
 					<key>Name</key>
 					<string>Thundertusk Riders</string>
 					<key>Points</key>
-					<real>215</real>
+					<real>190</real>
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Smooth Ride, Stomp Attacks (D3+1), Strike Last, Terror, Ogre Club</string>
+					<string>Behemoth; Armour Value 5+; Close Order, First Charge, Howdah, Impact Hits (D3), Large Target, Numbing Chill, Ogre Club, Smooth Ride, Stomp Attacks (D3+1), Terror, Thunderous Charge</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS-•S6•T6•W6•I2•A4•Ld-</string>
 					<key>Tallies</key>
@@ -3878,7 +3899,7 @@
 											<key>Special Rules</key>
 											<string>Killing Blow, Notes</string>
 											<key>Stats</key>
-											<string>R12"•S:S+1•AP-</string>
+											<string>R12"•S+1•AP-</string>
 										</dict>
 										<dict>
 											<key>Count</key>
@@ -4022,7 +4043,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge, Ogre Club</string>
+					<string>Behemoth; Armour Value 4+; Armour Bane (2, Stonehorn only), Close Order, First Charge, Howdah, Impact Hits (D6+1), Large Target, Ogre Club, Stomp Attacks (D3), Stone Skeleton, Swiftstride, Terror, Thunderous Charge</string>
 					<key>Stats</key>
 					<string>M7•WS3•BS-•S6•T6•W6•I2•A4•Ld-</string>
 					<key>Tallies</key>
@@ -4072,6 +4093,20 @@
 								<string>R:Combat•S:S•AP-</string>
 							</dict>
 						</array>
+						<array>
+							<dict>
+								<key>Count</key>
+								<integer>1</integer>
+								<key>Default</key>
+								<true/>
+								<key>Maximum</key>
+								<real>1</real>
+								<key>Name</key>
+								<string>frozen pelt</string>
+								<key>Points</key>
+								<real>0</real>
+							</dict>
+						</array>
 					</array>
 					<key>Magic</key>
 					<array>
@@ -4103,7 +4138,7 @@
 					<key>Size</key>
 					<integer>1</integer>
 					<key>Special Rules</key>
-					<string>Monstrous creature; Ambushers, Armoured Hide (2), Open Order, Fear, Frenzy, Ravenous Hunger, Regeneration (6+), Swiftstride, Unbreakable</string>
+					<string>Monstrous creature; Ambushers, Fear, Frenzy, Open Order, Ravenous Hunger, Regeneration (6+), Swiftstride, Unbreakable</string>
 					<key>Stats</key>
 					<string>M6•WS3•BS0•S5•T5•W5•I2•A4•Ld8</string>
 					<key>Tallies</key>
@@ -4161,7 +4196,7 @@
 					<key>Special Rules</key>
 					<string>Behemoth; Close Order, *Giant Attacks, Immune to Psychology, Large Target, *Pick Up And…, Stomp Attacks (D6), Terror, Timmm-berrr!, Unbreakable</string>
 					<key>Stats</key>
-					<string>M6•WS3•BS1•S6•T6•W6•I2•A*•Ld10</string>
+					<string>M6•WS3•BS1•S6•T7•W6•I2•A*•Ld10</string>
 					<key>Tallies</key>
 					<array>
 						<dict>
@@ -4275,6 +4310,6 @@
 	<key>System</key>
 	<string>TOW</string>
 	<key>Version</key>
-	<integer>20261227</integer>
+	<integer>20261228</integer>
 </dict>
 </plist>
