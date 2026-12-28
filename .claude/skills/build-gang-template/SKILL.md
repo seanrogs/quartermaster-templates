@@ -1,11 +1,11 @@
 ---
 name: build-gang-template
-description: Build or extend an N26 gang .qmtemplate file (in N26/) from Necromunda-style rulebook screenshots — fighter stat-card pages, equipment price lists, equipment stat-reference pages, and skill-access tables — following the conventions established for House Cawdor and House Delaque. Use whenever the user shares gang-book screenshots for a house in N26/, or asks to set up a new gang file the same way.
+description: Build or extend an N26 gang .qmtemplate file (in N26/) from Necromunda-style gang rules — fighter stat cards, equipment price lists, equipment stat references, and skill-access tables — following the conventions established for House Cawdor and House Delaque. Use whenever the user shares gang rules for a house in N26/, or asks to set up a new gang file the same way.
 ---
 
 # Build gang template
 
-Populates an N26 `.qmtemplate` file (fighters, equipment catalogue, skills) from photographed rulebook pages, and keeps `N26/REVIEW_NOTES.md` updated with every judgment call made along the way. This is a multi-turn process — screenshots typically arrive one page/table at a time across a conversation, not all at once.
+Populates an N26 `.qmtemplate` file (fighters, equipment catalogue, skills) from the gang's rules, and keeps `N26/REVIEW_NOTES.md` updated with every judgment call made along the way. This is a multi-turn process — the rules typically arrive one table at a time across a conversation, not all at once.
 
 All edits are done as targeted text/line insertions into the plist XML, never a full `plistlib` rewrite of the whole file — `plistlib.dump` reformats every existing `<real>`, and produces a huge spurious diff. Only use `plistlib.load` (read-only) for lookups and for validating a file after editing it.
 
@@ -20,7 +20,7 @@ All edits are done as targeted text/line insertions into the plist XML, never a 
 3. Rename `<key>Army List Name</key>`'s `<string>` to the new gang's name.
 4. Validate with `plistlib.load` before moving on. Log the "did I keep or strip the example fighter" decision (and why) as the first entry for this gang in `N26/REVIEW_NOTES.md`.
 
-## 1. Recognizing what a screenshot is
+## 1. Recognizing what a table is
 
 - **Fighter stat card** (name banner, credit cost, M/WS/BS/S/T/W/I/A/Sv and Ld/Cl/Wil/Int rows, a "Type" cell, "Starting XP") → §2.
 - **Equipment price list** (section headers like RANGED WEAPONS / CLOSE COMBAT WEAPONS / WARGEAR, item name + "... N credits", sometimes a faction-restriction parenthetical) → §3.
@@ -111,7 +111,7 @@ Always validate with `plistlib.load` and spot-check a few entries (especially an
 
 Maps each fighter to 0+ `(SkillSet, Primary|Secondary)` pairs. Locate, for each fighter, the *fighter's own* `Skills` advancement dict (`Name: "Skills"`, `Maximum: 1`) inside their `Command` tree — not the attached companion's, if this gang has one (search backward from the fighter's `Name` line for the nearest preceding `<string>Skills</string>`; the companion's copy, if any, is always further back). Replace its `Magic Items` array entirely with dicts of the form `{Items: [], Limit: -1, Name: "<SkillSet> Skills", Prerequisite: "Primary"|"Secondary"}`, in the table's column order. A fighter listed in the table with every column dashed still keeps an (empty) entry only if the table explicitly lists them — if a roster fighter is *absent from the table entirely*, remove their `Skills` dict from `Advancements` → `Options` rather than leaving it empty.
 
-**Skewed photos**: these tables are frequently photographed at an angle that makes column alignment genuinely unreliable to OCR — don't guess a full table from a skewed image. Read what's confidently legible, and either ask the user to confirm/correct specific ambiguous cells (via a short targeted question, not a full re-ask) or, if more than a couple of cells are unclear, ask the user to write the table out directly rather than guessing twice.
+**Unclear columns**: column alignment in these tables can be ambiguous — don't guess a full table. Fill in what's certain, and either ask the user to confirm/correct specific ambiguous cells (via a short targeted question, not a full re-ask) or, if more than a couple of cells are unclear, ask the user to write the table out directly rather than guessing twice.
 
 ## 5. Review notes
 

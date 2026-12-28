@@ -4,7 +4,7 @@ What’s still open in the Warhammer: The Old World templates. The bug bash (PR 
 
 ## Checking a family
 
-1. `python3 tools/tow_statcheck.py --family "<family>" --show-missing` compares every unit’s and option’s stats and points with the book; `--options` compares option, mount and magic item allowance costs instead. Check by hand what it can’t find, and each composition against its list.
+1. Compare every unit’s and option’s stats and points with the book, then option, mount and magic item allowance costs, and each composition against its list.
 2. `python3 tools/tow_lint.py --family "<family>" --warn` checks the rules in `Conventions.md`, and that borrowed units match their sources in `tools/tow_sources.json`. Each finding is fixed, recorded in `tools/tow_lint_allow.json` with what settles it, or asked about.
 3. Fix the source template first, then carry the fix to every template that borrows the unit.
 4. Bump versions with `python3 tools/tow_bump.py <date> <templates>`, which updates the catalogue too.

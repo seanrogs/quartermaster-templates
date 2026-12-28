@@ -1,11 +1,11 @@
 ---
 name: parse-weapon-table
-description: Convert a screenshot of a weapon stat table (Necromunda/wargame-style, with SR, LR, Str, AP, L, Traits, Creds, TP columns — ranged or close combat) into a plain text file using this project's fixed entry format, appending to a named target file (e.g. "ranged weapons.txt", "close combat weapons.txt"). Use whenever the user shares an image of a weapons table and asks to extract/write it to a text file.
+description: Convert a weapon stat table (Necromunda/wargame-style, with SR, LR, Str, AP, L, Traits, Creds, TP columns — ranged or close combat) into a plain text file using this project's fixed entry format, appending to a named target file (e.g. "ranged weapons.txt", "close combat weapons.txt"). Use whenever the user shares a weapons table and asks to extract/write it to a text file.
 ---
 
 # Parse weapon table
 
-Reads a photographed/screenshotted weapon stats table (columns: name, SR, LR, Str, AP, L, Traits, Creds, TP — grouped under headers like "RANGED WEAPONS", "BOLT WEAPONS", "FLAMERS", "GRAV WEAPONS") and writes every row to a `.txt` file as discrete entries.
+Reads a weapon stats table (columns: name, SR, LR, Str, AP, L, Traits, Creds, TP — grouped under headers like "RANGED WEAPONS", "BOLT WEAPONS", "FLAMERS", "GRAV WEAPONS") and writes every row to a `.txt` file as discrete entries.
 
 ## Output format
 
@@ -114,7 +114,7 @@ shotgun
 - If no filename is given for a request, reuse whatever target file this conversation last used for this skill (sticky default). If none has been established yet in this conversation, ask the user which file to use before writing anything — don't invent a name.
 
 ## Process
-1. Read the image and transcribe every row, grouped by the section headers in the source (weapon type doesn't need to appear in the output, just process every row across all sections in order).
+1. Read the table and write out every row, grouped by the section headers in the source (weapon type doesn't need to appear in the output, just process every row across all sections in order).
 2. Apply the formatting rules above to build each entry.
 3. Append all entries to the target file described above, with one blank line between entries (including between the last existing entry and the first new one), in the same order as the source table.
-4. If given multiple images/tables in one request, append all resulting entries in the order the images were provided, unless told otherwise.
+4. If given multiple tables in one request, append all resulting entries in the order the tables were provided, unless told otherwise.

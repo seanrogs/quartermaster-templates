@@ -1,6 +1,6 @@
 ---
 name: build-codex-template
-description: Build a new Warhammer 40,000 faction .qmtemplate (e.g. in WH40K3/) from a Codex PDF or page scans — army list entries, armoury, vehicle upgrades and special characters — by writing a Python data script on top of the shared qmtemplate.py builder. Use whenever the user shares a Codex/army book and asks for a new faction template, or wants to change an existing template (edited in place with load()/write()).
+description: Build a new Warhammer 40,000 faction .qmtemplate (e.g. in WH40K3/) from a Codex — army list entries, armoury, vehicle upgrades and special characters — by writing a Python data script on top of the shared qmtemplate.py builder. Use whenever the user shares a Codex/army book and asks for a new faction template, or wants to change an existing template (edited in place with load()/write()).
 ---
 
 # Build codex template
@@ -23,7 +23,7 @@ Output format: `write()` produces exactly what Quartermaster 6.7 saves — sorte
 
 ## 1. Read the source and the neighbours
 
-1. Read the codex PDF a few pages at a time. For small print (armoury prices, vehicle upgrade lists), render the page larger and crop it: `pdftoppm -r 200 -f N -l N -png file.pdf out` then `sips -c H W --cropOffset Y X`. Cross-check prices that appear twice (unit entry vs. armoury summary).
+1. Read the codex a section at a time. Take care with small print (armoury prices, vehicle upgrade lists), and cross-check prices that appear twice (unit entry vs. armoury summary).
 2. Outline the closest existing templates in the same system folder for patterns: `python3 .claude/skills/build-codex-template/qmtemplate.py outline "WH40K3/Eldar.qmtemplate"`. Space Marines and Chaos Space Marines show armouries; Imperial Guard shows additional sergeants.
 3. Ask the user about anything structural before writing — typically: how to handle army variants (separate file like the Eldar craftworlds, or one file with Prerequisite tags), and whether to include special characters.
 

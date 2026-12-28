@@ -178,9 +178,8 @@ These follow the rulebook troop-type table:
 
 ## 9. Sources
 
-- **Books:** the rulebook PDFs are in the iCloud Books folder; search there rather than asking.
-- **Errata:** FAQ & Errata pages are read as images, because pdftotext interleaves their columns.
-- **Renegades drafts:** struck-through text must be found on the page images, because pdftotext keeps it.
+- Each template’s books are listed by title in `tools/tow_sources.json`, with the latest FAQ & Errata applied.
+- **Renegades drafts:** struck-through text has been removed from the rules, so it’s ignored.
 
 ## 10. Out of scope
 
